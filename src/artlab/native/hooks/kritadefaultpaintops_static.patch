@@ -1,0 +1,66 @@
+diff --git a/plugins/paintops/defaultpaintops/brush/KisDabRenderingExecutor.cpp b/plugins/paintops/defaultpaintops/brush/KisDabRenderingExecutor.cpp
+--- a/plugins/paintops/defaultpaintops/brush/KisDabRenderingExecutor.cpp
++++ b/plugins/paintops/defaultpaintops/brush/KisDabRenderingExecutor.cpp
+@@ -5,6 +5,7 @@
+  */
+ 
+ #include "KisDabRenderingExecutor.h"
++#include "engine/KisAgentStrokeSeeds.h"
+ 
+ #include "KisDabRenderingQueue.h"
+ #include "KisDabRenderingQueueCache.h"
+@@ -47,6 +48,11 @@
+                                      qreal opacity, qreal flow)
+ {
+     KisDabRenderingJobSP job = m_d->renderingQueue->addDab(request, opacity, flow);
++    if (job && KisAgentStrokeSeeds::ordered()) {
++        KisDabRenderingJobRunner runner(job, m_d->renderingQueue.data(), m_d->runnableJobsInterface);
++        runner.run();
++        return;
++    }
+     if (job) {
+         m_d->runnableJobsInterface->addRunnableJob(
+             new FreehandStrokeRunnableJobDataWithUpdate(
+diff --git a/plugins/paintops/defaultpaintops/brush/KisDabRenderingJob.cpp b/plugins/paintops/defaultpaintops/brush/KisDabRenderingJob.cpp
+--- a/plugins/paintops/defaultpaintops/brush/KisDabRenderingJob.cpp
++++ b/plugins/paintops/defaultpaintops/brush/KisDabRenderingJob.cpp
+@@ -5,6 +5,7 @@
+  */
+ 
+ #include "KisDabRenderingJob.h"
++#include "engine/KisAgentStrokeSeeds.h"
+ 
+ #include <QElapsedTimer>
+ 
+@@ -89,6 +90,10 @@
+     QElapsedTimer executionTime;
+     executionTime.start();
+ 
++    if (KisAgentStrokeSeeds::ordered()) {
++        const auto seed = KisAgentStrokeSeeds::seedForDab(quint32(job->seqNo));
++        job->generationInfo.info.setRandomSource(new KisRandomSource(int(seed)));
++    }
+     resources->syncResourcesToSeqNo(job->seqNo, job->generationInfo.info);
+ 
+     if (job->type == KisDabRenderingJob::Dab) {
+diff --git a/plugins/paintops/defaultpaintops/brush/kis_brushop.cpp b/plugins/paintops/defaultpaintops/brush/kis_brushop.cpp
+--- a/plugins/paintops/defaultpaintops/brush/kis_brushop.cpp
++++ b/plugins/paintops/defaultpaintops/brush/kis_brushop.cpp
+@@ -10,6 +10,7 @@
+  */
+ 
+ #include "kis_brushop.h"
++#include "engine/KisAgentStrokeSeeds.h"
+ 
+ #include <QRect>
+ 
+@@ -227,7 +228,8 @@
+                     qMax(10, int(m_maxUpdatePeriod  / totalRenderingTimePerDab * m_idealNumRects)) :
+                     -1;
+ 
+-            state->dabsQueue = m_dabExecutor->takeReadyDabs(painter()->hasMirroring(), dabsLimit, &someDabsAreStillInQueue);
++            state->dabsQueue = m_dabExecutor->takeReadyDabs(painter()->hasMirroring(),
++                KisAgentStrokeSeeds::ordered() ? -1 : dabsLimit, &someDabsAreStillInQueue);
+         }
+ 
+         KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(!state->dabsQueue.isEmpty(),

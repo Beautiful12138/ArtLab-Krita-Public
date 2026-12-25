@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潮光回眸 · ArtLab 观赏模式设计稿</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; background:#15161a }
+  body #artlab-viewer { height:100vh; height:100dvh; border-radius:0; border:0 }
+  #artlab-viewer button { cursor:pointer }
+  #artlab-viewer [data-tooltip]:is(:hover,:focus-visible)::after {
+    position:absolute; content:attr(data-tooltip); white-space:nowrap;
+    background:var(--raised); color:var(--ink); border:1px solid var(--edge);
+    padding:5px 9px; font:12px/1.5 "Microsoft YaHei UI",sans-serif; border-radius:6px;
+    right:0; top:calc(100% + 6px); z-index:10; pointer-events:none;
+    animation:hint-in .9s both;
+  }
+  #artlab-viewer .lens [data-tooltip]:is(:hover,:focus-visible)::after {
+    left:0; right:auto; top:auto; bottom:calc(100% + 8px)
+  }
+  #artlab-viewer .stack [data-tooltip]:is(:hover,:focus-visible)::after {
+    right:100%; top:50%; transform:translateY(-50%)
+  }
+  @keyframes hint-in { 0%,85% {opacity:0} 100% {opacity:1} }
+</style>
+</head>
+<body>
+<!-- viewer-start -->
+<div id="artlab-viewer" lang="zh-CN" aria-label="ArtLab 观赏模式设计稿">
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <symbol id="al-eye" viewBox="0 0 24 24"><path d="M2 12Q5.8 4.7 12 4.7T22 12Q18.2 19.3 12 19.3T2 12Z"/><circle cx="12" cy="12" r="3.1"/></symbol>
+      <symbol id="al-closed" viewBox="0 0 24 24"><path d="M2.2 9.5C6.4 17.1 17.6 17.1 21.8 9.5M5.5 13.2 3.6 16m8.4-1v3.4m6.5-5.2 1.9 2.8"/></symbol>
+      <symbol id="al-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" stroke-width="2.2"/></symbol>
+      <symbol id="al-folder" viewBox="0 0 24 24"><path d="M2.3 6.2c0-1.1.9-2 2-2h5l2.4 2.6h8c1.1 0 2 .9 2 2v9c0 1.1-.9 2-2 2H4.3a2 2 0 0 1-2-2Z" fill="currentColor" fill-opacity=".12"/></symbol>
+      <symbol id="al-stack" viewBox="0 0 24 24"><path d="m2.2 7 9.8-5 9.8 5-9.8 5zM2.2 12l9.8 5 9.8-5M2.2 17l9.8 5 9.8-5"/></symbol>
+      <symbol id="al-panel" viewBox="0 0 24 24"><rect x="2.3" y="4" width="19.4" height="16" rx="2.3"/><path d="M15 4v16"/><path d="M16 5h4.5v14H16z" fill="currentColor" opacity=".2" stroke="none"/></symbol>
+      <symbol id="al-pause" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></g></symbol>
+      <symbol id="al-play" viewBox="0 0 24 24"><path fill="currentColor" d="m6 4 13 8-13 8z"/></symbol>
+      <symbol id="al-fit" viewBox="0 0 24 24"><path d="M8.5 3H4a1 1 0 0 0-1 1v4.5M15.5 3H20a1 1 0 0 1 1 1v4.5M3 15.5V20a1 1 0 0 0 1 1h4.5M15.5 21H20a1 1 0 0 0 1-1v-4.5"/><rect x="7.6" y="7" width="8.8" height="10" rx="1"/></symbol>
+      <symbol id="al-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+      <symbol id="al-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+      <symbol id="al-reset" viewBox="0 0 24 24"><path d="M3.8 10a8.4 8.4 0 1 1 2.1 8M3.6 4.3V10h5.7"/></symbol>
+      <symbol id="al-brush" viewBox="0 0 24 24"><path d="M9 13c2.7-4.1 8.2-9.1 10.5-10.1 1.6-.6 2.3-.1 1.6 1.6C20 7.2 14.8 13 11.5 15.3M11.2 16.8c-.4 3.7-5 4.5-9 3.9 2.6-1.7 2.2-2.4 2.9-4.6 1-3.6 6.5-3.7 6.1.7Z" fill="currentColor" fill-opacity=".2"/></symbol>
+    </defs>
+  </svg>
+  <header class="topbar">
+    <div class="identity">
+      <svg class="signature" viewBox="0 0 36 33" aria-hidden="true">
+        <path fill="currentColor" d="M1.4 29.8C6.4 24 13.1 11.6 17.3 3.5c1.9-3.8 7.7-3 7.8 1.6.2 8.8 2.7 17.6 8.6 24.8-8.4-1.2-12.1-7.3-13.5-15.8l-.6-4.2C14 19.8 9.3 28 1.4 29.8Z"/>
+        <path d="M7 30.9q5-9.6 17-11.2c3.1-.4 5.8-.3 10.1.7C25.9 21 16.3 25 7 30.9Z" fill="currentColor"/>
+      </svg>
+      <span class="wordmark">ArtLab</span>
+      <span class="rule"></span>
+      <span class="live" role="status"><i></i><span>AI 创作中</span></span>
+    </div>
+    <div class="art-name">潮光回眸<span>.kra</span></div>
+    <div class="actions">
+      <button type="button" class="icon-btn show-panel" aria-label="展开图层" aria-controls="al-layers" data-tooltip="展开图层" hidden><svg><use href="#al-panel"/></svg></button>
+      <button type="button" class="take" data-tooltip="模拟接管 · Pause"><svg aria-hidden="true"><use href="#al-pause"/></svg><span>停止并接管</span></button>
+    </div>
+  </header>
+  <div class="room">
+    <div class="stage">
+      <div class="viewport" role="img" aria-label="《潮光回眸》分层预览，可滚轮缩放或拖动平移">
+        <div class="art"></div>
+      </div>
+      <div class="lens" role="group" aria-label="缩放画布">
+        <button type="button" class="icon-btn smaller" aria-label="缩小" data-tooltip="缩小"><svg><use href="#al-minus"/></svg></button>
+        <button type="button" class="scale" aria-label="原始大小" data-tooltip="原始大小">100%</button>
+        <button type="button" class="icon-btn larger" aria-label="放大" data-tooltip="放大"><svg><use href="#al-plus"/></svg></button>
+        <span class="rule"></span>
+        <button type="button" class="icon-btn fit" aria-label="适应窗口" data-tooltip="适应窗口"><svg><use href="#al-fit"/></svg></button>
+      </div>
+      <div class="missing" role="alert" hidden>未找到本机《潮光回眸》的分层素材</div>
+    </div>
+    <aside id="al-layers" aria-label="观赏图层">
+      <div class="panel-head">
+        <svg aria-hidden="true"><use href="#al-stack"/></svg>
+        <span>图层</span><span class="number">12</span>
+        <button type="button" class="icon-btn fold" aria-label="收起图层" aria-controls="al-layers" data-tooltip="收起图层"><svg><use href="#al-panel"/></svg></button>
+      </div>
+      <div class="stack"></div>
+      <div class="panel-foot">
+        <button type="button" class="reset"><svg aria-hidden="true"><use href="#al-reset"/></svg>恢复图层显示</button>
+      </div>
+    </aside>
+  </div>
+</div>
+<style>
+#artlab-viewer {
+  --surface:light-dark(#fcfcfd,#222328);
+  --mat:light-dark(#e8e9ed,#16171b);
+  --raised:light-dark(#fff,#2b2c32);
+  --ink:light-dark(#202128,#f2f2f6);
+  --normal:light-dark(#41424b,#d4d4de);
+  --soft:light-dark(#696a78,#a6a7b4);
+  --line:light-dark(#d9dbe3,#34353d);
+  --edge:light-dark(#dcdee5,#42434b);
+  --hover:light-dark(#f0f0f5,#33343b);
+  --accent:light-dark(#6050c3,#b8afff);
+  --picked:color-mix(in srgb,var(--accent) 15%,var(--surface));
+  --aura:light-dark(#188269,#66d5b1);
+  --noise:light-dark(#c8c9d0,#46464e);
+  --side:clamp(224px,22.6cqi,310px);
+  --grip:32px;
+  --thumb:40px;
+  --pad:clamp(13px,1.8cqi,30px);
+  font:14px/1.45 "Segoe UI Variable Text","Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans SC",sans-serif;
+  display:flex;flex-direction:column;height:clamp(614px,66vw,780px);width:100%;position:relative;
+  color:var(--ink);background:var(--mat);isolation:isolate;overflow:hidden;
+  border-radius:12px;border:1px solid var(--edge);container-type:inline-size;
+  user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;text-align:left;
+}
+#artlab-viewer,#artlab-viewer * {box-sizing:border-box}
+#artlab-viewer [hidden] {display:none!important}
+#artlab-viewer svg {display:block;flex-shrink:0}
+#artlab-viewer svg:not(.signature) {
+  width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.72;stroke-linecap:round;stroke-linejoin:round
+}
+#artlab-viewer button {
+  font:inherit;letter-spacing:inherit;color:inherit;display:inline-flex;justify-content:center;
+  align-items:center;gap:7px;background:transparent;border:0;padding:0;margin:0;position:relative;
+  border-radius:7px;white-space:nowrap;transition:background-color .14s,color .14s,box-shadow .14s;
+  touch-action:manipulation;
+}
+#artlab-viewer button:disabled {cursor:default}
+#artlab-viewer .icon-btn {height:var(--grip);width:var(--grip);flex-shrink:0;color:var(--soft)}
+#artlab-viewer .icon-btn:hover,#artlab-viewer .lens button:hover,
+#artlab-viewer .reset:hover:not(:disabled) {background:var(--hover);color:var(--ink)}
+#artlab-viewer .topbar {
+  height:clamp(55px,5.3cqi,68px);flex:none;display:grid;grid-template-columns:1fr auto 1fr;
+  align-items:center;background:var(--surface);border-bottom:1px solid var(--line);
+  padding:0 clamp(14px,1.9cqi,32px);position:relative;z-index:3;
+}
+#artlab-viewer .identity,#artlab-viewer .actions,#artlab-viewer .live,
+#artlab-viewer .panel-head,#artlab-viewer .lens {display:flex;align-items:center}
+#artlab-viewer .signature {width:29px;height:28px;color:var(--accent);margin-right:7px}
+#artlab-viewer .wordmark {font-size:19px;letter-spacing:-.65px;font-weight:650;line-height:1.1}
+#artlab-viewer .rule {height:17px;width:1px;background:var(--edge);margin:0 18px;flex:none}
+#artlab-viewer .live {gap:9px;font-size:13px;font-weight:500;color:var(--normal);white-space:nowrap}
+#artlab-viewer .live i {display:block;width:7px;height:7px;border-radius:50%;background:var(--aura);
+  box-shadow:0 0 0 4px color-mix(in srgb,var(--aura) 11%,transparent)}
+#artlab-viewer.paused .live i {background:#e6a254;box-shadow:none}
+#artlab-viewer .art-name {font-weight:500;font-size:14px;letter-spacing:.03em;color:var(--normal)}
+#artlab-viewer .art-name span {font-weight:400;letter-spacing:0;color:var(--soft)}
+#artlab-viewer .actions {justify-self:end;gap:13px}
+#artlab-viewer .take {
+  background:var(--picked);color:var(--accent);font-size:13px;line-height:1;
+  font-weight:600;border-radius:8px;height:max(34px,var(--grip));padding:0 14px 0 11px;
+}
+#artlab-viewer .take:hover {background:color-mix(in srgb,var(--accent) 23%,var(--surface))}
+#artlab-viewer .take svg {width:16px;height:16px}
+#artlab-viewer .room {display:flex;flex:1;min-height:0;position:relative}
+#artlab-viewer .stage {position:relative;min-width:0;flex:1;overflow:hidden}
+#artlab-viewer .viewport {position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab}
+#artlab-viewer .viewport:active {cursor:grabbing}
+#artlab-viewer .art,#artlab-viewer .thumb {
+  background-color:var(--noise);
+  background-image:conic-gradient(#ffffff14 25%,transparent 0 50%,#ffffff14 0 75%,transparent 0);
+  background-size:18px 18px;
+}
+#artlab-viewer .art {position:absolute;left:0;top:0;width:960px;height:1200px;pointer-events:none;
+  transform-origin:0 0;box-shadow:0 3px 16px #0002,0 8px 44px #0002;visibility:hidden}
+#artlab-viewer .art img {position:absolute;max-width:none;max-height:none;display:block}
+#artlab-viewer .missing {position:absolute;inset:20% 10%;display:grid;place-items:center;background:var(--surface)}
+#artlab-viewer .lens {position:absolute;bottom:var(--pad);left:var(--pad);padding:3px;
+  box-shadow:0 2px 10px #00000010;border:1px solid var(--edge);background:var(--raised);border-radius:10px}
+#artlab-viewer .lens .rule {height:16px;margin:0 4px}
+#artlab-viewer .stage.docked .lens {left:50%;transform:translateX(-50%);bottom:12px}
+#artlab-viewer .lens .icon-btn {color:var(--normal)}
+#artlab-viewer .lens .scale {font:500 13px/1 "Segoe UI","Microsoft YaHei UI",sans-serif;
+  height:var(--grip);min-width:52px;font-variant-numeric:tabular-nums}
+#artlab-viewer .lens svg {width:17px;height:17px}
+#artlab-viewer aside {width:var(--side);flex:none;display:flex;flex-direction:column;
+  background:var(--surface);border-left:1px solid var(--line);min-height:0;z-index:2}
+#artlab-viewer .panel-head {padding:0 12px 0 18px;flex:none;height:51px;gap:9px;
+  font-weight:600;border-bottom:1px solid var(--line)}
+#artlab-viewer .panel-head>svg {color:var(--normal)}
+#artlab-viewer .panel-head .number {font:400 12px/1 "Segoe UI",sans-serif;color:var(--soft)}
+#artlab-viewer .fold {margin-left:auto}
+#artlab-viewer .stack {display:flex;flex-direction:column;gap:2px;flex:1;min-height:0;overflow:auto;
+  scrollbar-color:var(--edge) transparent;scrollbar-width:thin;padding:9px 10px;overscroll-behavior:contain}
+#artlab-viewer .row {display:flex;align-items:center;color:var(--normal);border-radius:7px;
+  padding:0 2px;min-height:var(--grip);flex:0 1 clamp(46px,4.1cqi,56px)}
+#artlab-viewer .row:hover {background:var(--hover)}
+#artlab-viewer .row.group {flex-basis:38px;color:var(--ink)}
+#artlab-viewer .row.group:not(:first-child) {margin-top:5px}
+#artlab-viewer .row .label {height:100%;gap:11px;flex:1;min-width:0;justify-content:flex-start;
+  font-size:13px;padding-left:25px}
+#artlab-viewer .row.group .label {padding-left:6px;gap:8px;font-weight:600}
+#artlab-viewer .row .arrow {width:12px;height:12px;color:var(--soft)}
+#artlab-viewer .group [aria-expanded=true] .arrow {transform:rotate(90deg)}
+#artlab-viewer .row .folder {width:17px;height:17px;color:var(--soft)}
+#artlab-viewer .row .thumb {display:block;position:relative;width:var(--thumb);height:75%;
+  max-height:40px;min-height:22px;flex-shrink:0;overflow:hidden;border-radius:4px;background-size:9px 9px}
+#artlab-viewer .thumb img {width:100%;height:100%;object-fit:contain;display:block;pointer-events:none}
+#artlab-viewer .row .eye {color:var(--soft)}
+#artlab-viewer .row .eye svg {width:17px;height:17px}
+#artlab-viewer .row .eye:hover {background:color-mix(in srgb,var(--ink) 9%,transparent);color:var(--ink)}
+#artlab-viewer .row .brush {margin-left:auto;margin-right:4px;width:15px;height:15px;color:var(--accent)}
+#artlab-viewer .row.active {background:var(--picked);color:var(--accent)}
+#artlab-viewer .row.active .label {font-weight:600}
+#artlab-viewer .row.off .label {opacity:.48}
+#artlab-viewer .row.off .eye {opacity:.65}
+#artlab-viewer .row.off .eye:hover {opacity:1}
+#artlab-viewer .panel-foot {border-top:1px solid var(--line);padding:9px 12px;flex:none}
+#artlab-viewer .reset {width:100%;font-size:13px;font-weight:500;gap:7px;min-height:var(--grip);
+  color:var(--normal)}
+#artlab-viewer .reset:disabled {color:var(--soft)}
+#artlab-viewer .reset svg {width:15px;height:15px}
+#artlab-viewer.no-thumbs .row .thumb {display:none}
+#artlab-viewer.no-thumbs .row:not(.group) .label {padding-left:41px}
+@media (pointer:coarse) {#artlab-viewer {--grip:44px}}
+@media (pointer:fine) {
+  @container (max-width:1100px) {
+    #artlab-viewer .lens {left:12px}
+    #artlab-viewer .lens .icon-btn {width:27px}
+    #artlab-viewer .lens .scale {min-width:44px}
+  }
+}
+@container (min-width:1180px) {
+  #artlab-viewer .row .label {font-size:14px}
+  #artlab-viewer .row .thumb {width:46px}
+  #artlab-viewer .panel-head {font-size:15px}
+}
+@container (max-width:900px) {
+  #artlab-viewer .row .label {padding-left:18px;gap:8px}
+  #artlab-viewer .identity .rule {margin:0 13px}
+  #artlab-viewer .row .thumb {width:36px}
+  #artlab-viewer .stack {padding-left:7px;padding-right:7px}
+}
+@container (max-width:680px) {
+  #artlab-viewer aside {position:absolute;right:0;top:0;bottom:0;box-shadow:-6px 0 28px #0002;width:min(265px,84%)}
+  #artlab-viewer .art-name {display:none}
+  #artlab-viewer .topbar {grid-template-columns:auto 1fr}
+  #artlab-viewer .actions {gap:4px}
+  #artlab-viewer .take {padding:0 10px;gap:4px}
+  #artlab-viewer .lens {bottom:12px;left:12px}
+}
+@container (max-width:435px) {
+  #artlab-viewer .identity .wordmark,#artlab-viewer .identity .rule {display:none}
+  #artlab-viewer .signature {margin-right:12px;width:25px}
+  #artlab-viewer .topbar {padding:0 10px}
+  #artlab-viewer .live {font-size:12px;gap:6px}
+}
+</style>
+<script>
+(() => {
+  "use strict";
+  const root = document.getElementById("artlab-viewer");
+  const $ = selector => root.querySelector(selector);
+  const stage = $(".viewport"), artwork = $(".art"), panel = $("aside"), stack = $(".stack");
+  // Original plate numbers, native offsets and dimensions in bottom-to-top order.
+  const source = "../../artworks/潮光回眸/animation/Flow-12层/素材/";
+  const plates = [
+    ["海面",0,0,960,1200],["翅膀",543,185,417,537],["衣摆与后袖",0,793,960,407],
+    ["肩臂与上衣",236,479,724,721],["臂环与近袖",527,733,433,467],
+    ["肩后长发",128,161,832,786],["面部与刘海",75,120,636,914],["耳前鬓发",64,104,566,552],
+    ["逆光发丝",43,56,765,884],["双角",76,0,441,350],["颊侧垂发",159,207,552,827],["绳结与碎发",145,86,713,570]
+  ].map(([name,x,y,w,h],i) => {
+    const image = new Image(w,h);
+    image.alt = "";
+    image.draggable = false;
+    image.style.left = x+"px";
+    image.style.top = y+"px";
+    image.onerror = () => { $(".missing").hidden = false; };
+    image.src = source+"plate-"+String(i+1).padStart(3,"0")+".png";
+    artwork.append(image);
+    return {name,id:"p"+(i+1),image};
+  });
+  const groups = [
+    {name:"人物",id:"figure",layers:plates.slice(5).reverse()},
+    {name:"服饰",id:"clothes",layers:plates.slice(2,5).reverse()},
+    {name:"背景",id:"scene",layers:plates.slice(0,2).reverse()}
+  ];
+  const rows = groups.flatMap(g=>[g,...g.layers]);
+  const active = plates[8];
+  const ids = new Set(rows.map(r=>r.id));
+  const [artWidth,artHeight] = [960,1200];
+  let hidden = new Set(), folded = new Set(["clothes"]), solo = null, paused = false;
+  let panelChoice = null, w = 0, h = 0, fitScale = 1, scale = 1, dx = 0, dy = 0, fitting = true;
+  const icon = (name,cls="") => '<svg aria-hidden="true" class="'+cls+'"><use href="#al-'+name+'"/></svg>';
+  const shown = item => !hidden.has(item.id) && (!item.parent || !hidden.has(item.parent.id));
+  const pointers = new Map();
+  for (const group of groups) for (const child of group.layers) child.parent = group;
+  for (const item of rows) {
+    const node = item.row = document.createElement("div");
+    node.className = "row"+(item.layers ? " group" : "");
+    const subject = item.layers ? icon("chevron","arrow")+icon("folder","folder") : '<span class="thumb"></span>';
+    node.innerHTML = '<button type="button" class="label">'+subject+'<span>'+item.name+'</span>'+icon("brush","brush")+
+      '</button><button type="button" class="icon-btn eye">'+icon("eye")+'</button>';
+    const label = item.label = node.querySelector(".label");
+    const eye = item.eye = node.querySelector(".eye");
+    if (item.image) {
+      const thumb = new Image();
+      thumb.alt = ""; thumb.src = item.image.src;
+      node.querySelector(".thumb").append(thumb);
+    }
+    eye.setAttribute("data-tooltip","Alt + 单击可单独查看");
+    eye.onclick = e => toggle(item,e.altKey);
+    label.onclick = e => {
+      if (!item.layers || e.altKey) toggle(item,e.altKey);
+      else {
+        if (folded.has(item.id)) folded.delete(item.id); else folded.add(item.id);
+        update(); save();
+      }
+    };
+    stack.append(node);
+  }
+  function toggle(item,only) {
+    if (only) {
+      if (solo && solo.id === item.id) { hidden = solo.before; solo = null; }
+      else {
+        solo = {id:item.id,before:solo ? solo.before : new Set(hidden)};
+        const keep = new Set([item,item.parent,...(item.layers || [])]);
+        hidden = new Set(rows.filter(r=>!keep.has(r)).map(r=>r.id));
+      }
+    } else {
+      solo = null;
+      if (shown(item)) hidden.add(item.id);
+      else {
+        hidden.delete(item.id);
+        if (item.parent) hidden.delete(item.parent.id);
+        if (item.layers && item.layers.every(r=>hidden.has(r.id))) {
+          for (const child of item.layers) hidden.delete(child.id);
+        }
+      }
+    }
+    update(); save();
+  }
+  function update() {
+    for (const item of rows) {
+      const on = shown(item);
+      const painting = !paused && (item === active || (item === active.parent && folded.has(item.id)));
+      item.row.hidden = !!item.parent && folded.has(item.parent.id);
+      item.row.classList.toggle("active",painting);
+      item.row.classList.toggle("off",!on);
+      item.row.querySelector(".brush").style.display = painting ? "" : "none";
+      item.label.setAttribute("aria-label",item.name+(painting ? "，AI 正在绘制" : ""));
+      if (item.layers) item.label.setAttribute("aria-expanded",String(!folded.has(item.id)));
+      else item.image.hidden = !on;
+      item.eye.querySelector("use").setAttribute("href",on ? "#al-eye" : "#al-closed");
+      item.eye.setAttribute("aria-pressed",String(on));
+      item.eye.setAttribute("aria-label",item.name+"可见");
+    }
+    $(".reset").disabled = hidden.size===0;
+    root.classList.toggle("paused",paused);
+    $(".live span").textContent = paused ? "AI 已暂停" : "AI 创作中";
+    $(".take span").textContent = paused ? "返回观赏" : "停止并接管";
+    $(".take use").setAttribute("href",paused ? "#al-play" : "#al-pause");
+    $(".take").setAttribute("data-tooltip",paused ? "返回观赏样稿" : "模拟接管 · Pause");
+  }
+  $(".reset").onclick = () => {hidden.clear(); solo = null; update(); save();};
+  function setPanel(choice) {
+    panelChoice = choice;
+    panel.hidden = !(choice ?? (root.clientWidth > 680));
+    $(".show-panel").hidden = !panel.hidden;
+  }
+  $(".fold").onclick = () => {setPanel(false); $(".show-panel").focus({preventScroll:true}); save();};
+  $(".show-panel").onclick = () => {setPanel(true); $(".fold").focus({preventScroll:true}); save();};
+  $(".take").onclick = () => {paused=!paused; update(); save();};
+  // Viewer transforms never change the source pixels. dx and dy are in CSS pixels.
+  const clamp = (value,min,max) => Math.min(max,Math.max(min,value));
+  function position() {
+    const xLimit = Math.max(0,(w+artWidth*scale)/2-64);
+    const yLimit = Math.max(0,(h+artHeight*scale)/2-64);
+    dx=clamp(dx,-xLimit,xLimit); dy=clamp(dy,-yLimit,yLimit);
+    const x=(w-artWidth*scale)/2+dx, y=(h-artHeight*scale)/2+dy;
+    artwork.style.transform="translate("+x+"px,"+y+"px) scale("+scale+")";
+    artwork.style.visibility="visible";
+    $(".scale").textContent=Math.round(100*scale)+"%";
+    $(".smaller").disabled=scale<=Math.min(.1,fitScale);
+    $(".larger").disabled=scale>=8;
+  }
+  function resize() {
+    w=stage.clientWidth; h=stage.clientHeight;
+    if (!w || !h) return;
+    const pad=Math.max(10,Math.min(32,Math.round(h*.038),Math.round(w*.038)));
+    const lens=$(".lens");
+    const freeFit=Math.min((w-2*pad)/artWidth,(h-2*pad)/artHeight);
+    const inset=root.clientWidth<=1100 ? 12 : clamp(root.clientWidth*.018,13,30);
+    const reserve=(w-artWidth*freeFit)/2 < lens.offsetWidth+inset+5 &&
+      (h-artHeight*freeFit)/2 < lens.offsetHeight+inset+8 ? lens.offsetHeight+10 : 0;
+    $(".stage").classList.toggle("docked",!!reserve);
+    fitScale=Math.max(.01,Math.min((w-2*pad)/artWidth,(h-2*pad-reserve)/artHeight));
+    if (fitting) {scale=fitScale; dx=0; dy=-reserve/2;}
+    position();
+  }
+  function zoomTo(next,x=w/2,y=h/2) {
+    const current=scale;
+    scale=clamp(next,Math.min(.1,fitScale),8);
+    dx=(x-w/2)-(x-w/2-dx)*scale/current;
+    dy=(y-h/2)-(y-h/2-dy)*scale/current;
+    fitting=false; position();
+  }
+  function fit() {fitting=true;resize();save();}
+  $(".smaller").onclick=()=>{zoomTo(scale/1.25); save();};
+  $(".larger").onclick=()=>{zoomTo(scale*1.25); save();};
+  $(".scale").onclick=()=>{zoomTo(1); save();};
+  $(".fit").onclick=fit;
+  stage.ondblclick=fit;
+  stage.addEventListener("wheel",e=>{
+    e.preventDefault();
+    const box=stage.getBoundingClientRect();
+    const delta=e.deltaY*(e.deltaMode===1 ? 16 : e.deltaMode===2 ? h : 1);
+    zoomTo(scale*Math.exp(-clamp(delta,-160,160)*.0019),e.clientX-box.left,e.clientY-box.top);
+    save();
+  },{passive:false});
+  function gesture() {
+    const [a,b=a]=pointers.values();
+    return {x:(a.x+b.x)/2,y:(a.y+b.y)/2,dist:Math.hypot(a.x-b.x,a.y-b.y)};
+  }
+  stage.onpointerdown=e=>{
+    if (e.button!==0 && e.button!==1) return;
+    if (!panel.hidden && root.clientWidth<=680) { setPanel(false); save(); return; }
+    e.preventDefault();
+    stage.setPointerCapture(e.pointerId);
+    pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  };
+  stage.onpointermove=e=>{
+    if (!pointers.has(e.pointerId)) return;
+    const before=gesture();
+    pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    const after=gesture();
+    if (before.dist>1 && after.dist>1) {
+      const box=stage.getBoundingClientRect();
+      zoomTo(scale*after.dist/before.dist,before.x-box.left,before.y-box.top);
+    }
+    dx+=after.x-before.x; dy+=after.y-before.y; fitting=false;
+    position();
+  };
+  stage.onpointerup=stage.onpointercancel=stage.onlostpointercapture=e=>{
+    if (pointers.delete(e.pointerId)) save();
+  };
+  document.addEventListener("keydown",e=>{
+    if (document.activeElement !== document.body && !root.contains(document.activeElement)) return;
+    if (e.key==="Pause" && !paused && !e.repeat) $(".take").click();
+    if (e.key==="Escape" && !panel.hidden && root.clientWidth<=680) $(".fold").click();
+  });
+  let saveTimer;
+  function save() {
+    clearTimeout(saveTimer);
+    if (!window.openai?.setWidgetState) return;
+    saveTimer=setTimeout(()=>{
+      const data={version:1,paused,hidden:[...hidden],folded:[...folded],panelChoice,
+        solo:solo && {id:solo.id,before:[...solo.before]},fitting,scale,dx,dy};
+      window.openai.setWidgetState({modelContent:null,privateContent:data}).catch(()=>{});
+    },160);
+  }
+  function restore(snapshot) {
+    const s=snapshot?.privateContent;
+    const asSet=list=>new Set(Array.isArray(list) ? list.filter(id=>ids.has(id)) : []);
+    if (s?.version===1) {
+      hidden=asSet(s.hidden); folded=asSet(s.folded);
+      solo=ids.has(s.solo?.id) ? {id:s.solo.id,before:asSet(s.solo.before)} : null;
+      paused=s.paused===true;
+      panelChoice=typeof s.panelChoice==="boolean" ? s.panelChoice : null;
+      fitting=s.fitting!==false || ![s.scale,s.dx,s.dy].every(Number.isFinite);
+      if (!fitting) {scale=clamp(s.scale,.01,8);dx=s.dx;dy=s.dy;}
+    }
+    setPanel(panelChoice);update();resize();
+  }
+  restore(window.openai?.widgetState);
+  window.addEventListener("openai:set_globals",e=>{
+    const globals=e.detail?.globals;
+    if (globals && "widgetState" in globals) restore(globals.widgetState);
+  });
+  let narrow=root.clientWidth<=680;
+  new ResizeObserver(()=>{
+    const wasNarrow=narrow;
+    narrow=root.clientWidth<=680;
+    setPanel(wasNarrow!==narrow ? null : panelChoice);
+    resize();
+  }).observe(root);
+  new ResizeObserver(resize).observe(stage);
+  if (globalThis.Tweak) {
+    const style={theme:"auto",sidebar:242,thumbs:true};
+    const tweak=new Tweak({container:root,onChange:()=>{
+      root.style.colorScheme=style.theme==="auto" ? "" : style.theme;
+      panel.style.setProperty("--side",style.sidebar+"px");
+      root.classList.toggle("no-thumbs",!style.thumbs);
+    }});
+    tweak.addSelect(style,"theme",{label:"外观",options:[{label:"跟随系统",value:"auto"},{label:"深色",value:"dark"},{label:"浅色",value:"light"}]});
+    tweak.addSlider(style,"sidebar",{label:"图层栏宽度",min:222,max:302,step:4,unit:"px"});
+    tweak.addToggle(style,"thumbs",{label:"图层缩略图"});
+  }
+})();
+</script>
+<!-- viewer-end -->
+</body>
+</html>

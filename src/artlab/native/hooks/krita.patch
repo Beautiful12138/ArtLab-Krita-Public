@@ -1,0 +1,112 @@
+diff --git a/krita/main.cc b/krita/main.cc
+--- a/krita/main.cc
++++ b/krita/main.cc
+@@ -36,6 +36,7 @@
+ #include <kaboutdata.h>
+ 
+ #include <KisApplication.h>
++#include "app/KisAgentStartup.h"
+ #include <KisMainWindow.h>
+ #include <KisSupportedArchitectures.h>
+ #include <KisUsageLogger.h>
+@@ -216,6 +217,9 @@
+ 
+ extern "C" MAIN_EXPORT int MAIN_FN(int argc, char **argv)
+ {
++    KisAgentStartup startup;
++    if (!startup.prepare()) return 2;
++    const bool agentMode = startup.enabled();
+ #ifdef Q_OS_ANDROID
+     KisAndroidUtils::performInitialSetup();
+ #endif
+@@ -246,7 +250,8 @@
+     QString key = "Krita5" + QStandardPaths::writableLocation(QStandardPaths::HomeLocation).replace("/", "_");
+     key = key.replace(":", "_").replace("\\","_");
+ 
+-    QCoreApplication::setAttribute(Qt::AA_ShareOpenGLContexts, true);
++    key = agentMode ? startup.peerKey() : "ArtLab-" + key;
++    QCoreApplication::setAttribute(Qt::AA_ShareOpenGLContexts, !agentMode);
+ 
+     QCoreApplication::setAttribute(Qt::AA_DontCreateNativeWidgetSiblings, true);
+ #if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
+@@ -362,6 +367,8 @@
+     const QDir configPath(QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation));
+     QSettings kritarc(configPath.absoluteFilePath("kritadisplayrc"), QSettings::IniFormat);
+ 
++    if (agentMode) startup.configureDisplay(kritarc);
++
+     // KFI18N is broken on Android. See kswitchlanguagedialog_p.cpp for details.
+     // If/when removing this, also remove the matching logic from there!
+ #ifdef Q_OS_ANDROID
+@@ -376,6 +383,7 @@
+         // Create a temporary application to get the root
+         QCoreApplication app(argc, argv);
+         Q_UNUSED(app);
++        if (agentMode) startup.configureDialogs(configPath);
+         root = KoResourcePaths::getApplicationRoot();
+         QSettings languageoverride(configPath.absoluteFilePath("klanguageoverridesrc"), QSettings::IniFormat);
+         languageoverride.beginGroup("Language");
+@@ -384,8 +392,8 @@
+ 
+     bool enableOpenGLDebug = false;
+     bool openGLDebugSynchronous = false;
+-    bool logUsage = true;
+-    {
++    bool logUsage = !agentMode;
++    if (!agentMode) {
+         bool enableHighDpiScaling = kritarc.value("EnableHiDPI", true).toBool() || !qgetenv("KRITA_HIDPI").isEmpty();
+         // The AA_(Enable|Disable)HighDpiScaling attributes no longer have an
+         // effect on Qt6, high-DPI scaling is always enabled. To "disable" it,
+@@ -660,6 +668,7 @@
+ 
+     // first create the application so we can create a pixmap
+     KisApplication app(key, argc, argv);
++    if (agentMode && !startup.initializeApplication()) return 2;
+ 
+ #if defined Q_OS_WIN && QT_VERSION > QT_VERSION_CHECK(6, 0, 0)
+     const bool forceWinTab = !KisConfig::useWin8PointerInputNoApp(&kritarc);
+@@ -673,7 +682,7 @@
+     installTranslators(app);
+ 
+     KisUsageLogger::writeHeader();
+-    KisOpenGL::initialize();
++    if (!agentMode) KisOpenGL::initialize();
+ 
+ #ifdef HAVE_SET_HAS_BORDER_IN_FULL_SCREEN_DEFAULT
+     if (QCoreApplication::testAttribute(Qt::AA_UseDesktopOpenGL)) {
+@@ -759,7 +768,7 @@
+ #if defined HAVE_KCRASH
+     KCrash::initialize();
+ #elif defined USE_DRMINGW
+-    tryInitDrMingw();
++    if (!agentMode) tryInitDrMingw();
+ #endif
+ #if defined Q_OS_ANDROID
+     // because we need qApp
+@@ -780,6 +789,7 @@
+     KisApplicationArguments args(app);
+ 
+     if (app.isRunning()) {
++        if (agentMode) return 2;
+         // only pass arguments to main instance if they are not for batch processing
+         // any batch processing would be done in this separate instance
+         const bool batchRun = args.exportAs() || args.exportSequence();
+@@ -809,7 +819,7 @@
+     app.installEventFilter(KisQtWidgetsTweaker::instance());
+     app.setDesktopFileName(QStringLiteral("org.kde.krita"));
+ 
+-    if (!args.noSplash()) {
++    if (!agentMode && !args.noSplash()) {
+         QWidget *splash = new KisSplashScreen(480);
+         app.setSplashScreen(splash);
+     }
+@@ -872,6 +882,9 @@
+         return 1;
+     }
+ 
++    if (agentMode && !startup.start(KisPart::instance()->currentMainwindow())) return 2;
++    if (!agentMode && !args.exportAs() && !args.exportSequence()) startup.startForeground();
++
+     // Single-application handling. Other instances of Krita send messages to
+     // this instance if the user starts it again, passing relevant arguments
+     // like files to open along. Messages received during startup are queued

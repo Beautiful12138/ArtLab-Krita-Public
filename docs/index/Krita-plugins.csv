@@ -1,0 +1,172 @@
+﻿ID,服务类型,库,元数据
+AssistantTool,Krita/Tool,kritaassistanttool,plugins/assistants/Assistants/kritaassistanttool.json
+Some extensions to color spaces,Krita/ColorSpaceExtension,krita_colorspaces_extensions,plugins/color/colorspaceextensions/krita_colorspaces_extensions_plugin.json
+LCMS Color Management Engine for Pigment,Krita/ColorSpace,kritalcmsengine,plugins/color/lcms2engine/kolcmsengine.json
+ColorSelectorNG,Krita/Dock,kritacolorselectorng,plugins/dockers/advancedcolorselector/krita_colorselectorng.json
+Animation Docker,Krita/Dock,kritaanimationdocker,plugins/dockers/animation/krita_animationdocker.json
+Arrange Docker,Krita/Dock,kritaarrangedocker,plugins/dockers/arrangedocker/krita_arrangedocker.json
+Artistic color selector,Krita/Dock,kritaartisticcolorselector,plugins/dockers/artisticcolorselector/krita_artisticcolorselector.json
+Brush HUD Docker,Krita/Dock,kritabrushhud,plugins/dockers/brushhud/krita_brushhud.json
+Channel Docker,Krita/Dock,kritachanneldocker,plugins/dockers/channeldocker/krita_channeldocker.json
+Composition Docker,Krita/Dock,kritacompositiondocker,plugins/dockers/compositiondocker/krita_compositiondocker.json
+DigitalMixer,Krita/Dock,kritadigitalmixer,plugins/dockers/digitalmixer/krita_digitalmixer.json
+Gamut masks,Krita/Dock,kritagamutmask,plugins/dockers/gamutmask/krita_gamutmask.json
+Grid Docker,Krita/Dock,kritagriddocker,plugins/dockers/griddocker/krita_griddocker.json
+Histogram Docker,Krita/Dock,kritahistogramdocker,plugins/dockers/histogram/krita_histogramdocker.json
+Krita Undo History Docker plugin,Krita/Dock,kritahistorydocker,plugins/dockers/historydocker/kritahistorydocker.json
+Layer Docker,Krita/Dock,kritalayerdocker,plugins/dockers/layerdocker/kritalayerdocker.json
+Log Docker,Krita/Dock,kritalogdocker,plugins/dockers/logdocker/krita_logdocker.json
+Lut Docker,Krita/Dock,kritalutdocker,plugins/dockers/lut/krita_lutdocker.json
+Overview Docker,Krita/Dock,kritaoverviewdocker,plugins/dockers/overview/krita_overviewdocker.json
+Palette Docker,Krita/Dock,kritapalettedocker,plugins/dockers/palettedocker/krita_palettedocker.json
+Pattern Docker,Krita/Dock,kritapatterndocker,plugins/dockers/patterndocker/krita_patterndocker.json
+Preset Docker,Krita/Dock,kritapresetdocker,plugins/dockers/presetdocker/krita_presetdocker.json
+Preset History Docker,Krita/Dock,kritapresethistory,plugins/dockers/presethistory/krita_presethistory.json
+Recorder Docker,Krita/Dock,kritarecorderdocker,plugins/dockers/recorder/krita_recorderdocker.json
+SmallColorSelector,Krita/Dock,kritasmallcolorselector,plugins/dockers/smallcolorselector/krita_smallcolorselector.json
+Krita Snapshot Docker plugin,Krita/Dock,kritasnapshotdocker,plugins/dockers/snapshotdocker/kritasnapshotdocker.json
+SpecificColorSelector,Krita/Dock,kritaspecificcolorselector,plugins/dockers/specificcolorselector/krita_specificcolorselector.json
+Storyboard Docker,Krita/Dock,kritastoryboarddocker,plugins/dockers/storyboarddocker/krita_storyboarddocker.json
+SVG Collection Docker,Krita/Dock,kritasvgcollectiondocker,plugins/dockers/svgcollectiondocker/svgcollectiondocker.json
+Taskset Docker,Krita/Dock,kritatasksetdocker,plugins/dockers/tasksetdocker/krita_tasksetdocker.json
+Text Properties Docker,Krita/Dock,kritatextproperties,plugins/dockers/textproperties/krita_textproperties.json
+Touch Docker,Krita/Dock,kritatouchdocker.json,plugins/dockers/touchdocker/kritatouchdocker.json
+WGColorSelector,Krita/Dock,kritawgcolorselector,plugins/dockers/widegamutcolorselector/krita_widegamutcolorselector.json
+Buginfo Plugin,Krita/ViewPlugin,kritabuginfo,plugins/extensions/buginfo/kritabuginfo.json
+Clones Array Plugin,Krita/ViewPlugin,kritaclonesarray,plugins/extensions/clonesarray/kritaclonesarray.json
+Colorrange,Krita/ViewPlugin,kritacolorrange,plugins/extensions/colorrange/kritacolorrange.json
+Colorspace Conversion,Krita/ViewPlugin,kritacolorspaceconversion,plugins/extensions/colorspaceconversion/kritacolorspaceconversion.json
+Cache Db Explorer Plugin,Krita/ViewPlugin,kritadbexplorer,plugins/extensions/dbexplorer/kritadbexplorer.json
+Image Splitter,Krita/ViewPlugin,kritaimagesplit,plugins/extensions/imagesplit/kritaimagesplit.json
+Quick Layergroup Switcher,Krita/ViewPlugin,kritalayergroupswitcher,plugins/extensions/layergroupswitcher/kritalayergroupswitcher.json
+Layer Splitter,Krita/ViewPlugin,kritalayersplit,plugins/extensions/layersplit/kritalayersplit.json
+metadataeditor,Krita/ViewPlugin,kritametadataeditor,plugins/extensions/metadataeditor/kritametadataeditor.json
+Modify Selection,Krita/ViewPlugin,kritamodifyselection,plugins/extensions/modify_selection/kritamodifyselection.json
+Offset Image Plugin,Krita/ViewPlugin,kritaoffsetimage,plugins/extensions/offsetimage/kritaoffsetimage.json
+Python Plugin Manager,Krita/ApplicationPlugin,kritapykrita,plugins/extensions/pykrita/plugin/kritapykrita.json
+G'Mic Plugin,Krita/ViewPlugin,kritagmic-qt,plugins/extensions/qmic/kritaqmic.json
+Resource Manager,Krita/ViewPlugin,kritaresourcemanager,plugins/extensions/resourcemanager/kritaresourcemanager.json
+Rotate Image Plugin,Krita/ViewPlugin,kritarotateimage,plugins/extensions/rotateimage/kritarotateimage.json
+Sample Screen Color Plugin,Krita/ViewPlugin,kritasamplescreencolor,plugins/extensions/samplescreencolor/kritasamplescreencolor.json
+Separate Channels Plugin,Krita/ViewPlugin,kritaseparatechannels,plugins/extensions/separate_channels/kritaseparatechannels.json
+Shear Image Plugin,Krita/ViewPlugin,kritashearimage,plugins/extensions/shearimage/kritashearimage.json
+S-Pen Settings,Krita/ViewPlugin,kritaspensettings,plugins/extensions/spensettings/kritaspensettings.json
+Wavelet decomposer,Krita/ViewPlugin,kritawaveletdecompose,plugins/extensions/waveletdecompose/kritawaveletdecompose.json
+ASC CDL Color Balance,Krita/Filter,kritaasccdl,plugins/filters/asccdl/kritaasccdl.json
+Convolution Filters (Extension),Krita/Filter,kritablurfilter,plugins/filters/blur/kritablurfilter.json
+Color Filters (Extension),Krita/Filter,kritaextensioncolorsfilters,plugins/filters/colors/kritaextensioncolorsfilters.json
+Color Filters,Krita/Filter,kritacolorsfilters,plugins/filters/colorsfilters/kritacolorsfilter.json
+Convert Height To Normal Map Filter,Krita/Filter,kritaconvertheighttonormalmap,plugins/filters/convertheightnormalmap/kritaconvertheighttonormalmap.json
+Convolution Filters,Krita/Filter,kritaconvolutionfilters,plugins/filters/convolutionfilters/kritaconvolutionfilters.json
+Dodge and Burn Filter,Krita/Filter,kritadodgeburn,plugins/filters/dodgeburn/kritadodgeburn.json
+Edge Detection Filter,Krita/Filter,kritaedgedetection,plugins/filters/edgedetection/kritaedgedetection.json
+Emboss Filter,Krita/Filter,kritaembossfilter,plugins/filters/embossfilter/kritaembossfilter.json
+Invert Filter,Krita/Filter,kritaexample,plugins/filters/example/kritaexample.json
+Color Transfer Filter,Krita/Filter,kritafastcolortransferfilter,plugins/filters/fastcolortransfer/kritafastcolortransfer.json
+Gaussian High Pass Filter,Krita/Filter,kritagaussianhighpass,plugins/filters/gaussianhighpass/kritagaussianhighpassfilter.json
+Gradient Map Filter,Krita/Filter,KritaGradientMapFilter,plugins/filters/gradientmap/KritaGradientMapFilter.json
+Halftone Filter,Krita/Filter,KritaHalftoneFilter,plugins/filters/halftone/KritaHalftone.json
+Enhancement Filters,Krita/Filter,kritaimageenhancement,plugins/filters/imageenhancement/kritaimageenhancement.json
+Index Colors Filter,Krita/Filter,kritaindexcolors,plugins/filters/indexcolors/kritaindexcolors.json
+levels,Krita/Filter,kritalevelfilter,plugins/filters/levelfilter/kritalevelsfilter.json
+Noise Filter,Krita/Filter,kritanoisefilter,plugins/filters/noisefilter/kritanoisefilter.json
+Normalize Filter,Krita/Filter,kritanormalize,plugins/filters/normalize/kritanormalize.json
+Oilpaint Filter,Krita/Filter,kritaoilpaintfilter,plugins/filters/oilpaintfilter/kritaoilpaintfilter.json
+Palettize Filter,Krita/Filter,kritapalettize,plugins/filters/palettize/kritapalettize.json
+Phong Bumpmap Filter,Krita/Filter,kritaphongbumpmap,plugins/filters/phongbumpmap/kritaphongbumpmapfilter.json
+Pixelize Filter,Krita/Filter,kritapixelizefilter,plugins/filters/pixelizefilter/kritapixelizefilter.json
+Posterize Filter,Krita/Filter,kritaposterize,plugins/filters/posterize/kritaposterize.json
+Propagate Colors Filter,Krita/Filter,KritaPropagateColorsFilter,plugins/filters/propagatecolors/kritapropagatecolorsfilter.json
+Raindrops Filter,Krita/Filter,kritaraindropsfilter,plugins/filters/raindropsfilter/kritaraindropsfilter.json
+Random pick Filter,Krita/Filter,kritarandompickfilter,plugins/filters/randompickfilter/kritarandompickfilter.json
+Reset Transparent Filter,Krita/Filter,kritaresettransparent,plugins/filters/resettransparent/kritaresettransparent.json
+Round Corners Filter,Krita/Filter,kritaroundcornersfilter,plugins/filters/roundcorners/kritaroundcornersfilter.json
+Small Tiles Filter,Krita/Filter,kritasmalltilesfilter,plugins/filters/smalltilesfilter/kritasmalltilesfilter.json
+Threshold Filter,Krita/Filter,kritathreshold,plugins/filters/threshold/kritathreshold.json
+Tone Gamut Map Filter,Krita/Filter,kritatonegamutmapfilter,plugins/filters/tonegamutmap/kritatonegamutmapfilter.json
+Image enhancement Filters (Extension),Krita/Filter,kritaunsharpfilter,plugins/filters/unsharp/kritaunsharpfilter.json
+Wave Filter,Krita/Filter,kritawavefilter,plugins/filters/wavefilter/kritawavefilter.json
+Static Vector Shape,Krita/Flake,krita_shape_image,plugins/flake/imageshape/krita_shape_image.json
+Path Shapes,Krita/Shape,krita_shape_paths,plugins/flake/pathshapes/calligra_shape_paths.json
+Gradient Generator,Krita/Generator,KritaGradientGenerator,plugins/generators/gradient/KritaGradientGenerator.json
+Multigrid Pattern Generator,Krita/Generator,kritamultigridpatterngenerator,plugins/generators/multigridpattern/kritamultigridpatterngenerator.json
+Solid Pattern Layer,Krita/Generator,kritapatterngenerator,plugins/generators/pattern/kritapatterngenerator.json
+Screentone Generator,Krita/Generator,KritaScreentoneGenerator,plugins/generators/screentone/KritaScreentoneGenerator.json
+SeExpr Generator,Krita/Generator,kritaseexprgenerator,plugins/generators/seexpr/generator.json
+Simplex Noise Generator,Krita/Generator,kritasimplexnoisegenerator,plugins/generators/simplexnoise/kritasimplexnoisegenerator.json
+Solid Color Generator,Krita/Generator,kritacolorgenerator,plugins/generators/solid/kritacolorgenerator.json
+Krita Brush Export Filter,Krita/FileFilter,,plugins/impex/brush/krita_brush_export.json
+Krita Brush Import Filter,Krita/FileFilter,,plugins/impex/brush/krita_brush_import.json
+Krita CSV Export Filter,Krita/FileFilter,kritacsvexport,plugins/impex/csv/krita_csv_export.json
+Krita CSV Import Filter,Krita/FileFilter,kritacsvimport,plugins/impex/csv/krita_csv_import.json
+Krita exr Export Filter,Krita/FileFilter,kritaexrexport,plugins/impex/exr/krita_exr_export.json
+Krita exr Import Filter,Krita/FileFilter,kritaexrimport,plugins/impex/exr/krita_exr_import.json
+Krita GIF Export Filter,Krita/FileFilter,kritagifexport,plugins/impex/gif/krita_gif_export.json
+Krita GIF Import Filter,Krita/FileFilter,kritagifimport,plugins/impex/gif/krita_gif_import.json
+Krita HEIF Export Filter,Krita/FileFilter,kritaheifexport,plugins/impex/heif/krita_heif_export.json
+Krita HEIF Import Filter,Krita/FileFilter,kritaheifimport,plugins/impex/heif/krita_heif_import.json
+Krita Heightmap Export Filter,Krita/FileFilter,kritaheightmapexport,plugins/impex/heightmap/krita_heightmap_export.json
+Krita Heightmap Import Filter,Krita/FileFilter,kritaheightmapimport,plugins/impex/heightmap/krita_heightmap_import.json
+Krita jpeg2000 Import Filter,Krita/FileFilter,kritajp2import,plugins/impex/jp2/krita_jp2_import.json
+Krita JPEG Export Filter,Krita/FileFilter,kritajpegexport,plugins/impex/jpeg/krita_jpeg_export.json
+Krita JPEG Import Filter,Krita/FileFilter,kritajpegimport,plugins/impex/jpeg/krita_jpeg_import.json
+Krita JPEG-XL Export Filter,Krita/FileFilter,kritajxlexport,plugins/impex/jxl/krita_jxl_export.json
+Krita JPEG-XL Import Filter,Krita/FileFilter,kritajxlimport,plugins/impex/jxl/krita_jxl_import.json
+Krita Native Export Filter,Krita/FileFilter,kritakraexport,plugins/impex/kra/krita_kra_export.json
+Krita Native Import Filter,Krita/FileFilter,kritakraimport,plugins/impex/kra/krita_kra_import.json
+Krita Archival Export Filter,Krita/FileFilter,kritakrzexport,plugins/impex/krz/krita_krz_export.json
+Krita ora Export Filter,Krita/FileFilter,kritaoraexport,plugins/impex/ora/krita_ora_export.json
+Krita ora Import Filter,Krita/FileFilter,kritaoraimport,plugins/impex/ora/krita_ora_import.json
+Krita PDF Import Filter,Krita/FileFilter,kritapdfimport,plugins/impex/pdf/krita_pdf_import.json
+Krita PNG Export Filter,Krita/FileFilter,kritapngexport,plugins/impex/png/krita_png_export.json
+Krita PNG Import Filter,Krita/FileFilter,kritapngimport,plugins/impex/png/krita_png_import.json
+Krita PhotoShop Export Filter,Krita/FileFilter,kritapsdexport,plugins/impex/psd/krita_psd_export.json
+Krita PhotoShop Import Filter,Krita/FileFilter,kritapsdimport,plugins/impex/psd/krita_psd_import.json
+Krita QImageIO Export Filter,Krita/FileFilter,kritaqimageioexport,plugins/impex/qimageio/krita_qimageio_export.json
+Krita QImageIO Import Filter,Krita/FileFilter,kritaqimageioimport,plugins/impex/qimageio/krita_qimageio_import.json
+Krita QML Export Filter,Krita/FileFilter,kritaqmlexport,plugins/impex/qml/krita_qml_export.json
+Krita RAW Import Filter,Krita/FileFilter,krita_raw_import,plugins/impex/raw/krita_raw_import.json
+Krita RGBE Export Filter,Krita/FileFilter,kritargbeexport,plugins/impex/rgbe/krita_rgbe_export.json
+Krita RGBE Import Filter,Krita/FileFilter,kritargbeimport,plugins/impex/rgbe/krita_rgbe_import.json
+Krita Spriter Export Filter,Krita/FileFilter,kritaspriterexport,plugins/impex/spriter/krita_spriter_export.json
+Krita SVG Import Filter,Krita/FileFilter,kritasvgimport,plugins/impex/svg/krita_svg_import.json
+Krita TGA Export Filter,Krita/FileFilter,kritatgaexport,plugins/impex/tga/krita_tga_export.json
+Krita TGA Import Filter,Krita/FileFilter,kritatgaimport,plugins/impex/tga/krita_tga_import.json
+Krita TIFF Export Filter,Krita/FileFilter,kritatiffexport,plugins/impex/tiff/krita_tiff_export.json
+Krita TIFF Import Filter,Krita/FileFilter,kritatiffimport,plugins/impex/tiff/krita_tiff_import.json
+Krita WebP Export Filter,Krita/FileFilter,kritawebpexport,plugins/impex/webp/krita_webp_export.json
+Krita WebP Import Filter,Krita/FileFilter,kritawebpimport,plugins/impex/webp/krita_webp_import.json
+EXIF,Krita/Metadata,kritaexif,plugins/metadata/exif/kritaexif.json
+IPTC,Krita/Metadata,kritaiptc,plugins/metadata/iptc/kritaiptc.json
+XMP,Krita/Metadata,kritaxmp,plugins/metadata/xmp/kritaxmp.json
+Color Smudge Brush,Krita/Paintop,kritacolorsmudgepaintop,plugins/paintops/colorsmudge/kritacolorsmudgepaintop.json
+Curve brush,Krita/Paintop,kritacurvepaintop,plugins/paintops/curvebrush/kritacurvepaintop.json
+Default Paint Operations,Krita/Paintop,kritadefaultpaintops,plugins/paintops/defaultpaintops/kritadefaultpaintops.json
+Deform brush,Krita/Paintop,kritadeformpaintop,plugins/paintops/deform/kritadeformpaintop.json
+Experiment,Krita/Paintop,kritaexperimentpaintop,plugins/paintops/experiment/kritaexperimentpaintop.json
+Filter Op,Krita/Paintop,kritafilterop,plugins/paintops/filterop/kritafilterop.json
+Grid Brush,Krita/Paintop,kritagridpaintop,plugins/paintops/gridbrush/kritagridpaintop.json
+Hairy brushes,Krita/Paintop,kritahairypaintop,plugins/paintops/hairy/kritahairypaintop.json
+Hatching brush,Krita/Paintop,kritahatchingpaintop,plugins/paintops/hatching/kritahatchingpaintop.json
+MyPaint Brush,Krita/Paintop,kritamypaintop,plugins/paintops/mypaint/kritamypaintop.json
+Particle brush,Krita/Paintop,kritaparticlepaintop,plugins/paintops/particle/kritaparticlepaintop.json
+Round Marker Brush (Quick Brush),Krita/Paintop,kritaroundmarkerpaintop,plugins/paintops/roundmarker/kritaroundmarkerpaintop.json
+Sketch brush,Krita/Paintop,kritasketchpaintop,plugins/paintops/sketch/kritasketchpaintop.json
+Spray,Krita/Paintop,kritaspraypaintop,plugins/paintops/spray/kritaspraypaintop.json
+Tangent Normal Brush,Krita/Paintop,kritatangentnormalpaintop,plugins/paintops/tangentnormal/kritatangentnormalpaintop.json
+kritaplatformwayland,Krita/PlatformPlugin,kritaplatformwayland,plugins/platforms/wayland/kritaplatformwayland.json
+kritaplatformxcb,Krita/PlatformPlugin,kritaplatformxcb,plugins/platforms/xcb/kritaplatformxcb.json
+Default Tools,Krita/Tool,kritadefaulttools,plugins/tools/basictools/kritadefaulttools.json
+Default Flake Tools,Krita/Tool,krita_flaketools,plugins/tools/defaulttool/calligra_tool_defaults.json
+Karbon Tools,Krita/Tool,krita_karbon_tools,plugins/tools/karbonplugins/tools/karbon_tools.json
+Selection Tools,Krita/Tool,kritaselectiontools,plugins/tools/selectiontools/kritaselectiontools.json
+SvgTextTool,Krita/Tool,krita_tool_svgtext,plugins/tools/svgtexttool/krita_tool_svgtext.json
+Crop Tool,Krita/Tool,kritatoolcrop,plugins/tools/tool_crop/kritatoolcrop.json
+Dyna Tool,Krita/Tool,kritatooldyna,plugins/tools/tool_dyna/kritatooldyna.json
+Enclose and Fill Tool,Krita/Tool,kritatoolencloseandfill,plugins/tools/tool_enclose_and_fill/kritatoolencloseandfill.json
+Knife Tool,Krita/Tool,kritatoolknife,plugins/tools/tool_knife/kritatoolknife.json
+Lazy Brush Tool,Krita/Tool,kritatoollazybrush,plugins/tools/tool_lazybrush/kritatoollazybrush.json
+Polygon Tool,Krita/Tool,kritatoolpolygon,plugins/tools/tool_polygon/kritatoolpolygon.json
+Polyline Tool,Krita/Tool,kritatoolpolyline,plugins/tools/tool_polyline/kritatoolpolyline.json
+Inpaint Tool,Krita/Tool,kritatoolsmartpatch,plugins/tools/tool_smart_patch/kritatoolsmartpatch.json
+Transform Tool,Krita/Tool,kritatooltransform,plugins/tools/tool_transform2/kritatooltransform.json

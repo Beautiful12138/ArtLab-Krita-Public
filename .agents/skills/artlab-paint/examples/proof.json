@@ -1,0 +1,13 @@
+{
+  "target_layer": "Base",
+  "crop_rect": {"x": 0, "y": 0, "width": 192, "height": 128},
+  "preset_name": "b) Basic-5 Size",
+  "size": 15, "color": "#CA405D", "bezier": true,
+  "points": [{"x": 19, "y": 84}, {"x": 44, "y": 109}, {"x": 97, "y": 44}, {"x": 175, "y": 41}],
+  "dynamics": {"size": [0.06, 1, 0.4, 0.02], "speed": [1, 0.5, 2]},
+  "variants": [
+    {"opacity": 0.4},
+    {"color": "#8950C2", "dynamics": {"size": [0.1, 0.25, 0.95], "opacity": [1, 0.25]}},
+    {"color": "#176D99", "size": 8, "dynamics": {"flow": [0.05, 0.1, 1]}}
+  ]
+}

@@ -1,0 +1,720 @@
+﻿ID,名称,分类,源文件
+object_order_raise,&Raise,Interaction Tool,krita/data/actions/InteractionTool.action
+object_align_horizontal_right,Align Right,Interaction Tool,krita/data/actions/InteractionTool.action
+object_ungroup,Ungroup shapes,Interaction Tool,krita/data/actions/InteractionTool.action
+object_order_back,Send to &Back,Interaction Tool,krita/data/actions/InteractionTool.action
+object_order_front,Bring to &Front,Interaction Tool,krita/data/actions/InteractionTool.action
+object_align_vertical_center,Vertically Center,Interaction Tool,krita/data/actions/InteractionTool.action
+object_group,Group shapes,Interaction Tool,krita/data/actions/InteractionTool.action
+object_align_horizontal_left,Align Left,Interaction Tool,krita/data/actions/InteractionTool.action
+object_align_vertical_top,Align Top,Interaction Tool,krita/data/actions/InteractionTool.action
+object_align_horizontal_center,Horizontally Center,Interaction Tool,krita/data/actions/InteractionTool.action
+object_order_lower,&Lower,Interaction Tool,krita/data/actions/InteractionTool.action
+object_align_vertical_bottom,Align Bottom,Interaction Tool,krita/data/actions/InteractionTool.action
+object_distribute_horizontal_left,Distribute Left,Interaction Tool,krita/data/actions/InteractionTool.action
+object_distribute_horizontal_center,Distribute Centers Horizontally,Interaction Tool,krita/data/actions/InteractionTool.action
+object_distribute_horizontal_right,Distribute Right,Interaction Tool,krita/data/actions/InteractionTool.action
+object_distribute_horizontal_gaps,Distribute Horizontal Gap,Interaction Tool,krita/data/actions/InteractionTool.action
+object_distribute_vertical_top,Distribute Top,Interaction Tool,krita/data/actions/InteractionTool.action
+object_distribute_vertical_center,Distribute Centers Vertically,Interaction Tool,krita/data/actions/InteractionTool.action
+object_distribute_vertical_bottom,Distribute Bottom,Interaction Tool,krita/data/actions/InteractionTool.action
+object_distribute_vertical_gaps,Distribute Vertical Gap,Interaction Tool,krita/data/actions/InteractionTool.action
+object_transform_rotate_90_cw,Rotate 90° CW,Interaction Tool,krita/data/actions/InteractionTool.action
+object_transform_rotate_90_ccw,Rotate 90° CCW,Interaction Tool,krita/data/actions/InteractionTool.action
+object_transform_rotate_180,Rotate 180°,Interaction Tool,krita/data/actions/InteractionTool.action
+object_transform_mirror_horizontally,Mirror Horizontally,Interaction Tool,krita/data/actions/InteractionTool.action
+object_transform_mirror_vertically,Mirror Vertically,Interaction Tool,krita/data/actions/InteractionTool.action
+object_transform_reset,Reset Transformations,Interaction Tool,krita/data/actions/InteractionTool.action
+object_unite,Unite,Interaction Tool,krita/data/actions/InteractionTool.action
+object_intersect,Intersect,Interaction Tool,krita/data/actions/InteractionTool.action
+object_subtract,Subtract,Interaction Tool,krita/data/actions/InteractionTool.action
+object_split,Split,Interaction Tool,krita/data/actions/InteractionTool.action
+text_type_preformatted,Convert Text To Preformatted,Interaction Tool,krita/data/actions/InteractionTool.action
+text_type_inline_wrap,Convert Text To Inline Wrapped,Interaction Tool,krita/data/actions/InteractionTool.action
+text_type_pre_positioned,Convert Text To Pre-positioned,Interaction Tool,krita/data/actions/InteractionTool.action
+add_shape_to_flow_area,Flow Text in Shape,Interaction Tool,krita/data/actions/InteractionTool.action
+subtract_shape_from_flow_area,Subtract Shape from Text Chain,Interaction Tool,krita/data/actions/InteractionTool.action
+put_text_on_path,Put Text On Path,Interaction Tool,krita/data/actions/InteractionTool.action
+remove_shapes_from_text_flow,Remove Shapes from Text Chain,Interaction Tool,krita/data/actions/InteractionTool.action
+flow_shape_type_toggle,Toggle Flow Shape Type,Interaction Tool,krita/data/actions/InteractionTool.action
+flow_shape_order_back,Set Flow Shape as Last,Interaction Tool,krita/data/actions/InteractionTool.action
+flow_shape_order_earlier,Move Shape Earlier In Chain.,Interaction Tool,krita/data/actions/InteractionTool.action
+flow_shape_order_later,Move Shape Later In Chain.,Interaction Tool,krita/data/actions/InteractionTool.action
+flow_shape_order_front,Set Shape As First In Chain,Interaction Tool,krita/data/actions/InteractionTool.action
+movetool-move-up,Move up,Path Tool,krita/data/actions/MoveTool.action
+movetool-move-down,Move down,Path Tool,krita/data/actions/MoveTool.action
+movetool-show-coordinates,Show Coordinates,Path Tool,krita/data/actions/MoveTool.action
+movetool-move-left,Move left,Path Tool,krita/data/actions/MoveTool.action
+movetool-move-right,,Path Tool,krita/data/actions/MoveTool.action
+movetool-move-up-more,Move up more,Path Tool,krita/data/actions/MoveTool.action
+movetool-move-down-more,Move down more,Path Tool,krita/data/actions/MoveTool.action
+movetool-move-left-more,Move left more,Path Tool,krita/data/actions/MoveTool.action
+movetool-move-right-more,Move right more,Path Tool,krita/data/actions/MoveTool.action
+convert-to-path,To Path,Path Tool,krita/data/actions/PathTool.action
+pathpoint-remove,Remove point,Path Tool,krita/data/actions/PathTool.action
+path-break-segment,Break at segment,Path Tool,krita/data/actions/PathTool.action
+pathsegment-line,Segment to Line,Path Tool,krita/data/actions/PathTool.action
+path-break-point,Break at point,Path Tool,krita/data/actions/PathTool.action
+path-break-selection,Break at selection,Path Tool,krita/data/actions/PathTool.action
+pathpoint-line,Make line point,Path Tool,krita/data/actions/PathTool.action
+pathpoint-symmetric,Symmetric Point,Path Tool,krita/data/actions/PathTool.action
+pathpoint-curve,Make curve point,Path Tool,krita/data/actions/PathTool.action
+pathsegment-curve,Segment to Curve,Path Tool,krita/data/actions/PathTool.action
+pathpoint-insert,Insert point,Path Tool,krita/data/actions/PathTool.action
+pathpoint-corner,Corner point,Path Tool,krita/data/actions/PathTool.action
+pathpoint-merge,Merge points,Path Tool,krita/data/actions/PathTool.action
+pathpoint-join,Join with segment,Path Tool,krita/data/actions/PathTool.action
+pathpoint-smooth,Smooth point,Path Tool,krita/data/actions/PathTool.action
+open_resources_directory,Open Resources Folder,General,krita/krita.action
+windows_cascade,C&ascade,General,krita/krita.action
+windows_tile,&Tile,General,krita/krita.action
+create_bundle,Create Resource Bundle...,General,krita/krita.action
+mainToolBar,Show File Toolbar,General,krita/krita.action
+lock_toolbars,Lock Toolbars,General,krita/krita.action
+show_color_selector,Show color selector,General,krita/krita.action
+show_mypaint_shade_selector,Show MyPaint shade selector,General,krita/krita.action
+show_minimal_shade_selector,Show minimal shade selector,General,krita/krita.action
+show_color_history,Show color history,General,krita/krita.action
+show_common_colors,Show common colors,General,krita/krita.action
+show_tool_options,Show Tool Options,General,krita/krita.action
+show_brush_editor,Show Brush Editor,General,krita/krita.action
+show_brush_presets,Show Brush Presets,General,krita/krita.action
+tablet_debugger,Toggle Tablet Debugger,General,krita/krita.action
+buginfo,Show Krita log for bug reports.,General,krita/krita.action
+sysinfo,Show system information for bug reports.,General,krita/krita.action
+color_management_report,Show color management information,General,krita/krita.action
+logcatdump,Show Android log for bug reports.,General,krita/krita.action
+crashlog,Show crash log for bug reports.,General,krita/krita.action
+command_bar_open,Search Actions,General,krita/krita.action
+rename_composition,Rename Composition...,General,krita/krita.action
+update_composition,Update Composition,General,krita/krita.action
+ruler_pixel_multiple2,Use multiple of 2 for pixel scale,General,krita/krita.action
+invert_selection,&Invert Selection,General,krita/krita.action
+create_snapshot,Create Snapshot,General,krita/krita.action
+switchto_snapshot,Switch to Selected Snapshot,General,krita/krita.action
+remove_snapshot,Remove Selected Snapshot,General,krita/krita.action
+sample_screen_color,&Sample Screen Color,General,krita/krita.action
+sample_screen_color_real_canvas,&Sample Screen Color (Sample Real Canvas),General,krita/krita.action
+docker_box,Show Docker Box,General,krita/krita.action
+make_brush_color_lighter,Make brush color lighter,Painting,krita/krita.action
+make_brush_color_darker,Make brush color darker,Painting,krita/krita.action
+make_brush_color_saturated,Make brush color more saturated,Painting,krita/krita.action
+make_brush_color_desaturated,Make brush color more desaturated,Painting,krita/krita.action
+shift_brush_color_clockwise,Shift brush color hue clockwise,Painting,krita/krita.action
+shift_brush_color_counter_clockwise,Shift brush color hue counter-clockwise,Painting,krita/krita.action
+make_brush_color_redder,Make brush color more red,Painting,krita/krita.action
+make_brush_color_greener,Make brush color more green,Painting,krita/krita.action
+make_brush_color_bluer,Make brush color more blue,Painting,krita/krita.action
+make_brush_color_yellower,Make brush color more yellow,Painting,krita/krita.action
+increase_opacity,Increase Opacity,Painting,krita/krita.action
+decrease_opacity,Decrease Opacity,Painting,krita/krita.action
+increase_flow,Increase Flow,Painting,krita/krita.action
+decrease_flow,Decrease Flow,Painting,krita/krita.action
+increase_fade,Increase Fade,Painting,krita/krita.action
+decrease_fade,Decrease Fade,Painting,krita/krita.action
+increase_scatter,Increase Scatter,Painting,krita/krita.action
+decrease_scatter,Decrease Scatter,Painting,krita/krita.action
+erase_action,Set eraser mode,Painting,krita/krita.action
+eraser_preset_action,Toggle eraser preset,Painting,krita/krita.action
+eraser_select_preset_action,Select eraser preset,Painting,krita/krita.action
+brush_select_preset_action,Select brush preset,Painting,krita/krita.action
+reload_preset_action,Reload Original Preset,Painting,krita/krita.action
+preserve_alpha,Preserve Alpha,Painting,krita/krita.action
+disable_pressure,Use Pen Pressure,Painting,krita/krita.action
+hmirror_action,Horizontal Mirror Tool,Painting,krita/krita.action
+vmirror_action,Vertical Mirror Tool,Painting,krita/krita.action
+mirrorX-hideDecorations,Hide Mirror X Line,Painting,krita/krita.action
+mirrorY-hideDecorations,Hide Mirror Y Line,Painting,krita/krita.action
+mirrorX-lock,Lock X Line,Painting,krita/krita.action
+mirrorY-lock,Lock Y Line,Painting,krita/krita.action
+mirrorX-moveToCenter,Move to Canvas Center X,Painting,krita/krita.action
+mirrorY-moveToCenter,Move to Canvas Center Y,Painting,krita/krita.action
+toggle-selection-overlay-mode,&Toggle Selection Display Mode,Painting,krita/krita.action
+next_favorite_preset,Next Favourite Preset,Painting,krita/krita.action
+previous_favorite_preset,Previous Favourite Preset,Painting,krita/krita.action
+previous_preset,Switch to Previous Preset,Painting,krita/krita.action
+BrushesAndStuff,Hide Brushes and Stuff Toolbar,Painting,krita/krita.action
+reset_fg_bg,Set Foreground and Background Colors to Black and White,Painting,krita/krita.action
+toggle_fg_bg,Swap Foreground and Background Colors,Painting,krita/krita.action
+toggle_brush_outline,Toggle Brush Outline,Painting,krita/krita.action
+selection_tool_mode_add,Selection Mode: Add,Painting,krita/krita.action
+selection_tool_mode_subtract,Selection Mode: Subtract,Painting,krita/krita.action
+selection_tool_mode_intersect,Selection Mode: Intersect,Painting,krita/krita.action
+selection_tool_mode_replace,Selection Mode: Replace,Painting,krita/krita.action
+set_weighted_brush_smoothing,Brush Smoothing: Weighted,Painting,krita/krita.action
+set_no_brush_smoothing,Brush Smoothing: Disabled,Painting,krita/krita.action
+set_pixel_perfect_smoothing,Brush Smoothing: Pixel,Painting,krita/krita.action
+set_stabilizer_brush_smoothing,Brush Smoothing: Stabilizer,Painting,krita/krita.action
+decrease_brush_size,Decrease Brush Size,Painting,krita/krita.action
+set_simple_brush_smoothing,Brush Smoothing: Basic,Painting,krita/krita.action
+increase_brush_size,Increase Brush Size,Painting,krita/krita.action
+rotate_brush_tip_clockwise,Rotate brush tip clockwise,Painting,krita/krita.action
+rotate_brush_tip_clockwise_precise,Rotate brush tip clockwise (precise),Painting,krita/krita.action
+rotate_brush_tip_counter_clockwise,Rotate brush tip counter-clockwise,Painting,krita/krita.action
+rotate_brush_tip_counter_clockwise_precise,Rotate brush tip counter-clockwise (precise),Painting,krita/krita.action
+toggle_assistant,Toggle Snap To Assistants,Painting,krita/krita.action
+undo_polygon_selection,Undo Polygon Selection Points,Painting,krita/krita.action
+fill_selection_foreground_color_opacity,Fill with Foreground Color (Opacity),Painting,krita/krita.action
+fill_selection_background_color_opacity,Fill with Background Color (Opacity),Painting,krita/krita.action
+fill_selection_pattern_opacity,Fill with Pattern (Opacity),Painting,krita/krita.action
+convert_selection_to_shape,Convert &to Shape,Painting,krita/krita.action
+show-global-selection-mask,&Show Global Selection Mask,Painting,krita/krita.action
+krita_filter_colortoalpha,&Color to Alpha...,Filters,krita/krita.action
+krita_filter_top edge detections,&Top Edge Detection,Filters,krita/krita.action
+krita_filter_indexcolors,&Index Colors...,Filters,krita/krita.action
+krita_filter_emboss horizontal only,Emboss Horizontal &Only,Filters,krita/krita.action
+krita_filter_dodge,D&odge,Filters,krita/krita.action
+krita_filter_sharpen,&Sharpen,Filters,krita/krita.action
+krita_filter_burn,B&urn,Filters,krita/krita.action
+krita_filter_mean removal,&Mean Removal,Filters,krita/krita.action
+krita_filter_gaussian blur,&Gaussian Blur...,Filters,krita/krita.action
+krita_filter_emboss all directions,Emboss &in All Directions,Filters,krita/krita.action
+krita_filter_smalltiles,&Small Tiles...,Filters,krita/krita.action
+krita_filter_levels,&Levels...,Filters,krita/krita.action
+krita_filter_sobel,&Sobel...,Filters,krita/krita.action
+krita_filter_wave,&Wave...,Filters,krita/krita.action
+krita_filter_motion blur,&Motion Blur...,Filters,krita/krita.action
+krita_filter_invert,&Invert,Filters,krita/krita.action
+krita_filter_perchannel,&Color Adjustment curves...,Filters,krita/krita.action
+krita_filter_pixelize,Pi&xelize...,Filters,krita/krita.action
+krita_filter_emboss laplascian,Emboss (&Laplacian),Filters,krita/krita.action
+krita_filter_left edge detections,&Left Edge Detection,Filters,krita/krita.action
+krita_filter_blur,&Blur...,Filters,krita/krita.action
+krita_filter_raindrops,&Raindrops...,Filters,krita/krita.action
+krita_filter_bottom edge detections,&Bottom Edge Detection,Filters,krita/krita.action
+krita_filter_noise,&Random Noise...,Filters,krita/krita.action
+krita_filter_colorbalance,Colo&r Balance...,Filters,krita/krita.action
+krita_filter_phongbumpmap,&Phong Bumpmap...,Filters,krita/krita.action
+krita_filter_desaturate,&Desaturate,Filters,krita/krita.action
+krita_filter_colortransfer,Color &Transfer...,Filters,krita/krita.action
+krita_filter_emboss vertical only,Emboss &Vertical Only,Filters,krita/krita.action
+krita_filter_lens blur,&Lens Blur...,Filters,krita/krita.action
+krita_filter_minimize,M&inimize Channel,Filters,krita/krita.action
+krita_filter_maximize,M&aximize Channel,Filters,krita/krita.action
+krita_filter_oilpaint,&Oilpaint...,Filters,krita/krita.action
+krita_filter_right edge detections,&Right Edge Detection,Filters,krita/krita.action
+krita_filter_autocontrast,&Auto Contrast,Filters,krita/krita.action
+krita_filter_roundcorners,&Round Corners...,Filters,krita/krita.action
+krita_filter_unsharp,&Unsharp Mask...,Filters,krita/krita.action
+krita_filter_emboss,&Emboss with Variable Depth...,Filters,krita/krita.action
+krita_filter_emboss horizontal and vertical,Emboss &Horizontal && Vertical,Filters,krita/krita.action
+krita_filter_randompick,Random &Pick...,Filters,krita/krita.action
+krita_filter_gaussiannoisereducer,&Gaussian Noise Reduction...,Filters,krita/krita.action
+krita_filter_posterize,&Posterize...,Filters,krita/krita.action
+krita_filter_waveletnoisereducer,&Wavelet Noise Reducer...,Filters,krita/krita.action
+krita_filter_hsvadjustment,&HSV Adjustment...,Filters,krita/krita.action
+Next Blending Mode,Next Blending Mode,Blending Modes,krita/krita.action
+Previous Blending Mode,Previous Blending Mode,Blending Modes,krita/krita.action
+Select Normal Blending Mode,Select Normal Blending Mode,Blending Modes,krita/krita.action
+Select Dissolve Blending Mode,Select Dissolve Blending Mode,Blending Modes,krita/krita.action
+Select Behind Blending Mode,Select Behind Blending Mode,Blending Modes,krita/krita.action
+Select Clear Blending Mode,Select Clear Blending Mode,Blending Modes,krita/krita.action
+Select Darken Blending Mode,Select Darken Blending Mode,Blending Modes,krita/krita.action
+Select Multiply Blending Mode,Select Multiply Blending Mode,Blending Modes,krita/krita.action
+Select Color Burn Blending Mode,Select Color Burn Blending Mode,Blending Modes,krita/krita.action
+Select Linear Burn Blending Mode,Select Linear Burn Blending Mode,Blending Modes,krita/krita.action
+Select Lighten Blending Mode,Select Lighten Blending Mode,Blending Modes,krita/krita.action
+Select Screen Blending Mode,Select Screen Blending Mode,Blending Modes,krita/krita.action
+Select Color Dodge Blending Mode,Select Color Dodge Blending Mode,Blending Modes,krita/krita.action
+Select Linear Dodge Blending Mode,Select Linear Dodge Blending Mode,Blending Modes,krita/krita.action
+Select Overlay Blending Mode,Select Overlay Blending Mode,Blending Modes,krita/krita.action
+Select Hard Overlay Blending Mode,Select Hard Overlay Blending Mode,Blending Modes,krita/krita.action
+Select Soft Light Blending Mode,Select Soft Light Blending Mode,Blending Modes,krita/krita.action
+Select Hard Light Blending Mode,Select Hard Light Blending Mode,Blending Modes,krita/krita.action
+Select Vivid Light Blending Mode,Select Vivid Light Blending Mode,Blending Modes,krita/krita.action
+Select Linear Light Blending Mode,Select Linear Light Blending Mode,Blending Modes,krita/krita.action
+Select Pin Light Blending Mode,Select Pin Light Blending Mode,Blending Modes,krita/krita.action
+Select Hard Mix Blending Mode,Select Hard Mix Blending Mode,Blending Modes,krita/krita.action
+Select Difference Blending Mode,Select Difference Blending Mode,Blending Modes,krita/krita.action
+Select Exclusion Blending Mode,Select Exclusion Blending Mode,Blending Modes,krita/krita.action
+Select Hue Blending Mode,Select Hue Blending Mode,Blending Modes,krita/krita.action
+Select Saturation Blending Mode,Select Saturation Blending Mode,Blending Modes,krita/krita.action
+Select Color Blending Mode,Select Color Blending Mode,Blending Modes,krita/krita.action
+Select Luminosity Blending Mode,Select Luminosity Blending Mode,Blending Modes,krita/krita.action
+previous_frame,Previous Frame,Animation,krita/krita.action
+next_frame,Next Frame,Animation,krita/krita.action
+previous_keyframe,Previous Keyframe,Animation,krita/krita.action
+next_keyframe,Next Keyframe,Animation,krita/krita.action
+previous_matching_keyframe,Previous Matching Keyframe,Animation,krita/krita.action
+next_matching_keyframe,Next Matching Keyframe,Animation,krita/krita.action
+previous_unfiltered_keyframe,Previous Unfiltered Keyframe,Animation,krita/krita.action
+next_unfiltered_keyframe,Next Unfiltered Keyframe,Animation,krita/krita.action
+toggle_playback,Play / pause animation,Animation,krita/krita.action
+stop_playback,Stop animation,Animation,krita/krita.action
+add_blank_frame,Create Blank Frame,Animation,krita/krita.action
+add_duplicate_frame,Create Duplicate Frame,Animation,krita/krita.action
+toggle_onion_skin,Toggle onion skin,Animation,krita/krita.action
+first_frame,First Frame,Animation,krita/krita.action
+last_frame,Last Frame,Animation,krita/krita.action
+auto_key,Auto Frame Mode,Animation,krita/krita.action
+drop_frames,Drop Frames,Animation,krita/krita.action
+pin_to_timeline,Pin to Timeline,Animation,krita/krita.action
+insert_keyframe_left,Insert Keyframe Left,Animation,krita/krita.action
+insert_keyframe_right,Insert Keyframe Right,Animation,krita/krita.action
+insert_multiple_keyframes,Insert Multiple Keyframes,Animation,krita/krita.action
+remove_frames_and_pull,Remove Frame and Pull,Animation,krita/krita.action
+remove_frames,Remove Keyframe,Animation,krita/krita.action
+insert_column_left,Insert Column Left,Animation,krita/krita.action
+insert_column_right,Insert Column Right,Animation,krita/krita.action
+insert_multiple_columns,Insert Multiple Columns,Animation,krita/krita.action
+remove_columns_and_pull,Remove Column and Pull,Animation,krita/krita.action
+remove_columns,Remove Column,Animation,krita/krita.action
+insert_hold_frame,Insert Hold Frame,Animation,krita/krita.action
+insert_multiple_hold_frames,Insert Multiple Hold Frames,Animation,krita/krita.action
+remove_hold_frame,Remove Hold Frame,Animation,krita/krita.action
+remove_multiple_hold_frames,Remove Multiple Hold Frames,Animation,krita/krita.action
+insert_hold_column,Insert Hold Column,Animation,krita/krita.action
+insert_multiple_hold_columns,Insert Multiple Hold Columns,Animation,krita/krita.action
+remove_hold_column,Remove Hold Column,Animation,krita/krita.action
+remove_multiple_hold_columns,Remove Multiple Hold Columns,Animation,krita/krita.action
+add_scalar_keyframes,Add scalar keyframes,Animation,krita/krita.action
+remove_scalar_keyframe,Remove scalar keyframe,Animation,krita/krita.action
+mirror_frames,Mirror Frames,Animation,krita/krita.action
+mirror_columns,Mirror Columns,Animation,krita/krita.action
+clear_animation_cache,Clear Cache,Animation,krita/krita.action
+copy_frames,Copy Keyframes,Animation,krita/krita.action
+copy_frames_as_clones,Clone Keyframes,Animation,krita/krita.action
+make_clones_unique,Make Unique,Animation,krita/krita.action
+cut_frames,Cut Keyframes,Animation,krita/krita.action
+paste_frames,Paste Keyframes,Animation,krita/krita.action
+copy_columns_to_clipboard,Copy Columns,Animation,krita/krita.action
+cut_columns_to_clipboard,Cut Columns,Animation,krita/krita.action
+paste_columns_from_clipboard,Paste Columns,Animation,krita/krita.action
+set_start_time,Set Start Time,Animation,krita/krita.action
+set_end_time,Set End Time,Animation,krita/krita.action
+update_playback_range,Update Playback Range,Animation,krita/krita.action
+interpolation_constant,Interpolate Constant,Animation,krita/krita.action
+interpolation_linear,Interpolate Linear,Animation,krita/krita.action
+interpolation_bezier,Interpolate Bezier,Animation,krita/krita.action
+tangents_sharp,Interpolate Sharp,Animation,krita/krita.action
+tangents_smooth,Interpolate Smooth,Animation,krita/krita.action
+zoom_to_fit_range,Zoom to Fit Range,Animation,krita/krita.action
+zoom_to_fit_curve,Zoom to Fit Curve,Animation,krita/krita.action
+activateNextLayer,Activate next layer,Layers,krita/krita.action
+activateNextSiblingLayer,"Activate next sibling layer, skipping over groups.",Layers,krita/krita.action
+activatePreviousLayer,Activate previous layer,Layers,krita/krita.action
+activatePreviousSiblingLayer,"Activate previous sibling layer, skipping over groups.",Layers,krita/krita.action
+switchToPreviouslyActiveNode,Activate previously selected layer,Layers,krita/krita.action
+add_new_group_layer,Add &Group Layer,Layers,krita/krita.action
+add_new_clone_layer,Add &Clone Layer,Layers,krita/krita.action
+add_new_shape_layer,Add &Vector Layer,Layers,krita/krita.action
+add_new_adjustment_layer,Add &Filter Layer...,Layers,krita/krita.action
+add_new_fill_layer,Add &Fill Layer...,Layers,krita/krita.action
+add_new_file_layer,Add &File Layer...,Layers,krita/krita.action
+add_new_transparency_mask,Add &Transparency Mask,Layers,krita/krita.action
+add_new_filter_mask,Add &Filter Mask...,Layers,krita/krita.action
+add_new_fast_color_overlay_mask,Add Color &Overlay Mask,Layers,krita/krita.action
+add_new_colorize_mask,Add &Colorize Mask,Layers,krita/krita.action
+add_new_transform_mask,Add &Transform Mask,Layers,krita/krita.action
+add_new_selection_mask,Add &Local Selection,Layers,krita/krita.action
+isolate_active_layer,&Isolate Active Layer,Layers,krita/krita.action
+isolate_active_group,&Isolate Active Group,Layers,krita/krita.action
+toggle_layer_lock,&Toggle layer lock,Layers,krita/krita.action
+toggle_layer_visibility,Toggle layer &visibility,Layers,krita/krita.action
+toggle_layer_soloing,Toggle Layer Soloing,Layers,krita/krita.action
+toggle_layer_alpha_lock,Toggle layer &alpha,Layers,krita/krita.action
+toggle_layer_inherit_alpha,Toggle layer alpha &inheritance,Layers,krita/krita.action
+add_new_paint_layer,Add &Paint Layer,Layers,krita/krita.action
+new_from_visible,&New Layer From Visible,Layers,krita/krita.action
+duplicatelayer,&Duplicate Layer or Mask,Layers,krita/krita.action
+cut_selection_to_new_layer,&Cut Selection to New Layer,Layers,krita/krita.action
+copy_selection_to_new_layer,Copy &Selection to New Layer,Layers,krita/krita.action
+copy_layer_clipboard,Copy Layer,Layers,krita/krita.action
+cut_layer_clipboard,Cut Layer,Layers,krita/krita.action
+paste_layer_from_clipboard,Paste Layer,Layers,krita/krita.action
+create_quick_group,Group layers,Layers,krita/krita.action
+quick_ungroup,Ungroup layers,Layers,krita/krita.action
+create_quick_clipping_group,Quick Clipping Group,Layers,krita/krita.action
+select_all_layers,All Layers,Layers,krita/krita.action
+select_visible_layers,Visible Layers,Layers,krita/krita.action
+select_locked_layers,Locked Layers,Layers,krita/krita.action
+select_invisible_layers,Invisible Layers,Layers,krita/krita.action
+select_unlocked_layers,Unlocked Layers,Layers,krita/krita.action
+save_node_as_image,&Save Layer/Mask...,Layers,krita/krita.action
+save_vector_node_to_svg,Save Vector Layer as SVG...,Layers,krita/krita.action
+save_groups_as_images,Save &Group Layers...,Layers,krita/krita.action
+convert_group_to_animated,Convert Group to &Animated Layer,Layers,krita/krita.action
+convert_to_file_layer,Convert to &File Layer...,Layers,krita/krita.action
+import_layer_from_file,I&mport Layer...,Layers,krita/krita.action
+import_layer_as_paint_layer,&as Paint Layer...,Layers,krita/krita.action
+import_layer_as_transparency_mask,as &Transparency Mask...,Layers,krita/krita.action
+import_layer_as_filter_mask,as &Filter Mask...,Layers,krita/krita.action
+import_layer_as_selection_mask,as &Selection Mask...,Layers,krita/krita.action
+convert_to_paint_layer,Convert to &Paint Layer,Layers,krita/krita.action
+convert_to_transparency_mask,Convert to &Transparency Mask,Layers,krita/krita.action
+convert_to_filter_mask,Convert to &Filter Mask...,Layers,krita/krita.action
+convert_to_selection_mask,Convert to &Selection Mask,Layers,krita/krita.action
+split_alpha_into_mask,&Alpha into Mask,Layers,krita/krita.action
+split_alpha_write,&Write as Alpha,Layers,krita/krita.action
+split_alpha_save_merged,&Save Merged...,Layers,krita/krita.action
+layersplit,Split Layer...,Layers,krita/krita.action
+waveletdecompose,Wavelet Decompose ...,Layers,krita/krita.action
+mirrorNodeX,Mirror Layers Hori&zontally,Layers,krita/krita.action
+mirrorNodeY,Mirror Layers &Vertically,Layers,krita/krita.action
+rotatelayer,&Rotate Layers...,Layers,krita/krita.action
+rotateLayerCW90,Rotate &Layers 90° to the Right,Layers,krita/krita.action
+rotateLayerCCW90,Rotate Layers &90° to the Left,Layers,krita/krita.action
+rotateLayer180,Rotate Layers &180°,Layers,krita/krita.action
+layersize,Scale &Layers to new Size...,Layers,krita/krita.action
+shearlayer,&Shear Layers...,Layers,krita/krita.action
+mirrorAllNodesX,Mirror All Layers Hori&zontally,Layers,krita/krita.action
+mirrorAllNodesY,Mirror All Layers &Vertically,Layers,krita/krita.action
+rotateAllLayers,&Rotate All Layers...,Layers,krita/krita.action
+rotateAllLayersCW90,Rotate All &Layers 90° to the Right,Layers,krita/krita.action
+rotateAllLayersCCW90,Rotate All Layers &90° to the Left,Layers,krita/krita.action
+rotateAllLayers180,Rotate All Layers &180°,Layers,krita/krita.action
+scaleAllLayers,Scale All &Layers to new Size...,Layers,krita/krita.action
+shearAllLayers,&Shear All Layers...,Layers,krita/krita.action
+offsetlayer,&Offset Layers...,Layers,krita/krita.action
+clones_array,Clones &Array...,Layers,krita/krita.action
+EditLayerMetaData,&Edit metadata...,Layers,krita/krita.action
+histogram,&Histogram...,Layers,krita/krita.action
+layercolorspaceconversion,&Convert Layer Color Space...,Layers,krita/krita.action
+unifylayerscolorspace,Unify Layers Color Space,Layers,krita/krita.action
+merge_layer,&Merge with Layer Below,Layers,krita/krita.action
+flatten_layer,&Flatten Layer,Layers,krita/krita.action
+flatten_image,Flatten ima&ge,Layers,krita/krita.action
+layer_style,La&yer Style...,Layers,krita/krita.action
+LayerGroupSwitcher/previous,Move into previous group,Layers,krita/krita.action
+LayerGroupSwitcher/next,Move into next group,Layers,krita/krita.action
+RenameCurrentLayer,Rename current layer,Layers,krita/krita.action
+remove_layer,&Remove Layer,Layers,krita/krita.action
+move_layer_up,Move Layer or Mask Up,Layers,krita/krita.action
+move_layer_down,Move Layer or Mask Down,Layers,krita/krita.action
+layer_properties,&Properties...,Layers,krita/krita.action
+set-copy-from,Set Copy F&rom...,Layers,krita/krita.action
+create_reference_image_from_active_layer,Reference Image from Layer,Layers,krita/krita.action
+create_reference_image_from_visible_canvas,Reference Image from Visible,Layers,krita/krita.action
+force_palette_colors,Force Palette Colors,Layers,krita/krita.action
+file_new,&New...,File,krita/kritamenu.action
+file_open,&Open...,File,krita/kritamenu.action
+file_open_recent,Open &Recent,File,krita/kritamenu.action
+file_save,&Save,File,krita/kritamenu.action
+file_save_as,Save &As...,File,krita/kritamenu.action
+file_sessions,Sessions...,File,krita/kritamenu.action
+file_import_file,Open ex&isting Document as Untitled Document...,File,krita/kritamenu.action
+file_export_file,E&xport...,File,krita/kritamenu.action
+file_export_advanced,Export Advanced...,File,krita/kritamenu.action
+file_import_animation,Import animation frames...,File,krita/kritamenu.action
+file_import_video_animation,Import video animation...,File,krita/kritamenu.action
+render_animation,&Render Animation...,File,krita/kritamenu.action
+render_animation_again,&Render Animation Again,File,krita/kritamenu.action
+save_incremental_version,Save Incremental &Version,File,krita/kritamenu.action
+save_incremental_backup,Save Incremental &Backup,File,krita/kritamenu.action
+create_template,&Create Template From Image...,File,krita/kritamenu.action
+create_copy,Create Copy &From Current Image,File,krita/kritamenu.action
+file_documentinfo,&Document Information,File,krita/kritamenu.action
+file_close_all,&Close All,File,krita/kritamenu.action
+file_close,C&lose,File,krita/kritamenu.action
+file_quit,&Quit,File,krita/kritamenu.action
+edit_undo,Undo,Edit,krita/kritamenu.action
+edit_redo,Redo,Edit,krita/kritamenu.action
+edit_cut,Cu&t,Edit,krita/kritamenu.action
+edit_copy,&Copy,Edit,krita/kritamenu.action
+copy_sharp,C&opy (sharp),Edit,krita/kritamenu.action
+cut_sharp,Cut (&sharp),Edit,krita/kritamenu.action
+copy_merged,Copy &merged,Edit,krita/kritamenu.action
+copy_layer_style,Copy Layer Style,Edit,krita/kritamenu.action
+edit_paste,&Paste,Edit,krita/kritamenu.action
+paste_at,Paste at Cursor,Edit,krita/kritamenu.action
+paste_into,Paste into Active Layer,Edit,krita/kritamenu.action
+paste_new,Paste into &New Image,Edit,krita/kritamenu.action
+paste_shape_style,Paste Shape Style,Edit,krita/kritamenu.action
+paste_as_reference,Paste as R&eference Image,Edit,krita/kritamenu.action
+paste_layer_style,Paste Layer Style,Edit,krita/kritamenu.action
+clear,C&lear,Edit,krita/kritamenu.action
+fill_selection_foreground_color,&Fill with Foreground Color,Edit,krita/kritamenu.action
+fill_selection_background_color,Fill &with Background Color,Edit,krita/kritamenu.action
+fill_selection_pattern,F&ill with Pattern,Edit,krita/kritamenu.action
+stroke_shapes,Stro&ke selected shapes,Edit,krita/kritamenu.action
+stroke_selection,Stroke Selec&tion...,Edit,krita/kritamenu.action
+delete_keyframe,Delete keyframe,Edit,krita/kritamenu.action
+fill_selection_foreground_color_opacity,Fill with Foreground Color (Opacity),EditFill,krita/kritamenu.action
+fill_selection_background_color_opacity,Fill with Background Color (Opacity),EditFill,krita/kritamenu.action
+fill_selection_pattern_opacity,Fill with Pattern (Opacity),EditFill,krita/kritamenu.action
+view_newwindow,&New Window,Window,krita/kritamenu.action
+windows_next,N&ext,Window,krita/kritamenu.action
+windows_previous,Previous,Window,krita/kritamenu.action
+view_show_canvas_only,&Show Canvas Only,View,krita/kritamenu.action
+fullscreen,F&ull Screen Mode,View,krita/kritamenu.action
+view_detached_canvas,Detach Canvas,View,krita/kritamenu.action
+wrap_around_mode,&Wrap Around Mode,View,krita/kritamenu.action
+wrap_around_hv_axis,Wrap Around Both Directions,View,krita/kritamenu.action
+wrap_around_h_axis,Wrap Around Horizontally,View,krita/kritamenu.action
+wrap_around_v_axis,Wrap Around Vertically,View,krita/kritamenu.action
+level_of_detail_mode,&Instant Preview Mode,View,krita/kritamenu.action
+softProof,Soft Proofing,View,krita/kritamenu.action
+gamutCheck,Out of Gamut Warnings,View,krita/kritamenu.action
+mirror_canvas,Mirror View,View,krita/kritamenu.action
+mirror_canvas_around_cursor,Mirror View Around Cursor,View,krita/kritamenu.action
+mirror_canvas_around_canvas,Mirror View Around Canvas,View,krita/kritamenu.action
+zoom_to_100pct,&Zoom to 100%,View,krita/kritamenu.action
+view_zoom_in,Zoom &In,View,krita/kritamenu.action
+view_zoom_out,Zoom &Out,View,krita/kritamenu.action
+zoom_to_fit,Fit to View,View,krita/kritamenu.action
+zoom_to_fit_width,Fit to View Width,View,krita/kritamenu.action
+zoom_to_fit_height,Fit to View Height,View,krita/kritamenu.action
+toggle_zoom_to_fit,Toggle Fit to View,View,krita/kritamenu.action
+rotate_canvas_right,Rotate &Canvas Right,View,krita/kritamenu.action
+rotate_canvas_left,Rotate Canvas &Left,View,krita/kritamenu.action
+reset_canvas_rotation,Reset Canvas Rotation,View,krita/kritamenu.action
+reset_display,Reset Display,View,krita/kritamenu.action
+view_print_size,View Print Size,View,krita/kritamenu.action
+view_ruler,Show &Rulers,View,krita/kritamenu.action
+rulers_track_mouse,Rulers Track Pointer,View,krita/kritamenu.action
+view_show_guides,Show Guides,View,krita/kritamenu.action
+view_lock_guides,Lock Guides,View,krita/kritamenu.action
+view_snap_to_guides,Snap to Guides,View,krita/kritamenu.action
+showStatusBar,Show Status &Bar,View,krita/kritamenu.action
+view_pixel_grid,Show Pixel Grid,View,krita/kritamenu.action
+view_grid,Show &Grid,View,krita/kritamenu.action
+view_snap_to_grid,Snap To Grid,View,krita/kritamenu.action
+show_snap_options_popup,Show Snap Options Popup,View,krita/kritamenu.action
+view_snap_orthogonal,Snap Orthogonal,View,krita/kritamenu.action
+view_snap_node,Snap Node,View,krita/kritamenu.action
+view_snap_extension,Snap Extension,View,krita/kritamenu.action
+view_snap_to_pixel,Snap Pixel,View,krita/kritamenu.action
+view_snap_intersection,Snap Intersection,View,krita/kritamenu.action
+view_snap_bounding_box,Snap Bounding Box,View,krita/kritamenu.action
+view_snap_image_bounds,Snap Image Bounds,View,krita/kritamenu.action
+view_snap_image_center,Snap Image Center,View,krita/kritamenu.action
+view_toggle_painting_assistants,S&how Painting Assistants,View,krita/kritamenu.action
+view_toggle_assistant_previews,Show &Assistant Previews,View,krita/kritamenu.action
+view_toggle_reference_images,S&how Reference Images,View,krita/kritamenu.action
+image_properties,&Properties...,Image,krita/kritamenu.action
+image_color,&Image Background Color and Transparency...,Image,krita/kritamenu.action
+imagecolorspaceconversion,&Convert Image Color Space...,Image,krita/kritamenu.action
+trim_to_image,&Trim to Image Size,Image,krita/kritamenu.action
+purge_unused_image_data,Purge Unused Image Data,Image,krita/kritamenu.action
+resizeimagetolayer,Trim to Current &Layer,Image,krita/kritamenu.action
+resizeimagetoselection,Trim to S&election,Image,krita/kritamenu.action
+rotateimage,&Rotate Image...,Image,krita/kritamenu.action
+rotateImageCW90,Rotate &Image 90° to the Right,Image,krita/kritamenu.action
+rotateImageCCW90,Rotate Image &90° to the Left,Image,krita/kritamenu.action
+rotateImage180,Rotate Image &180°,Image,krita/kritamenu.action
+shearimage,&Shear Image...,Image,krita/kritamenu.action
+mirrorImageHorizontal,&Mirror Image Horizontally,Image,krita/kritamenu.action
+mirrorImageVertical,Mirror Image &Vertically,Image,krita/kritamenu.action
+imagesize,Scale Image To &New Size...,Image,krita/kritamenu.action
+offsetimage,&Offset Image...,Image,krita/kritamenu.action
+canvassize,R&esize Canvas...,Image,krita/kritamenu.action
+imagesplit,Im&age Split ,Image,krita/kritamenu.action
+separate,Separate Ima&ge...,Image,krita/kritamenu.action
+select_all,Select &All,Select,krita/kritamenu.action
+deselect,&Deselect,Select,krita/kritamenu.action
+reselect,&Reselect,Select,krita/kritamenu.action
+convert_to_vector_selection,&Convert to Vector Selection,Select,krita/kritamenu.action
+convert_to_raster_selection,&Convert to Raster Selection,Select,krita/kritamenu.action
+edit_selection,Edit Selection,Select,krita/kritamenu.action
+convert_shapes_to_vector_selection,Convert Shapes to &Vector Selection,Select,krita/kritamenu.action
+featherselection,&Feather Selection...,Select,krita/kritamenu.action
+toggle_display_selection,Dis&play Selection,Select,krita/kritamenu.action
+selectionscale,Sca&le...,Select,krita/kritamenu.action
+colorrange,S&elect from Color Range...,Select,krita/kritamenu.action
+selectopaque,Select &Opaque (Replace),Select,krita/kritamenu.action
+selectopaque_add,Select Opaque (&Add),Select,krita/kritamenu.action
+selectopaque_subtract,Select Opaque (&Subtract),Select,krita/kritamenu.action
+selectopaque_intersect,Select Opaque (&Intersect),Select,krita/kritamenu.action
+growselection,&Grow Selection...,Select,krita/kritamenu.action
+shrinkselection,S&hrink Selection...,Select,krita/kritamenu.action
+borderselection,&Border Selection...,Select,krita/kritamenu.action
+smoothselection,S&mooth,Select,krita/kritamenu.action
+enable_sap,Enable Selection Actions Bar,Select,krita/kritamenu.action
+configure_sap,Configure selection actions bar,Select,krita/kritamenu.action
+filter_apply_again,&Apply Filter Again,Filter,krita/kritamenu.action
+filter_apply_reprompt,Apply Filter Again (Reprompt),Filter,krita/kritamenu.action
+adjust_filters,Adjust,Filter,krita/kritamenu.action
+artistic_filters,Artistic,Filter,krita/kritamenu.action
+blur_filters,Blur,Filter,krita/kritamenu.action
+color_filters,Colors,Filter,krita/kritamenu.action
+edge_filters,Edge Detection,Filter,krita/kritamenu.action
+enhance_filters,Enhance,Filter,krita/kritamenu.action
+emboss_filters,Emboss,Filter,krita/kritamenu.action
+map_filters,Map,Filter,krita/kritamenu.action
+other_filters,Other,Filter,krita/kritamenu.action
+QMic,Start G'MIC-Qt,Filter,krita/kritamenu.action
+QMicAgain,Re-apply the last G'MIC filter,Filter,krita/kritamenu.action
+options_configure,&Configure Krita...,Settings,krita/kritamenu.action
+manage_bundles,&Manage Resource Libraries...,Settings,krita/kritamenu.action
+manage_resources,Manage Resources...,Settings,krita/kritamenu.action
+switch_application_language,Switch Application &Language...,Settings,krita/kritamenu.action
+view_toggledockers,&Show Dockers,Settings,krita/kritamenu.action
+view_toggledockertitlebars,Sho&w Docker Titlebars,Settings,krita/kritamenu.action
+options_configure_toolbars,Configure Tool&bars...,Settings,krita/kritamenu.action
+settings_dockers_menu,Dockers,Settings,krita/kritamenu.action
+theme_menu,&Themes,Settings,krita/kritamenu.action
+style_menu,&Styles,Settings,krita/kritamenu.action
+settings_active_author,Active Author Profile,Settings,krita/kritamenu.action
+reset_configurations,Reset All Settings,Settings,krita/kritamenu.action
+options_configure_keybinding,Configure S&hortcuts...,Settings,krita/kritamenu.action
+window,&Window,Settings,krita/kritamenu.action
+help_contents,Krita &Handbook,Help,krita/kritamenu.action
+help_report_bug,&Report Bug...,Help,krita/kritamenu.action
+help_about_app,&About Krita,Help,krita/kritamenu.action
+help_about_kde,About &KDE,Help,krita/kritamenu.action
+gradients,&Gradients,BrushesAndStuff,krita/kritamenu.action
+patterns,&Patterns,BrushesAndStuff,krita/kritamenu.action
+dual,&Color,BrushesAndStuff,krita/kritamenu.action
+chooseForegroundColor,&Choose Foreground Color,BrushesAndStuff,krita/kritamenu.action
+chooseBackgroundColor,&Choose Background Color,BrushesAndStuff,krita/kritamenu.action
+brushslider1,Brush option slider 1,BrushesAndStuff,krita/kritamenu.action
+brushslider2,Brush option slider 2,BrushesAndStuff,krita/kritamenu.action
+brushslider3,Brush option slider 3,BrushesAndStuff,krita/kritamenu.action
+brushslider4,Brush option slider 4,BrushesAndStuff,krita/kritamenu.action
+brushslider5,Brush option slider 5,BrushesAndStuff,krita/kritamenu.action
+mirror_actions,Mirror,BrushesAndStuff,krita/kritamenu.action
+select_layout,Layouts,BrushesAndStuff,krita/kritamenu.action
+workspaces,Workspaces,BrushesAndStuff,krita/kritamenu.action
+manage_supporter_bundles,Get More Resources...,Resources,krita/kritamenu_android.action
+manage_donations,Manage Supporter Benefits...,Management,krita/kritamenu_android.action
+manage_subscriptions,Manage Subscriptions...,Management,krita/kritamenu_android.action
+change_interface_scale,Change Interface Scale...,Interface,krita/kritamenu_android.action
+KisAssistantTool,Assistant Tool,tool-shortcuts,plugins/assistants/Assistants/KisAssistantTool.action
+recorder_record_toggle,Record Timelapse,Recorder,plugins/dockers/recorder/recorder.action
+recorder_export,Export Timelapse...,Recorder,plugins/dockers/recorder/recorder.action
+show_wg_color_selector,Show wide-gamut color selector,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+show_wg_shade_selector,Show wide-gamut shade selector,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+show_wg_mypaint_selector,Show MyPaint shade selector,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+show_wg_color_history,Show color history,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+wgcs_lighten_color,Make color lighter,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+wgcs_darken_color,Make color darker,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+wgcs_increase_saturation,Increase color saturation,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+wgcs_decrease_saturation,Decrease color saturation,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+wgcs_shift_hue_clockwise,Shift hue clockwise,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+wgcs_shift_hue_counterclockwise,Shift hue counter-clockwise,Krita,plugins/dockers/widegamutcolorselector/WGColorSelector.action
+dbexplorer,&Explore Resources Cache Database...,Settings,plugins/extensions/dbexplorer/dbexplorer.action
+spen_click,S-Pen Pro Air Button Click,Krita,plugins/extensions/spensettings/SPenSettings.action
+spen_double_click,S-Pen Pro Air Button Double Click,Krita,plugins/extensions/spensettings/SPenSettings.action
+spen_swipe_up,S-Pen Pro Air Gesture Swipe Up,Krita,plugins/extensions/spensettings/SPenSettings.action
+spen_swipe_down,S-Pen Pro AirGesture Swipe Down,Krita,plugins/extensions/spensettings/SPenSettings.action
+spen_swipe_left,S-Pen Pro Air Gesture Swipe Left,Krita,plugins/extensions/spensettings/SPenSettings.action
+spen_swipe_right,S-Pen Pro Air Gesture Swipe Right,Krita,plugins/extensions/spensettings/SPenSettings.action
+spen_circle_cw,S-Pen Pro Air Gesture Circle Clockwise,Krita,plugins/extensions/spensettings/SPenSettings.action
+spen_circle_ccw,S-Pen Pro Air Gesture Circle Counter-Clockwise,Krita,plugins/extensions/spensettings/SPenSettings.action
+spen_show_popup_palette,Toggle popup palette with S-Pen,Krita,plugins/extensions/spensettings/SPenSettings.action
+krita_filter_asc-cdl,"Slope, Offset, Power Filter",Filters,plugins/filters/asccdl/asccdl.action
+krita_filter_crosschannel,Cross-channel adjustment Filter,Filters,plugins/filters/colorsfilters/colorsfilters.action
+krita_filter_height to normal,Height to Normal Map Filter,Filters,plugins/filters/convertheightnormalmap/convertheightnormalmap.action
+krita_filter_gaussianhighpass,Gaussian High Pass Filter,Filters,plugins/filters/gaussianhighpass/gaussianhighpass.action
+krita_filter_gradientmap,gradientmap Filter,Filters,plugins/filters/gradientmap/gradientmap.action
+krita_filter_halftone,Halftone Filter,Filters,plugins/filters/halftone/halftone.action
+krita_filter_normalize,Normalize Filter,Filters,plugins/filters/normalize/normalize.action
+krita_filter_palettize,Palettize Filter,Filters,plugins/filters/palettize/palettize.action
+krita_filter_propagatecolors,Propagate Colors Filter,Filters,plugins/filters/propagatecolors/propagatecolors.action
+krita_filter_threshold,Threshold Filter,Filters,plugins/filters/threshold/threshold.action
+assign_profile_to_image,Assign Profile to Image,Scripts,plugins/python/assignprofiledialog/assignprofiledialog.action
+pykrita_channels2layers,Channels to layers,Scripts,plugins/python/channels2layers/channels2layers.action
+color_space,Color Space,Scripts,plugins/python/colorspace/colorspace.action
+document_tools,Document Tools,Scripts,plugins/python/documenttools/documenttools.action
+export_layers,Export Layers,Scripts,plugins/python/exportlayers/exportlayers.action
+filter_manager,Filter Manager,Scripts,plugins/python/filtermanager/filtermanager.action
+high_pass_filter,High Pass,Scripts,plugins/python/highpass/highpass.action
+Krita Script Starter,Krita Script Starter,Scripts,plugins/python/krita_script_starter/krita_script_starter.action
+mutate,Mutate,Scripts,plugins/python/mutator/mutator.action
+plugin_importer_file,Import Python Plugin from File...,Scripts,plugins/python/plugin_importer/plugin_importer.action
+plugin_importer_web,Import Python Plugin from Web...,Scripts,plugins/python/plugin_importer/plugin_importer.action
+foo,Foo...,Scripts,plugins/python/plugin_importer/tests/fixtures/fail_missing_keys_desktop_file/plugin/foo.action
+foo,Foo...,Scripts,plugins/python/plugin_importer/tests/fixtures/fail_no_desktop_file/plugin/foo.action
+foo,Foo...,Scripts,plugins/python/plugin_importer/tests/fixtures/fail_no_init_file/plugin/foo.action
+foo,Foo...,Scripts,plugins/python/plugin_importer/tests/fixtures/fail_no_matching_plugindir/plugin/foo.action
+foo,Foo...,Scripts,plugins/python/plugin_importer/tests/fixtures/fail_unparsable_desktop_file/plugin/foo.action
+bar,Bar...,Scripts,plugins/python/plugin_importer/tests/fixtures/success_different_action_name/plugin/foo.action
+foo,Foo...,Scripts,plugins/python/plugin_importer/tests/fixtures/success_nested/plugin/foo.action
+foo,Foo...,Scripts,plugins/python/plugin_importer/tests/fixtures/success_simple/plugin/foo.action
+foo,Foo...,Scripts,plugins/python/plugin_importer/tests/fixtures/success_toplevel/foo.action
+python_scripter,Scripter,Scripts,plugins/python/scripter/scripter.action
+ten_brushes,Ten Brushes,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_1,Activate Brush Preset 1,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_2,Activate Brush Preset 2,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_3,Activate Brush Preset 3,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_4,Activate Brush Preset 4,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_5,Activate Brush Preset 5,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_6,Activate Brush Preset 6,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_7,Activate Brush Preset 7,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_8,Activate Brush Preset 8,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_9,Activate Brush Preset 9,Scripts,plugins/python/tenbrushes/tenbrushes.action
+activate_preset_0,Activate Brush Preset 0,Scripts,plugins/python/tenbrushes/tenbrushes.action
+ten_scripts,Ten Scripts,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_1,Execute Script 1,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_2,Execute Script 2,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_3,Execute Script 3,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_4,Execute Script 4,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_5,Execute Script 5,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_6,Execute Script 6,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_7,Execute Script 7,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_8,Execute Script 8,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_9,Execute Script 9,Scripts,plugins/python/tenscripts/tenscripts.action
+execute_script_0,Execute Script 0,Scripts,plugins/python/tenscripts/tenscripts.action
+KisToolPath,Bezier Curve Tool,tool-shortcuts,plugins/tools/basictools/KisToolPath.action
+KisToolPencil,Freehand Path Tool,tool-shortcuts,plugins/tools/basictools/KisToolPencil.action
+calligraphy_increase_width,Calligraphy: increase width,tool-shortcuts,plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyTool.action
+calligraphy_increase_angle,Calligraphy: increase angle,tool-shortcuts,plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyTool.action
+calligraphy_decrease_width,Calligraphy: decrease width,tool-shortcuts,plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyTool.action
+calligraphy_decrease_angle,Calligraphy: decrease angle,tool-shortcuts,plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyTool.action
+KisToolSelectContiguous,Contiguous Selection Tool,tool-shortcuts,plugins/tools/selectiontools/KisToolSelectContiguous.action
+KisToolSelectElliptical,Elliptical Selection Tool,tool-shortcuts,plugins/tools/selectiontools/KisToolSelectElliptical.action
+KisToolSelectMagnetic,Magnetic Selection Tool,tool-shortcuts,plugins/tools/selectiontools/KisToolSelectMagnetic.action
+KisToolSelectOutline,Freehand Selection Tool,tool-shortcuts,plugins/tools/selectiontools/KisToolSelectOutline.action
+KisToolSelectPath,Bezier Curve Selection Tool,tool-shortcuts,plugins/tools/selectiontools/KisToolSelectPath.action
+KisToolSelectPolygonal,,tool-shortcuts,plugins/tools/selectiontools/KisToolSelectPolygonal.action
+KisToolSelectRectangular,Rectangular Selection Tool,Rectangular Selection Tool,plugins/tools/selectiontools/KisToolSelectRectangular.action
+KisToolSelectSimilar,Similar Color Selection Tool,tool-shortcuts,plugins/tools/selectiontools/KisToolSelectSimilar.action
+SvgTextTool,Text Tool,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_insert_special_character,Glyph Palette...,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_align_right,Align Right,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_align_left,Align Left,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_align_justified,Align Block,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_align_center,Align Center,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_decrease_font_size,Decrease Font Size,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_increase_font_size,Increase Font Size,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_format_subscript,Subscript,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_format_superscript,Superscript,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_format_underline,Underline,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_format_strike_through,Strikethrough,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_weight_bold,Bold,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_format_italic,Italic,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_weight_normal,Normal,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_weight_demi,Demi,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_weight_black,Black,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_weight_light,Light,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_settings,Settings...,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_font_kerning,Kerning,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_paste_rich_text,Paste Rich Text,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_paste_plain_text,Paste Plain Text,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_type_setting_move_selection_start_down_1_px,Move Text Selection Down By 1 Pixel,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_type_setting_move_selection_start_up_1_px,Move Text Selection Up By 1 Pixel,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_type_setting_move_selection_start_left_1_px,Move Text Selection Left By 1 Pixel,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_type_setting_move_selection_start_right_1_px,Move Text Selection Right By 1 Pixel,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_remove_transforms_from_range,Remove Character Transforms,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+svg_clear_formatting,Clear Formatting,Text Tool,plugins/tools/svgtexttool/SvgTextTool.action
+KisToolCrop,Crop Tool,tool-shortcuts,plugins/tools/tool_crop/KisToolCrop.action
+KisToolEncloseAndFill,Enclose and Fill Tool,tool-shortcuts,plugins/tools/tool_enclose_and_fill/KisToolEncloseAndFill.action
+KisToolPolygon,Polygon Tool,tool-shortcuts,plugins/tools/tool_polygon/KisToolPolygon.action
+KisToolPolyline,Polyline Tool,tool-shortcuts,plugins/tools/tool_polyline/KisToolPolyline.action
+KisToolTransform,Transform Tool,tool-shortcuts,plugins/tools/tool_transform2/KisToolTransform.action
+KisToolTransformFree,Transform Tool (Free Transform),tool-shortcuts,plugins/tools/tool_transform2/KisToolTransform.action
+KisToolTransformPerspective,Transform Tool (Perspective Transform),tool-shortcuts,plugins/tools/tool_transform2/KisToolTransform.action
+KisToolTransformWarp,Transform Tool (Warp Transform),tool-shortcuts,plugins/tools/tool_transform2/KisToolTransform.action
+KisToolTransformCage,Transform Tool (Cage Transform),tool-shortcuts,plugins/tools/tool_transform2/KisToolTransform.action
+KisToolTransformLiquify,Transform Tool (Liquify Transform),tool-shortcuts,plugins/tools/tool_transform2/KisToolTransform.action
+KisToolTransformMesh,Transform Tool (Mesh Transform),tool-shortcuts,plugins/tools/tool_transform2/KisToolTransform.action
+KritaShape/KisToolDyna,Dynamic Brush Tool,tool-shortcuts,plugins/tools/tools.action
+KritaShape/KisToolRectangle,Rectangle Tool,tool-shortcuts,plugins/tools/tools.action
+KritaShape/KisToolMultiBrush,Multibrush Tool,tool-shortcuts,plugins/tools/tools.action
+KritaShape/KisToolLazyBrush,Colorize Mask Tool,tool-shortcuts,plugins/tools/tools.action
+KritaShape/KisToolSmartPatch,Smart Patch Tool,tool-shortcuts,plugins/tools/tools.action
+PanTool,Pan Tool,tool-shortcuts,plugins/tools/tools.action
+InteractionTool,Select Shapes Tool,tool-shortcuts,plugins/tools/tools.action
+KritaSelected/KisToolColorSampler,Color Sampler,tool-shortcuts,plugins/tools/tools.action
+KritaFill/KisToolFill,Fill Tool,tool-shortcuts,plugins/tools/tools.action
+KritaShape/KisToolLine,Line Tool,tool-shortcuts,plugins/tools/tools.action
+KritaShape/KisToolEllipse,Ellipse Tool,tool-shortcuts,plugins/tools/tools.action
+KritaShape/KisToolBrush,Freehand Brush Tool,tool-shortcuts,plugins/tools/tools.action
+KritaFill/KisToolGradient,Gradient Tool,tool-shortcuts,plugins/tools/tools.action
+KritaShape/KisToolMeasure,Measurement Tool,tool-shortcuts,plugins/tools/tools.action
+KritaTransform/KisToolMove,Move Tool,tool-shortcuts,plugins/tools/tools.action
+KarbonCalligraphyTool,Calligraphy,tool-shortcuts,plugins/tools/tools.action
+PathTool,Edit Shapes Tool,tool-shortcuts,plugins/tools/tools.action
+ZoomTool,Zoom Tool,tool-shortcuts,plugins/tools/tools.action
+ToolReferenceImages,Reference Images Tool,tool-shortcuts,plugins/tools/tools.action
+KritaShape/KisToolKnife,Comic Panel Editing Tool,tool-shortcuts,plugins/tools/tools.action

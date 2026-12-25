@@ -1,0 +1,65 @@
+[
+  {
+    "path": "ci-utilities/build-windows-zip-package.py",
+    "url": "https://invent.kde.org/packaging/krita-ci-utilities/-/raw/b591f0ef834d061329707e8841b97ff6a0b3c48b/build-windows-zip-package.py",
+    "upstream_metadata": "https://invent.kde.org/api/v4/projects/packaging%2Fkrita-ci-utilities/repository/files/build-windows-zip-package.py?ref=b591f0ef834d061329707e8841b97ff6a0b3c48b",
+    "sha256": "d4a567224b7f666eba6641b55d8e7e2927b1affeeac5e322687cb4fac2012967",
+    "bytes": 28797
+  },
+  {
+    "path": "ci-utilities/run-ci-build.py",
+    "url": "https://invent.kde.org/packaging/krita-ci-utilities/-/raw/b591f0ef834d061329707e8841b97ff6a0b3c48b/run-ci-build.py",
+    "upstream_metadata": "https://invent.kde.org/api/v4/projects/packaging%2Fkrita-ci-utilities/repository/files/run-ci-build.py?ref=b591f0ef834d061329707e8841b97ff6a0b3c48b",
+    "sha256": "68d3992f3fc76395fe47901fed5ff0c5b65847d6eaf1d7e221b636b14ca86139",
+    "bytes": 40500
+  },
+  {
+    "path": "ci-utilities/components/__init__.py",
+    "url": "https://invent.kde.org/packaging/krita-ci-utilities/-/raw/b591f0ef834d061329707e8841b97ff6a0b3c48b/components/__init__.py",
+    "upstream_metadata": "https://invent.kde.org/api/v4/projects/packaging%2Fkrita-ci-utilities/repository/files/components%2F__init__.py?ref=b591f0ef834d061329707e8841b97ff6a0b3c48b",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "ci-utilities/components/MergeFolders.py",
+    "url": "https://invent.kde.org/packaging/krita-ci-utilities/-/raw/b591f0ef834d061329707e8841b97ff6a0b3c48b/components/MergeFolders.py",
+    "upstream_metadata": "https://invent.kde.org/api/v4/projects/packaging%2Fkrita-ci-utilities/repository/files/components%2FMergeFolders.py?ref=b591f0ef834d061329707e8841b97ff6a0b3c48b",
+    "sha256": "16b51502ef258b1c8030f7b40400f64837a74737faa321812899d5dfe5ff5226",
+    "bytes": 5541
+  },
+  {
+    "path": "ci-utilities/components/CommonUtils.py",
+    "url": "https://invent.kde.org/packaging/krita-ci-utilities/-/raw/b591f0ef834d061329707e8841b97ff6a0b3c48b/components/CommonUtils.py",
+    "upstream_metadata": "https://invent.kde.org/api/v4/projects/packaging%2Fkrita-ci-utilities/repository/files/components%2FCommonUtils.py?ref=b591f0ef834d061329707e8841b97ff6a0b3c48b",
+    "sha256": "50f543035c84f99936f662f01ca6159740d3f3eeaab0dca6d4c79b21ce231b6f",
+    "bytes": 6419
+  },
+  {
+    "path": "ci-utilities/components/PlatformFlavor.py",
+    "url": "https://invent.kde.org/packaging/krita-ci-utilities/-/raw/b591f0ef834d061329707e8841b97ff6a0b3c48b/components/PlatformFlavor.py",
+    "upstream_metadata": "https://invent.kde.org/api/v4/projects/packaging%2Fkrita-ci-utilities/repository/files/components%2FPlatformFlavor.py?ref=b591f0ef834d061329707e8841b97ff6a0b3c48b",
+    "sha256": "a1c4ca5253fdf1b24a749386f69b40e0b1fc1c8681ad6a11517ecd1a7e285cc7",
+    "bytes": 1179
+  },
+  {
+    "path": "ci-utilities/deps-requirements.txt",
+    "url": "https://invent.kde.org/packaging/krita-deps-management/-/raw/bc636dd4d907786cb1a09dcfa22df1599e08df0c/requirements.txt",
+    "upstream_metadata": "https://invent.kde.org/api/v4/projects/packaging%2Fkrita-deps-management/repository/files/requirements.txt?ref=bc636dd4d907786cb1a09dcfa22df1599e08df0c",
+    "sha256": "436b7cf10b50d2572b333ae4140883cb5e881fefb5a209693ffdb9f240741cf4",
+    "bytes": 34341
+  },
+  {
+    "path": "kde-qt6/krita-deps.yml",
+    "url": "https://invent.kde.org/packaging/krita-deps-management/-/raw/bc636dd4d907786cb1a09dcfa22df1599e08df0c/latest/krita-deps.yml",
+    "upstream_metadata": "https://invent.kde.org/api/v4/projects/packaging%2Fkrita-deps-management/repository/files/latest%2Fkrita-deps.yml?ref=bc636dd4d907786cb1a09dcfa22df1599e08df0c",
+    "sha256": "85c696dfc24d9ec26bfc7e6f487818b863e6a418e763d0be2d04d2431c55791a",
+    "bytes": 5371
+  },
+  {
+    "path": "ci-utilities/CMakeCache-job-5484512.txt",
+    "url": "https://invent.kde.org/graphics/krita/-/jobs/5484512/artifacts/raw/_build/CMakeCache.txt",
+    "sha256": "23ee3fe20bd1bbf2a1f1e346fbfdadab56ce9d786870a85fe367eb9332d0a9d0",
+    "bytes": 189292,
+    "hash_source": "SHA-256 calculated from the original KDE CI artifact"
+  }
+]

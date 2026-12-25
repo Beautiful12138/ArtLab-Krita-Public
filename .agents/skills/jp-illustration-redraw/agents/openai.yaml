@@ -1,0 +1,4 @@
+interface:
+  display_name: "日系插画临摹"
+  short_description: "用视觉和离线分析研究原画、拟定构建方案，对照原图逐步临摹与精修"
+  default_prompt: "用 $jp-illustration-redraw 临摹我指定的日系插画，先在 study.md 写下绘画构建方案，试画最容易误读的地方，边画边对照修正。"

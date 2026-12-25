@@ -1,0 +1,20 @@
+diff --git a/plugins/paintops/roundmarker/roundmarker_paintop_plugin.cpp b/plugins/paintops/roundmarker/roundmarker_paintop_plugin.cpp
+--- a/plugins/paintops/roundmarker/roundmarker_paintop_plugin.cpp
++++ b/plugins/paintops/roundmarker/roundmarker_paintop_plugin.cpp
+@@ -19,6 +19,7 @@
+ #include "kis_simple_paintop_factory.h"
+ 
+ #include "kis_global.h"
++#include "engine/RoundMarkerFactory.h"
+ 
+ K_PLUGIN_FACTORY_WITH_JSON(RoundMarkerPaintOpPluginFactory, "kritaroundmarkerpaintop.json", registerPlugin<RoundMarkerPaintOpPlugin>();)
+ 
+@@ -26,7 +27,7 @@
+ RoundMarkerPaintOpPlugin::RoundMarkerPaintOpPlugin(QObject* parent, const QVariantList&):
+     QObject(parent)
+ {
+-    KisPaintOpRegistry::instance()->add(new KisSimplePaintOpFactory<KisRoundMarkerOp, KisRoundMarkerOpSettings, KisRoundMarkerOpSettingsWidget>(
++    KisPaintOpRegistry::instance()->add(new ArtLab::RoundMarkerFactory(
+                                             "roundmarker", i18n("Quick Brush"), KisPaintOpFactory::categoryStable(), "krita_roundmarkerop.svg",
+                                             QString(), QStringList(), 3)
+                                        );

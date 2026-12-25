@@ -1,0 +1,53 @@
+# Local environments and generated data
+/.venv/
+/.build/
+/.pytest_cache/
+*.egg-info/
+/build/
+/work/
+/runtime/
+/.codex/config.toml
+/tools/krita-deps/
+__pycache__/
+*.py[cod]
+*.kra~
+*.kra-autosave.kra
+# Track the workspace guide only. Artwork and reference files stay local.
+/artworks/*
+!/artworks/README.md
+# Local experiment observations and links into the artist's workspace.
+/experiments/local/
+
+# Native build, packaging and editor files
+/src/krita/**/build/
+/src/krita/**/cmake-build-*/
+/src/krita/**/qtcreator-build/
+/src/krita/**/build_dir/
+/src/krita/**/.cache/
+/src/krita/**/.flatpak-builder/
+/src/krita/**/_build/
+/src/krita/**/_install/
+/src/krita/**/_staging/
+/src/krita/**/_packaging/
+/src/krita/**/krita-deps-management/
+/src/krita/packaging/windows/msix/out/
+/src/krita/packaging/linux/snap/parts/
+/src/krita/packaging/linux/snap/prime/
+/src/krita/packaging/linux/snap/stage/
+/src/krita/packaging/linux/snap/*.snap
+/src/krita/krita/integration/**/DerivedData/
+/src/krita/krita/integration/**/xcuserdata/
+compile_commands.json
+CMakeLists.txt.user*
+CMakeUserPresets.json
+*.orig
+*.rej
+*.trace
+*.kdev4
+*.autosave
+*.swp
+*~
+.directory
+.DS_Store
+.idea/
+.vscode/

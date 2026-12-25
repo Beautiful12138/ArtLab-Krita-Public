@@ -1,0 +1,26 @@
+[
+  {"op": "create", "name": "Base"},
+  {"op": "paint", "created": "Base", "strokes": [
+    {"preset_name": "b) Basic-5 Size", "color": "#405878", "size": 32,
+     "points": [{"x": 24, "y": 64}, {"x": 168, "y": 64}]},
+    {"preset_name": "b) Basic-5 Size", "color": "#405878", "size": 16, "opacity": 0.5,
+     "points": [{"x": 24, "y": 24}, {"x": 168, "y": 24}]}
+  ]},
+  {"op": "alpha", "created": "Base"},
+  {"op": "create", "name": "A"},
+  {"op": "paint", "created": "A", "strokes": [
+    {"bezier": true, "preset_name": "b) Basic-5 Size", "size": 10, "color": "#F2A344",
+     "taper_start": 0.12, "taper_end": 0.2,
+     "points": [{"x": 10, "y": 64}, {"x": 65, "y": 15}, {"x": 127, "y": 113}, {"x": 182, "y": 64, "dt_ms": 280}]}
+  ]},
+  {"op": "update", "created": "A", "visible": false},
+  {"op": "create", "name": "B"},
+  {"op": "paint", "created": "B", "strokes": [
+    {"bezier": true, "preset_name": "b) Basic-5 Size", "size": 10, "color": "#53DBCC",
+     "points": [{"x": 10, "y": 64}, {"x": 65, "y": 113}, {"x": 127, "y": 15}, {"x": 182, "y": 64, "dt_ms": 280}]}
+  ]},
+  {"op": "clear"},
+  {"op": "review", "study": {"columns": 2, "views": [
+    {"layers": ["Base", "A"]}, {"layers": ["Base", "B"]}
+  ]}}
+]

@@ -1,0 +1,622 @@
+﻿头文件,公开槽声明（静态提取）,源码,行
+AngleSelector,QWidget* widget() const,libs/libkis/AngleSelector.h,38
+AngleSelector,void setAngle(qreal newAngle),libs/libkis/AngleSelector.h,45
+AngleSelector,void reset(),libs/libkis/AngleSelector.h,51
+AngleSelector,qreal angle() const,libs/libkis/AngleSelector.h,58
+AngleSelector,qreal snapAngle() const,libs/libkis/AngleSelector.h,67
+AngleSelector,qreal resetAngle() const,libs/libkis/AngleSelector.h,75
+AngleSelector,int decimals() const,libs/libkis/AngleSelector.h,83
+AngleSelector,qreal maximum() const,libs/libkis/AngleSelector.h,92
+AngleSelector,qreal minimum() const,libs/libkis/AngleSelector.h,101
+AngleSelector,QString prefix() const,libs/libkis/AngleSelector.h,107
+AngleSelector,bool wrapping() const,libs/libkis/AngleSelector.h,114
+AngleSelector,QString flipOptionsMode() const,libs/libkis/AngleSelector.h,122
+AngleSelector,int widgetsHeight() const,libs/libkis/AngleSelector.h,129
+AngleSelector,QString increasingDirection() const,libs/libkis/AngleSelector.h,135
+AngleSelector,bool isUsingFlatSpinBox() const,libs/libkis/AngleSelector.h,141
+AngleSelector,void setSnapAngle(qreal newSnapAngle),libs/libkis/AngleSelector.h,148
+AngleSelector,void setResetAngle(qreal newResetAngle),libs/libkis/AngleSelector.h,154
+AngleSelector,void setDecimals(int newNumberOfDecimals),libs/libkis/AngleSelector.h,160
+AngleSelector,void setMaximum(qreal newMaximum),libs/libkis/AngleSelector.h,167
+AngleSelector,void setMinimum(qreal newMinimum),libs/libkis/AngleSelector.h,174
+AngleSelector,"void setRange(qreal newMinimum, qreal newMaximum)",libs/libkis/AngleSelector.h,184
+AngleSelector,void setPrefix(const QString &newPrefix),libs/libkis/AngleSelector.h,190
+AngleSelector,void setWrapping(bool newWrapping),libs/libkis/AngleSelector.h,197
+AngleSelector,void setFlipOptionsMode(QString newMode),libs/libkis/AngleSelector.h,211
+AngleSelector,void setWidgetsHeight(int newHeight),libs/libkis/AngleSelector.h,218
+AngleSelector,void setIncreasingDirection(QString newIncreasingDirection),libs/libkis/AngleSelector.h,225
+AngleSelector,void useFlatSpinBox(bool newUseFlatSpinBox),libs/libkis/AngleSelector.h,232
+AngleSelector,"static qreal closestCoterminalAngleInRange(qreal angle, qreal minimum, qreal maximum, bool *ok = nullptr)",libs/libkis/AngleSelector.h,250
+AngleSelector,"qreal closestCoterminalAngleInRange(qreal angle, bool *ok = nullptr) const",libs/libkis/AngleSelector.h,265
+AngleSelector,"static qreal flipAngle(qreal angle, Qt::Orientations orientations)",libs/libkis/AngleSelector.h,276
+AngleSelector,"static qreal flipAngle(qreal angle, qreal minimum, qreal maximum, Qt::Orientations orientations, bool *ok = nullptr)",libs/libkis/AngleSelector.h,292
+AngleSelector,void flip(Qt::Orientations orientations),libs/libkis/AngleSelector.h,301
+Canvas,qreal zoomLevel() const,libs/libkis/Canvas.h,47
+Canvas,void setZoomLevel(qreal value),libs/libkis/Canvas.h,52
+Canvas,void setPreferredCenter(const QPointF& imagePos),libs/libkis/Canvas.h,57
+Canvas,QPointF preferredCenter() const,libs/libkis/Canvas.h,62
+Canvas,void pan(const QPoint& offset),libs/libkis/Canvas.h,67
+Canvas,void resetZoom(),libs/libkis/Canvas.h,72
+Canvas,qreal rotation() const,libs/libkis/Canvas.h,77
+Canvas,void setRotation(qreal angle),libs/libkis/Canvas.h,82
+Canvas,void resetRotation(),libs/libkis/Canvas.h,87
+Canvas,bool mirror() const,libs/libkis/Canvas.h,92
+Canvas,void setMirror(bool value),libs/libkis/Canvas.h,97
+Canvas,bool wrapAroundMode() const,libs/libkis/Canvas.h,103
+Canvas,void setWrapAroundMode(bool enable),libs/libkis/Canvas.h,108
+Canvas,bool levelOfDetailMode() const,libs/libkis/Canvas.h,114
+Canvas,void setLevelOfDetailMode(bool enable),libs/libkis/Canvas.h,119
+Canvas,View *view() const,libs/libkis/Canvas.h,124
+CloneLayer,virtual QString type() const override,libs/libkis/CloneLayer.h,49
+CloneLayer,Node* sourceNode() const,libs/libkis/CloneLayer.h,55
+CloneLayer,void setSourceNode(Node* node),libs/libkis/CloneLayer.h,61
+ColorizeMask,virtual QString type() const override,libs/libkis/ColorizeMask.h,79
+ColorizeMask,QList<ManagedColor*> keyStrokesColors() const,libs/libkis/ColorizeMask.h,86
+ColorizeMask,"void initializeKeyStrokeColors(QList<ManagedColor*> colors, int transparentIndex = -1)",libs/libkis/ColorizeMask.h,94
+ColorizeMask,void removeKeyStroke(ManagedColor* color),libs/libkis/ColorizeMask.h,101
+ColorizeMask,int transparencyIndex() const,libs/libkis/ColorizeMask.h,108
+ColorizeMask,"QByteArray keyStrokePixelData(ManagedColor* color, int x, int y, int w, int h) const",libs/libkis/ColorizeMask.h,121
+ColorizeMask,"bool setKeyStrokePixelData(QByteArray value, ManagedColor* color, int x, int y, int w, int h)",libs/libkis/ColorizeMask.h,139
+ColorizeMask,void setUseEdgeDetection(bool value),libs/libkis/ColorizeMask.h,146
+ColorizeMask,bool useEdgeDetection() const,libs/libkis/ColorizeMask.h,152
+ColorizeMask,void setEdgeDetectionSize(qreal value),libs/libkis/ColorizeMask.h,159
+ColorizeMask,qreal edgeDetectionSize() const,libs/libkis/ColorizeMask.h,165
+ColorizeMask,void setCleanUpAmount(qreal value),libs/libkis/ColorizeMask.h,172
+ColorizeMask,qreal cleanUpAmount() const,libs/libkis/ColorizeMask.h,178
+ColorizeMask,void setLimitToDeviceBounds(bool value),libs/libkis/ColorizeMask.h,185
+ColorizeMask,bool limitToDeviceBounds() const,libs/libkis/ColorizeMask.h,191
+ColorizeMask,void updateMask(bool force = false),libs/libkis/ColorizeMask.h,198
+ColorizeMask,void resetCache(),libs/libkis/ColorizeMask.h,200
+ColorizeMask,bool showOutput() const,libs/libkis/ColorizeMask.h,207
+ColorizeMask,void setShowOutput(bool enabled),libs/libkis/ColorizeMask.h,214
+ColorizeMask,bool editKeyStrokes() const,libs/libkis/ColorizeMask.h,221
+ColorizeMask,void setEditKeyStrokes(bool enabled),libs/libkis/ColorizeMask.h,228
+Document,Q_DECL_DEPRECATED QList<qreal> horizontalGuides() const,libs/libkis/Document.h,54
+Document,Q_DECL_DEPRECATED QList<qreal> verticalGuides() const,libs/libkis/Document.h,60
+Document,Q_DECL_DEPRECATED bool guidesVisible() const,libs/libkis/Document.h,67
+Document,Q_DECL_DEPRECATED bool guidesLocked() const,libs/libkis/Document.h,73
+Document,Document *clone() const,libs/libkis/Document.h,79
+Document,bool batchmode() const,libs/libkis/Document.h,85
+Document,void setBatchmode(bool value),libs/libkis/Document.h,91
+Document,Node* activeNode() const,libs/libkis/Document.h,97
+Document,void setActiveNode(Node* value),libs/libkis/Document.h,103
+Document,QList<Node*> topLevelNodes() const,libs/libkis/Document.h,108
+Document,Node *nodeByName(const QString &name) const,libs/libkis/Document.h,115
+Document,Node *nodeByUniqueID(const QUuid &id) const,libs/libkis/Document.h,122
+Document,QString colorDepth() const,libs/libkis/Document.h,134
+Document,QString colorModel() const,libs/libkis/Document.h,149
+Document,QString colorProfile() const,libs/libkis/Document.h,154
+Document,bool setColorProfile(const QString &colorProfile),libs/libkis/Document.h,164
+Document,"bool setColorSpace(const QString &colorModel, const QString &colorDepth, const QString &colorProfile)",libs/libkis/Document.h,191
+Document,QColor backgroundColor(),libs/libkis/Document.h,199
+Document,bool setBackgroundColor(const QColor &color),libs/libkis/Document.h,208
+Document,QString documentInfo() const,libs/libkis/Document.h,253
+Document,void setDocumentInfo(const QString &document),libs/libkis/Document.h,262
+Document,QString fileName() const,libs/libkis/Document.h,267
+Document,void setFileName(QString value),libs/libkis/Document.h,272
+Document,int height() const,libs/libkis/Document.h,277
+Document,void setHeight(int value),libs/libkis/Document.h,282
+Document,QString name() const,libs/libkis/Document.h,287
+Document,void setName(QString value),libs/libkis/Document.h,292
+Document,int resolution() const,libs/libkis/Document.h,297
+Document,void setResolution(int value),libs/libkis/Document.h,302
+Document,Node* rootNode() const,libs/libkis/Document.h,309
+Document,Selection* selection() const,libs/libkis/Document.h,315
+Document,void setSelection(Selection* value),libs/libkis/Document.h,321
+Document,int width() const,libs/libkis/Document.h,326
+Document,void setWidth(int value),libs/libkis/Document.h,331
+Document,int xOffset() const,libs/libkis/Document.h,336
+Document,void setXOffset(int x),libs/libkis/Document.h,341
+Document,int yOffset() const,libs/libkis/Document.h,346
+Document,void setYOffset(int y),libs/libkis/Document.h,351
+Document,double xRes() const,libs/libkis/Document.h,358
+Document,void setXRes(double xRes) const,libs/libkis/Document.h,364
+Document,double yRes() const,libs/libkis/Document.h,370
+Document,void setYRes(double yRes) const,libs/libkis/Document.h,376
+Document,"QByteArray pixelData(int x, int y, int w, int h) const",libs/libkis/Document.h,410
+Document,bool close(),libs/libkis/Document.h,421
+Document,"void crop(int x, int y, int w, int h)",libs/libkis/Document.h,431
+Document,"bool exportImage(const QString &filename, const InfoObject &exportConfiguration)",libs/libkis/Document.h,472
+Document,void flatten(),libs/libkis/Document.h,477
+Document,"void resizeImage(int x, int y, int w, int h)",libs/libkis/Document.h,487
+Document,"void scaleImage(int w, int h, int xres, int yres, QString strategy)",libs/libkis/Document.h,508
+Document,void rotateImage(double radians),libs/libkis/Document.h,515
+Document,"void shearImage(double angleX, double angleY)",libs/libkis/Document.h,522
+Document,bool save(),libs/libkis/Document.h,529
+Document,bool saveAs(const QString &filename),libs/libkis/Document.h,537
+Document,"Node* createNode(const QString &name, const QString &nodeType)",libs/libkis/Document.h,581
+Document,GroupLayer* createGroupLayer(const QString &name),libs/libkis/Document.h,589
+Document,"FileLayer* createFileLayer(const QString &name, const QString fileName, const QString scalingMethod, const QString scalingFilter = ""Bicubic"")",libs/libkis/Document.h,600
+Document,"FilterLayer* createFilterLayer(const QString &name, Filter &filter, Selection &selection)",libs/libkis/Document.h,610
+Document,"FillLayer* createFillLayer(const QString &name, const QString generatorName, InfoObject &configuration, Selection &selection)",libs/libkis/Document.h,634
+Document,"CloneLayer* createCloneLayer(const QString &name, const Node* source)",libs/libkis/Document.h,642
+Document,VectorLayer* createVectorLayer(const QString &name),libs/libkis/Document.h,650
+Document,"FilterMask* createFilterMask(const QString &name, Filter &filter, Selection &selection)",libs/libkis/Document.h,660
+Document,"FilterMask* createFilterMask(const QString &name, Filter &filter, const Node* selection_source)",libs/libkis/Document.h,670
+Document,SelectionMask* createSelectionMask(const QString &name),libs/libkis/Document.h,678
+Document,TransparencyMask* createTransparencyMask(const QString &name),libs/libkis/Document.h,686
+Document,TransformMask* createTransformMask(const QString &name),libs/libkis/Document.h,694
+Document,ColorizeMask* createColorizeMask(const QString &name),libs/libkis/Document.h,702
+Document,"QImage projection(int x = 0, int y = 0, int w = 0, int h = 0) const",libs/libkis/Document.h,708
+Document,"QImage thumbnail(int w, int h) const",libs/libkis/Document.h,717
+Document,void lock(),libs/libkis/Document.h,737
+Document,void unlock(),libs/libkis/Document.h,744
+Document,void waitForDone(),libs/libkis/Document.h,751
+Document,bool tryBarrierLock(),libs/libkis/Document.h,762
+Document,void refreshProjection(),libs/libkis/Document.h,768
+Document,Q_DECL_DEPRECATED void setHorizontalGuides(const QList<qreal> &lines),libs/libkis/Document.h,775
+Document,Q_DECL_DEPRECATED void setVerticalGuides(const QList<qreal> &lines),libs/libkis/Document.h,781
+Document,Q_DECL_DEPRECATED void setGuidesVisible(bool visible),libs/libkis/Document.h,788
+Document,Q_DECL_DEPRECATED void setGuidesLocked(bool locked),libs/libkis/Document.h,795
+Document,bool modified() const,libs/libkis/Document.h,800
+Document,void setModified(bool modified),libs/libkis/Document.h,806
+Document,QRect bounds() const,libs/libkis/Document.h,812
+Document,"bool importAnimation(const QList<QString> &files, int firstFrame, int step)",libs/libkis/Document.h,825
+Document,int framesPerSecond(),libs/libkis/Document.h,831
+Document,void setFramesPerSecond(int fps),libs/libkis/Document.h,836
+Document,void setFullClipRangeStartTime(int startTime),libs/libkis/Document.h,841
+Document,int fullClipRangeStartTime(),libs/libkis/Document.h,847
+Document,void setFullClipRangeEndTime(int endTime),libs/libkis/Document.h,852
+Document,int fullClipRangeEndTime(),libs/libkis/Document.h,858
+Document,int animationLength(),libs/libkis/Document.h,864
+Document,"void setPlayBackRange(int start, int stop)",libs/libkis/Document.h,869
+Document,int playBackStartTime(),libs/libkis/Document.h,875
+Document,int playBackEndTime(),libs/libkis/Document.h,881
+Document,int currentTime(),libs/libkis/Document.h,887
+Document,void setCurrentTime(int time),libs/libkis/Document.h,892
+Document,QStringList annotationTypes() const,libs/libkis/Document.h,898
+Document,QString annotationDescription(const QString &type) const,libs/libkis/Document.h,905
+Document,QByteArray annotation(const QString &type),libs/libkis/Document.h,913
+Document,"void setAnnotation(const QString &type, const QString &description, const QByteArray &annotation)",libs/libkis/Document.h,921
+Document,void removeAnnotation(const QString &type),libs/libkis/Document.h,927
+Document,void setAutosave(bool active),libs/libkis/Document.h,941
+Document,bool autosave(),libs/libkis/Document.h,954
+Document,GuidesConfig *guidesConfig(),libs/libkis/Document.h,960
+Document,void setGuidesConfig(GuidesConfig *guidesConfig),libs/libkis/Document.h,986
+Document,GridConfig *gridConfig(),libs/libkis/Document.h,992
+Document,void setGridConfig(GridConfig *gridConfig),libs/libkis/Document.h,1018
+Document,qreal audioLevel() const,libs/libkis/Document.h,1024
+Document,void setAudioLevel(const qreal level),libs/libkis/Document.h,1030
+Document,QList<QString> audioTracks() const,libs/libkis/Document.h,1036
+Document,bool setAudioTracks(const QList<QString> files) const,libs/libkis/Document.h,1050
+DoubleParseSpinBox,QDoubleSpinBox* widget() const,libs/libkis/DoubleParseSpinBox.h,40
+DoubleParseSpinBox,void stepBy(int steps),libs/libkis/DoubleParseSpinBox.h,47
+DoubleParseSpinBox,"void setValue(double value, bool overwriteExpression = false)",libs/libkis/DoubleParseSpinBox.h,63
+DoubleParseSpinBox,bool isLastValid() const,libs/libkis/DoubleParseSpinBox.h,69
+DoubleParseSpinBox,virtual QString veryCleanText() const,libs/libkis/DoubleParseSpinBox.h,75
+FileDialog,void onFilterSelected(const QString &filter),libs/libkis/FileDialog.h,162
+FileLayer,QString type() const override,libs/libkis/FileLayer.h,49
+FileLayer,"void setProperties(QString fileName, QString scalingMethod = QString(""None""), QString scalingFilter = QString(""Bicubic""))",libs/libkis/FileLayer.h,60
+FileLayer,void resetCache(),libs/libkis/FileLayer.h,65
+FileLayer,QString path() const,libs/libkis/FileLayer.h,71
+FileLayer,QString scalingMethod() const,libs/libkis/FileLayer.h,83
+FileLayer,QString scalingFilter() const,libs/libkis/FileLayer.h,89
+FillLayer,virtual QString type() const override,libs/libkis/FillLayer.h,74
+FillLayer,"bool setGenerator(const QString &generatorName, InfoObject *filterConfig)",libs/libkis/FillLayer.h,82
+FillLayer,QString generatorName(),libs/libkis/FillLayer.h,83
+FillLayer,InfoObject *filterConfig(),libs/libkis/FillLayer.h,85
+Filter,QString name() const,libs/libkis/Filter.h,52
+Filter,void setName(const QString &name),libs/libkis/Filter.h,57
+Filter,InfoObject* configuration() const,libs/libkis/Filter.h,62
+Filter,void setConfiguration(InfoObject* value),libs/libkis/Filter.h,67
+Filter,"bool apply(Node *node, int x, int y, int w, int h)",libs/libkis/Filter.h,82
+Filter,"bool startFilter(Node *node, int x, int y, int w, int h)",libs/libkis/Filter.h,95
+FilterLayer,QString type() const override,libs/libkis/FilterLayer.h,50
+FilterLayer,void setFilter(Filter &filter),libs/libkis/FilterLayer.h,52
+FilterLayer,Filter * filter(),libs/libkis/FilterLayer.h,54
+FilterMask,QString type() const override,libs/libkis/FilterMask.h,62
+FilterMask,void setFilter(Filter &filter),libs/libkis/FilterMask.h,64
+FilterMask,Filter *filter(),libs/libkis/FilterMask.h,65
+GridConfig,bool visible() const,libs/libkis/GridConfig.h,41
+GridConfig,void setVisible(bool visible),libs/libkis/GridConfig.h,47
+GridConfig,bool snap() const,libs/libkis/GridConfig.h,53
+GridConfig,void setSnap(bool snap),libs/libkis/GridConfig.h,59
+GridConfig,QPoint offset() const,libs/libkis/GridConfig.h,65
+GridConfig,void setOffset(QPoint offset),libs/libkis/GridConfig.h,71
+GridConfig,QPoint spacing() const,libs/libkis/GridConfig.h,78
+GridConfig,void setSpacing(QPoint spacing),libs/libkis/GridConfig.h,85
+GridConfig,bool spacingActiveHorizontal() const,libs/libkis/GridConfig.h,93
+GridConfig,void setSpacingActiveHorizontal(bool active),libs/libkis/GridConfig.h,101
+GridConfig,bool spacingActiveVertical() const,libs/libkis/GridConfig.h,109
+GridConfig,void setSpacingActiveVertical(bool active),libs/libkis/GridConfig.h,117
+GridConfig,int subdivision() const,libs/libkis/GridConfig.h,124
+GridConfig,void setSubdivision(int subdivision),libs/libkis/GridConfig.h,131
+GridConfig,qreal angleLeft() const,libs/libkis/GridConfig.h,138
+GridConfig,void setAngleLeft(qreal angleLeft),libs/libkis/GridConfig.h,145
+GridConfig,qreal angleRight() const,libs/libkis/GridConfig.h,152
+GridConfig,void setAngleRight(qreal angleRight),libs/libkis/GridConfig.h,159
+GridConfig,bool angleLeftActive() const,libs/libkis/GridConfig.h,167
+GridConfig,void setAngleLeftActive(bool active),libs/libkis/GridConfig.h,175
+GridConfig,bool angleRightActive() const,libs/libkis/GridConfig.h,183
+GridConfig,void setAngleRightActive(bool active),libs/libkis/GridConfig.h,191
+GridConfig,int cellSpacing() const,libs/libkis/GridConfig.h,198
+GridConfig,void setCellSpacing(int cellSpacing),libs/libkis/GridConfig.h,205
+GridConfig,int cellSize() const,libs/libkis/GridConfig.h,212
+GridConfig,void setCellSize(int cellSize),libs/libkis/GridConfig.h,219
+GridConfig,QString type() const,libs/libkis/GridConfig.h,228
+GridConfig,void setType(const QString &gridType),libs/libkis/GridConfig.h,237
+GridConfig,bool offsetAspectLocked() const,libs/libkis/GridConfig.h,244
+GridConfig,void setOffsetAspectLocked(bool offsetAspectLocked),libs/libkis/GridConfig.h,251
+GridConfig,bool spacingAspectLocked() const,libs/libkis/GridConfig.h,259
+GridConfig,void setSpacingAspectLocked(bool spacingAspectLocked),libs/libkis/GridConfig.h,267
+GridConfig,bool angleAspectLocked() const,libs/libkis/GridConfig.h,275
+GridConfig,void setAngleAspectLocked(bool angleAspectLocked),libs/libkis/GridConfig.h,283
+GridConfig,QString lineTypeMain() const,libs/libkis/GridConfig.h,293
+GridConfig,void setLineTypeMain(const QString &lineType),libs/libkis/GridConfig.h,303
+GridConfig,QString lineTypeSubdivision() const,libs/libkis/GridConfig.h,315
+GridConfig,void setLineTypeSubdivision(const QString &lineType),libs/libkis/GridConfig.h,327
+GridConfig,QString lineTypeVertical() const,libs/libkis/GridConfig.h,340
+GridConfig,void setLineTypeVertical(const QString &lineType),libs/libkis/GridConfig.h,353
+GridConfig,QColor colorMain() const,libs/libkis/GridConfig.h,359
+GridConfig,void setColorMain(QColor colorMain),libs/libkis/GridConfig.h,365
+GridConfig,QColor colorSubdivision() const,libs/libkis/GridConfig.h,372
+GridConfig,void setColorSubdivision(QColor colorSubdivision),libs/libkis/GridConfig.h,379
+GridConfig,QColor colorVertical() const,libs/libkis/GridConfig.h,386
+GridConfig,void setColorVertical(QColor colorVertical),libs/libkis/GridConfig.h,393
+GridConfig,bool fromXml(const QString &xmlContent) const,libs/libkis/GridConfig.h,400
+GridConfig,QString toXml() const,libs/libkis/GridConfig.h,406
+GroupLayer,virtual QString type() const override,libs/libkis/GroupLayer.h,46
+GroupLayer,void setPassThroughMode(bool passthrough),libs/libkis/GroupLayer.h,60
+GroupLayer,bool passThroughMode() const,libs/libkis/GroupLayer.h,66
+GroupShape,QString type() const override,libs/libkis/GroupShape.h,34
+GroupShape,QList<Shape*> children(),libs/libkis/GroupShape.h,40
+GuidesConfig,QColor color() const,libs/libkis/GuidesConfig.h,41
+GuidesConfig,void setColor(const QColor &color) const,libs/libkis/GuidesConfig.h,47
+GuidesConfig,QString lineType() const,libs/libkis/GuidesConfig.h,57
+GuidesConfig,void setLineType(const QString &lineType),libs/libkis/GuidesConfig.h,67
+GuidesConfig,bool hasGuides() const,libs/libkis/GuidesConfig.h,73
+GuidesConfig,bool hasSamePositionAs(const GuidesConfig &guideConfig) const,libs/libkis/GuidesConfig.h,79
+GuidesConfig,QList<qreal> horizontalGuides() const,libs/libkis/GuidesConfig.h,85
+GuidesConfig,void setHorizontalGuides(const QList<qreal> &lines),libs/libkis/GuidesConfig.h,91
+GuidesConfig,QList<qreal> verticalGuides() const,libs/libkis/GuidesConfig.h,97
+GuidesConfig,void setVerticalGuides(const QList<qreal> &lines),libs/libkis/GuidesConfig.h,103
+GuidesConfig,bool fromXml(const QString &xmlContent) const,libs/libkis/GuidesConfig.h,110
+GuidesConfig,QString toXml() const,libs/libkis/GuidesConfig.h,116
+GuidesConfig,void removeAllGuides(),libs/libkis/GuidesConfig.h,121
+GuidesConfig,bool visible() const,libs/libkis/GuidesConfig.h,127
+GuidesConfig,void setVisible(const bool value),libs/libkis/GuidesConfig.h,133
+GuidesConfig,bool locked() const,libs/libkis/GuidesConfig.h,139
+GuidesConfig,void setLocked(const bool value),libs/libkis/GuidesConfig.h,145
+GuidesConfig,bool snap() const,libs/libkis/GuidesConfig.h,151
+GuidesConfig,void setSnap(const bool value),libs/libkis/GuidesConfig.h,157
+InfoObject,"void setProperty(const QString &key, QVariant value)",libs/libkis/InfoObject.h,52
+InfoObject,QVariant property(const QString &key),libs/libkis/InfoObject.h,57
+IntParseSpinBox,QSpinBox* widget() const,libs/libkis/IntParseSpinBox.h,40
+IntParseSpinBox,void stepBy(int steps),libs/libkis/IntParseSpinBox.h,47
+IntParseSpinBox,"void setValue(int value, bool overwriteExpression = false)",libs/libkis/IntParseSpinBox.h,63
+IntParseSpinBox,bool isLastValid() const,libs/libkis/IntParseSpinBox.h,69
+IntParseSpinBox,virtual QString veryCleanText() const,libs/libkis/IntParseSpinBox.h,75
+Krita,Document* activeDocument() const,libs/libkis/Krita.h,41
+Krita,void setActiveDocument(Document* value),libs/libkis/Krita.h,47
+Krita,bool batchmode() const,libs/libkis/Krita.h,58
+Krita,void setBatchmode(bool value),libs/libkis/Krita.h,64
+Krita,QList<QAction*> actions() const,libs/libkis/Krita.h,69
+Krita,QAction *action(const QString &name) const,libs/libkis/Krita.h,74
+Krita,QList<Document*> documents() const,libs/libkis/Krita.h,79
+Krita,QList<QDockWidget*> dockers() const,libs/libkis/Krita.h,84
+Krita,QStringList filters() const,libs/libkis/Krita.h,91
+Krita,Filter *filter(const QString &name) const,libs/libkis/Krita.h,99
+Krita,QStringList colorModels() const,libs/libkis/Krita.h,105
+Krita,QStringList colorDepths(const QString &colorModel) const,libs/libkis/Krita.h,114
+Krita,QStringList filterStrategies() const,libs/libkis/Krita.h,122
+Krita,"QStringList profiles(const QString &colorModel, const QString &colorDepth) const",libs/libkis/Krita.h,146
+Krita,bool addProfile(const QString &profilePath),libs/libkis/Krita.h,153
+Krita,Notifier *notifier() const,libs/libkis/Krita.h,160
+Krita,QString version() const,libs/libkis/Krita.h,169
+Krita,QList<View*> views() const,libs/libkis/Krita.h,174
+Krita,Window *activeWindow() const,libs/libkis/Krita.h,179
+Krita,QList<Window *> windows() const,libs/libkis/Krita.h,184
+Krita,"QMap<QString, Resource*> resources(QString &type) const",libs/libkis/Krita.h,199
+Krita,QStringList recentDocuments() const,libs/libkis/Krita.h,205
+Krita,"Document *createDocument(int width, int height, const QString &name, const QString &colorModel, const QString &colorDepth, const QString &profile, double resolution)",libs/libkis/Krita.h,254
+Krita,Document *openDocument(const QString &filename),libs/libkis/Krita.h,261
+Krita,Window *openWindow(),libs/libkis/Krita.h,266
+Krita,void addExtension(Extension* extension),libs/libkis/Krita.h,272
+Krita,QList<Extension*> extensions(),libs/libkis/Krita.h,277
+Krita,void addDockWidgetFactory(DockWidgetFactoryBase* factory ),libs/libkis/Krita.h,285
+Krita,"void writeSetting(const QString &group, const QString &name, const QString &value)",libs/libkis/Krita.h,295
+Krita,"QString readSetting(const QString &group, const QString &name, const QString &defaultValue)",libs/libkis/Krita.h,305
+Krita,QIcon icon(QString &iconName) const,libs/libkis/Krita.h,313
+Krita,static Krita* instance(),libs/libkis/Krita.h,318
+Krita,static QObject *fromVariant(const QVariant& v),libs/libkis/Krita.h,321
+Krita,static QString krita_i18n(const QString &text),libs/libkis/Krita.h,323
+Krita,"static QString krita_i18nc(const QString &context, const QString &text)",libs/libkis/Krita.h,324
+Krita,static QString getAppDataLocation(),libs/libkis/Krita.h,327
+Node,Node *clone() const,libs/libkis/Node.h,40
+Node,bool alphaLocked() const,libs/libkis/Node.h,46
+Node,void setAlphaLocked(bool value),libs/libkis/Node.h,51
+Node,QString blendingMode() const,libs/libkis/Node.h,56
+Node,void setBlendingMode(QString value),libs/libkis/Node.h,62
+Node,QList<Channel*> channels() const,libs/libkis/Node.h,74
+Node,QList<Node*> childNodes() const,libs/libkis/Node.h,81
+Node,"QList<Node*> findChildNodes(const QString &name = QString(), bool recursive = false, bool partialMatch = false, const QString &type = QString(), int colorLabelIndex = 0) const",libs/libkis/Node.h,92
+Node,"bool addChildNode(Node *child, Node *above)",libs/libkis/Node.h,100
+Node,bool removeChildNode(Node *child),libs/libkis/Node.h,106
+Node,void setChildNodes(QList<Node*> nodes),libs/libkis/Node.h,113
+Node,QString colorDepth() const,libs/libkis/Node.h,125
+Node,QString colorModel() const,libs/libkis/Node.h,140
+Node,QString colorProfile() const,libs/libkis/Node.h,145
+Node,bool setColorProfile(const QString &colorProfile),libs/libkis/Node.h,154
+Node,"bool setColorSpace(const QString &colorModel, const QString &colorDepth, const QString &colorProfile)",libs/libkis/Node.h,177
+Node,bool animated() const,libs/libkis/Node.h,184
+Node,void enableAnimation() const,libs/libkis/Node.h,189
+Node,void setPinnedToTimeline(bool pinned) const,libs/libkis/Node.h,195
+Node,bool isPinnedToTimeline() const,libs/libkis/Node.h,200
+Node,void setCollapsed(bool collapsed),libs/libkis/Node.h,205
+Node,bool collapsed() const,libs/libkis/Node.h,210
+Node,int colorLabel() const,libs/libkis/Node.h,217
+Node,void setColorLabel(int index),libs/libkis/Node.h,225
+Node,bool inheritAlpha() const,libs/libkis/Node.h,231
+Node,void setInheritAlpha(bool value),libs/libkis/Node.h,236
+Node,bool locked() const,libs/libkis/Node.h,242
+Node,void setLocked(bool value),libs/libkis/Node.h,247
+Node,bool hasExtents(),libs/libkis/Node.h,253
+Node,QString name() const,libs/libkis/Node.h,259
+Node,void setName(QString name),libs/libkis/Node.h,264
+Node,int opacity() const,libs/libkis/Node.h,269
+Node,void setOpacity(int value),libs/libkis/Node.h,274
+Node,Node* parentNode() const,libs/libkis/Node.h,279
+Node,virtual QString type() const,libs/libkis/Node.h,304
+Node,QIcon icon() const,libs/libkis/Node.h,310
+Node,bool visible() const,libs/libkis/Node.h,315
+Node,bool hasKeyframeAtTime(int frameNumber),libs/libkis/Node.h,320
+Node,void setVisible(bool visible),libs/libkis/Node.h,325
+Node,"QByteArray pixelData(int x, int y, int w, int h) const",libs/libkis/Node.h,369
+Node,"QByteArray pixelDataAtTime(int x, int y, int w, int h, int time) const",libs/libkis/Node.h,380
+Node,"QByteArray projectionPixelData(int x, int y, int w, int h) const",libs/libkis/Node.h,424
+Node,"bool setPixelData(QByteArray value, int x, int y, int w, int h)",libs/libkis/Node.h,449
+Node,QRect bounds() const,libs/libkis/Node.h,455
+Node,"void move(int x, int y)",libs/libkis/Node.h,460
+Node,QPoint position() const,libs/libkis/Node.h,468
+Node,bool remove(),libs/libkis/Node.h,473
+Node,Node* duplicate(),libs/libkis/Node.h,479
+Node,"bool save(const QString &filename, double xRes, double yRes, const InfoObject &exportConfiguration, const QRect &exportRect = QRect())",libs/libkis/Node.h,493
+Node,Node *mergeDown(),libs/libkis/Node.h,499
+Node,"void scaleNode(QPointF origin, int width, int height, QString strategy)",libs/libkis/Node.h,518
+Node,void rotateNode(double radians),libs/libkis/Node.h,524
+Node,"void cropNode(int x, int y, int w, int h)",libs/libkis/Node.h,533
+Node,"void shearNode(double angleX, double angleY)",libs/libkis/Node.h,540
+Node,"QImage thumbnail(int w, int h)",libs/libkis/Node.h,549
+Node,QString layerStyleToAsl(),libs/libkis/Node.h,555
+Node,bool setLayerStyleFromAsl(const QString &asl),libs/libkis/Node.h,562
+Node,int index() const,libs/libkis/Node.h,568
+Node,QUuid uniqueId() const,libs/libkis/Node.h,574
+Node,"void paintLine(const QPointF pointOne, const QPointF pointTwo, double pressureOne = 1.0, double pressureTwo = 1.0, const QString strokeStyle = PaintingResources::defaultStrokeStyle)",libs/libkis/Node.h,589
+Node,"void paintPolylineStroke(const QList<StrokePoint> &points, const QString strokeStyle = PaintingResources::defaultStrokeStyle)",libs/libkis/Node.h,607
+Node,"void paintRectangle(const QRectF &rect, const QString strokeStyle = PaintingResources::defaultStrokeStyle, const QString fillStyle = PaintingResources::defaultFillStyle)",libs/libkis/Node.h,629
+Node,"void paintPolygon(const QList<QPointF> points, const QString strokeStyle = PaintingResources::defaultStrokeStyle, const QString fillStyle = PaintingResources::defaultFillStyle)",libs/libkis/Node.h,651
+Node,"void paintEllipse(const QRectF &rect, const QString strokeStyle = PaintingResources::defaultStrokeStyle, const QString fillStyle = PaintingResources::defaultFillStyle)",libs/libkis/Node.h,672
+Node,"void paintPath(const QPainterPath &path, const QString strokeStyle = PaintingResources::defaultStrokeStyle, const QString fillStyle = PaintingResources::defaultFillStyle)",libs/libkis/Node.h,693
+Node,QString paintAbility(),libs/libkis/Node.h,707
+Palette,int numberOfEntries() const,libs/libkis/Palette.h,63
+Palette,int columnCount(),libs/libkis/Palette.h,72
+Palette,void setColumnCount(int columns),libs/libkis/Palette.h,80
+Palette,int rowCount(),libs/libkis/Palette.h,88
+Palette,int rowCountGroup(QString name),libs/libkis/Palette.h,95
+Palette,"void setRowCountGroup(int rows, QString name)",libs/libkis/Palette.h,102
+Palette,QString comment(),libs/libkis/Palette.h,109
+Palette,void setComment(QString comment),libs/libkis/Palette.h,116
+Palette,QStringList groupNames() const,libs/libkis/Palette.h,123
+Palette,void addGroup(QString name),libs/libkis/Palette.h,131
+Palette,"void removeGroup(QString name, bool keepColors = true)",libs/libkis/Palette.h,140
+Palette,int colorsCountTotal(),libs/libkis/Palette.h,148
+Palette,int colorsCountGroup(QString name),libs/libkis/Palette.h,155
+Palette,int slotCount(),libs/libkis/Palette.h,163
+Palette,int slotCountGroup(QString name),libs/libkis/Palette.h,172
+Palette,Q_DECL_DEPRECATED Swatch *colorSetEntryByIndex(int index),libs/libkis/Palette.h,183
+Palette,Swatch *entryByIndex(int index),libs/libkis/Palette.h,191
+Palette,"Q_DECL_DEPRECATED Swatch *colorSetEntryFromGroup(int index, const QString &groupName)",libs/libkis/Palette.h,202
+Palette,"Swatch *entryByIndexFromGroup(int index, const QString &groupName)",libs/libkis/Palette.h,211
+Palette,"void addEntry(Swatch entry, QString groupName = QString())",libs/libkis/Palette.h,220
+Palette,void removeEntry(int index),libs/libkis/Palette.h,227
+Palette,"void removeEntryFromGroup(int index, const QString &groupName)",libs/libkis/Palette.h,235
+Palette,"Q_DECL_DEPRECATED void changeGroupName(QString oldGroupName, QString newGroupName)",libs/libkis/Palette.h,247
+Palette,"void renameGroup(QString oldGroupName, QString newGroupName)",libs/libkis/Palette.h,255
+Palette,"void moveGroup(const QString &groupName, const QString &groupNameInsertBefore = QString())",libs/libkis/Palette.h,263
+Palette,bool save(),libs/libkis/Palette.h,272
+PaletteView,void setPalette(Palette *palette),libs/libkis/PaletteView.h,42
+PaletteView,bool addEntryWithDialog(ManagedColor *color),libs/libkis/PaletteView.h,50
+PaletteView,bool addGroupWithDialog(),libs/libkis/PaletteView.h,56
+PaletteView,bool removeSelectedEntryWithDialog(),libs/libkis/PaletteView.h,63
+PaletteView,void trySelectClosestColor(ManagedColor *color),libs/libkis/PaletteView.h,70
+PresetChooser,void setCurrentPreset(Resource *resource),libs/libkis/PresetChooser.h,37
+PresetChooser,Resource *currentPreset() const,libs/libkis/PresetChooser.h,43
+Resource,QString type() const,libs/libkis/Resource.h,58
+Resource,QString name() const,libs/libkis/Resource.h,63
+Resource,void setName(QString value),libs/libkis/Resource.h,68
+Resource,QString filename() const,libs/libkis/Resource.h,74
+Resource,QImage image() const,libs/libkis/Resource.h,82
+Resource,void setImage(QImage image),libs/libkis/Resource.h,87
+Scratchpad,void clear(),libs/libkis/Scratchpad.h,43
+Scratchpad,void fillDefault(),libs/libkis/Scratchpad.h,48
+Scratchpad,"void fillGradient(const QPoint &gradientVectorStart = QPoint(), const QPoint &gradientVectorEnd = QPoint(), const QString &gradientShape = ""linear"", const QString &gradientRepeat = ""none"", bool reverseGradient = false, bool dither = false)",libs/libkis/Scratchpad.h,73
+Scratchpad,void fillBackground(),libs/libkis/Scratchpad.h,83
+Scratchpad,void fillForeground(),libs/libkis/Scratchpad.h,88
+Scratchpad,void fillTransparent(),libs/libkis/Scratchpad.h,93
+Scratchpad,void fillDocument(bool fullContent = true),libs/libkis/Scratchpad.h,99
+Scratchpad,void fillLayer(bool fullContent = true),libs/libkis/Scratchpad.h,105
+Scratchpad,void fillPattern(QTransform transform = QTransform()),libs/libkis/Scratchpad.h,111
+Scratchpad,void setFillColor(QColor color),libs/libkis/Scratchpad.h,117
+Scratchpad,void setModeManually(bool value),libs/libkis/Scratchpad.h,123
+Scratchpad,void setMode(QString modeName),libs/libkis/Scratchpad.h,132
+Scratchpad,void linkCanvasZoom(bool value),libs/libkis/Scratchpad.h,140
+Scratchpad,bool canvasZoomLink(),libs/libkis/Scratchpad.h,146
+Scratchpad,void setCanvasZoomLink(bool value),libs/libkis/Scratchpad.h,153
+Scratchpad,qreal scale(),libs/libkis/Scratchpad.h,159
+Scratchpad,bool setScale(qreal scale) const,libs/libkis/Scratchpad.h,167
+Scratchpad,void scaleToFit(),libs/libkis/Scratchpad.h,173
+Scratchpad,void scaleReset(),libs/libkis/Scratchpad.h,179
+Scratchpad,"void panTo(qint32 x, qint32 y)",libs/libkis/Scratchpad.h,187
+Scratchpad,void panCenter(),libs/libkis/Scratchpad.h,192
+Scratchpad,void loadScratchpadImage(QImage image),libs/libkis/Scratchpad.h,198
+Scratchpad,QImage copyScratchpadImageData(),libs/libkis/Scratchpad.h,204
+Scratchpad,QRect viewportBounds() const,libs/libkis/Scratchpad.h,228
+Scratchpad,QRect contentBounds() const,libs/libkis/Scratchpad.h,235
+Selection,Selection *duplicate() const,libs/libkis/Selection.h,56
+Selection,int width() const,libs/libkis/Selection.h,61
+Selection,int height() const,libs/libkis/Selection.h,66
+Selection,int x() const,libs/libkis/Selection.h,71
+Selection,int y() const,libs/libkis/Selection.h,76
+Selection,"void move(int x, int y)",libs/libkis/Selection.h,81
+Selection,void clear(),libs/libkis/Selection.h,86
+Selection,void contract(int value),libs/libkis/Selection.h,92
+Selection,void copy(Node *node),libs/libkis/Selection.h,98
+Selection,void cut(Node *node),libs/libkis/Selection.h,104
+Selection,"void paste(Node *destination, int x, int y)",libs/libkis/Selection.h,113
+Selection,void erode(),libs/libkis/Selection.h,118
+Selection,void dilate(),libs/libkis/Selection.h,123
+Selection,"void border(int xRadius, int yRadius)",libs/libkis/Selection.h,128
+Selection,void feather(int radius),libs/libkis/Selection.h,133
+Selection,"void grow(int xradius, int yradius)",libs/libkis/Selection.h,138
+Selection,"void shrink(int xRadius, int yRadius, bool edgeLock)",libs/libkis/Selection.h,143
+Selection,void smooth(),libs/libkis/Selection.h,148
+Selection,void invert(),libs/libkis/Selection.h,153
+Selection,"void resize(int w, int h)",libs/libkis/Selection.h,158
+Selection,"void select(int x, int y, int w, int h, int value)",libs/libkis/Selection.h,164
+Selection,"void selectAll(Node *node, int value)",libs/libkis/Selection.h,170
+Selection,void replace(Selection *selection),libs/libkis/Selection.h,175
+Selection,void add(Selection *selection),libs/libkis/Selection.h,180
+Selection,void subtract(Selection *selection),libs/libkis/Selection.h,185
+Selection,void intersect(Selection *selection),libs/libkis/Selection.h,190
+Selection,void symmetricdifference(Selection *selection),libs/libkis/Selection.h,195
+Selection,"QByteArray pixelData(int x, int y, int w, int h) const",libs/libkis/Selection.h,213
+Selection,"void setPixelData(QByteArray value, int x, int y, int w, int h)",libs/libkis/Selection.h,228
+SelectionMask,virtual QString type() const override,libs/libkis/SelectionMask.h,46
+SelectionMask,Selection *selection() const,libs/libkis/SelectionMask.h,48
+SelectionMask,void setSelection(Selection *selection),libs/libkis/SelectionMask.h,50
+Shape,QString name() const,libs/libkis/Shape.h,55
+Shape,void setName(const QString &name),libs/libkis/Shape.h,61
+Shape,virtual QString type() const,libs/libkis/Shape.h,67
+Shape,int zIndex() const,libs/libkis/Shape.h,73
+Shape,void setZIndex(int zindex),libs/libkis/Shape.h,79
+Shape,bool selectable() const,libs/libkis/Shape.h,85
+Shape,void setSelectable(bool selectable),libs/libkis/Shape.h,91
+Shape,bool geometryProtected() const,libs/libkis/Shape.h,97
+Shape,void setGeometryProtected(bool protect),libs/libkis/Shape.h,103
+Shape,bool visible() const,libs/libkis/Shape.h,109
+Shape,void setVisible(bool visible),libs/libkis/Shape.h,115
+Shape,QRectF boundingBox() const,libs/libkis/Shape.h,121
+Shape,QPointF position() const,libs/libkis/Shape.h,127
+Shape,void setPosition(QPointF point),libs/libkis/Shape.h,133
+Shape,QTransform transformation() const,libs/libkis/Shape.h,139
+Shape,void setTransformation(QTransform matrix),libs/libkis/Shape.h,145
+Shape,QTransform absoluteTransformation() const,libs/libkis/Shape.h,151
+Shape,bool remove(),libs/libkis/Shape.h,156
+Shape,void update(),libs/libkis/Shape.h,161
+Shape,void updateAbsolute(QRectF box),libs/libkis/Shape.h,167
+Shape,"QString toSvg(bool prependStyles = false, bool stripTextMode = true)",libs/libkis/Shape.h,177
+Shape,void select(),libs/libkis/Shape.h,182
+Shape,void deselect(),libs/libkis/Shape.h,187
+Shape,bool isSelected(),libs/libkis/Shape.h,193
+Shape,Shape* parentShape() const,libs/libkis/Shape.h,199
+SliderSpinBox,QWidget* widget() const,libs/libkis/SliderSpinBox.h,68
+SliderSpinBox,int fastSliderStep() const,libs/libkis/SliderSpinBox.h,78
+SliderSpinBox,int softMinimum() const,libs/libkis/SliderSpinBox.h,86
+SliderSpinBox,int softMaximum() const,libs/libkis/SliderSpinBox.h,94
+SliderSpinBox,bool isDragging() const,libs/libkis/SliderSpinBox.h,100
+SliderSpinBox,void setValue(int newValue),libs/libkis/SliderSpinBox.h,105
+SliderSpinBox,"void setRange(int newMinimum, int newMaximum, bool computeNewFastSliderStep = true)",libs/libkis/SliderSpinBox.h,118
+SliderSpinBox,"void setMinimum(int newMinimum, bool computeNewFastSliderStep = true)",libs/libkis/SliderSpinBox.h,129
+SliderSpinBox,"void setMaximum(int newMaximum, bool computeNewFastSliderStep = true)",libs/libkis/SliderSpinBox.h,140
+SliderSpinBox,void setExponentRatio(qreal newExponentRatio),libs/libkis/SliderSpinBox.h,149
+SliderSpinBox,void setBlockUpdateSignalOnDrag(bool newBlockUpdateSignalOnDrag),libs/libkis/SliderSpinBox.h,161
+SliderSpinBox,void setFastSliderStep(int newFastSliderStep),libs/libkis/SliderSpinBox.h,169
+SliderSpinBox,"void setSoftRange(int newSoftMinimum, int newSoftMaximum)",libs/libkis/SliderSpinBox.h,179
+SliderSpinBox,void setSoftMinimum(int newSoftMinimum),libs/libkis/SliderSpinBox.h,188
+SliderSpinBox,void setSoftMaximum(int newSoftMaximum),libs/libkis/SliderSpinBox.h,197
+SliderSpinBox,QWidget* widget() const,libs/libkis/SliderSpinBox.h,231
+SliderSpinBox,qreal fastSliderStep() const,libs/libkis/SliderSpinBox.h,233
+SliderSpinBox,qreal softMinimum() const,libs/libkis/SliderSpinBox.h,234
+SliderSpinBox,qreal softMaximum() const,libs/libkis/SliderSpinBox.h,235
+SliderSpinBox,bool isDragging() const,libs/libkis/SliderSpinBox.h,236
+SliderSpinBox,void setValue(qreal newValue),libs/libkis/SliderSpinBox.h,237
+SliderSpinBox,"void setRange(qreal newMinimum, qreal newMaximum, int newNumberOfDecimals = 0, bool computeNewFastSliderStep = true)",libs/libkis/SliderSpinBox.h,252
+SliderSpinBox,"void setMinimum(qreal newMinimum, bool computeNewFastSliderStep = true)",libs/libkis/SliderSpinBox.h,253
+SliderSpinBox,"void setMaximum(qreal newMaximum, bool computeNewFastSliderStep = true)",libs/libkis/SliderSpinBox.h,254
+SliderSpinBox,void setExponentRatio(qreal newExponentRatio),libs/libkis/SliderSpinBox.h,255
+SliderSpinBox,void setBlockUpdateSignalOnDrag(bool newBlockUpdateSignalOnDrag),libs/libkis/SliderSpinBox.h,256
+SliderSpinBox,void setFastSliderStep(qreal newFastSliderStep),libs/libkis/SliderSpinBox.h,257
+SliderSpinBox,"void setSoftRange(qreal newSoftMinimum, qreal newSoftMaximum)",libs/libkis/SliderSpinBox.h,258
+SliderSpinBox,void setSoftMinimum(qreal newSoftMinimum),libs/libkis/SliderSpinBox.h,259
+SliderSpinBox,void setSoftMaximum(qreal newSoftMaximum),libs/libkis/SliderSpinBox.h,260
+Swatch,QString name() const,libs/libkis/Swatch.h,39
+Swatch,void setName(const QString &name),libs/libkis/Swatch.h,40
+Swatch,QString id() const,libs/libkis/Swatch.h,42
+Swatch,void setId(const QString &id),libs/libkis/Swatch.h,43
+Swatch,ManagedColor *color() const,libs/libkis/Swatch.h,45
+Swatch,void setColor(ManagedColor *color),libs/libkis/Swatch.h,46
+Swatch,bool spotColor() const,libs/libkis/Swatch.h,48
+Swatch,void setSpotColor(bool spotColor),libs/libkis/Swatch.h,49
+Swatch,bool isValid() const,libs/libkis/Swatch.h,51
+TransformMask,virtual QString type() const override,libs/libkis/TransformMask.h,42
+TransformMask,QTransform finalAffineTransform() const,libs/libkis/TransformMask.h,44
+TransformMask,QString toXML() const,libs/libkis/TransformMask.h,50
+TransformMask,bool fromXML(const QString &xml),libs/libkis/TransformMask.h,88
+TransparencyMask,virtual QString type() const override,libs/libkis/TransparencyMask.h,43
+TransparencyMask,Selection *selection() const,libs/libkis/TransparencyMask.h,45
+TransparencyMask,void setSelection(Selection *selection),libs/libkis/TransparencyMask.h,47
+VectorLayer,virtual QString type() const override,libs/libkis/VectorLayer.h,48
+VectorLayer,QList<Shape *> shapes() const,libs/libkis/VectorLayer.h,54
+VectorLayer,QString toSvg(),libs/libkis/VectorLayer.h,61
+VectorLayer,QList<Shape *> addShapesFromSvg(const QString &svg),libs/libkis/VectorLayer.h,69
+VectorLayer,Shape* shapeAtPosition(const QPointF &position) const,libs/libkis/VectorLayer.h,77
+VectorLayer,"QList<Shape *> shapesInRect(const QRectF &rect, bool omitHiddenShapes = true, bool containedMode = false) const",libs/libkis/VectorLayer.h,87
+VectorLayer,"Shape* createGroupShape(const QString &name, QList<Shape *> shapes) const",libs/libkis/VectorLayer.h,96
+VectorLayer,bool isAntialiased() const,libs/libkis/VectorLayer.h,102
+VectorLayer,void setAntialiased(const bool antialiased),libs/libkis/VectorLayer.h,108
+View,Window* window() const,libs/libkis/View.h,41
+View,Document* document() const,libs/libkis/View.h,46
+View,void setDocument(Document *document),libs/libkis/View.h,51
+View,bool visible() const,libs/libkis/View.h,56
+View,void setVisible(),libs/libkis/View.h,61
+View,Canvas* canvas() const,libs/libkis/View.h,67
+View,void activateResource(Resource *resource),libs/libkis/View.h,73
+View,ManagedColor *foregroundColor() const,libs/libkis/View.h,93
+View,void setForeGroundColor(ManagedColor *color),libs/libkis/View.h,94
+View,ManagedColor *backgroundColor() const,libs/libkis/View.h,102
+View,void setBackGroundColor(ManagedColor *color),libs/libkis/View.h,103
+View,Resource *currentBrushPreset() const,libs/libkis/View.h,110
+View,void setCurrentBrushPreset(Resource *resource),libs/libkis/View.h,117
+View,Resource *currentPattern() const,libs/libkis/View.h,124
+View,void setCurrentPattern(Resource *resource),libs/libkis/View.h,131
+View,Resource *currentGradient() const,libs/libkis/View.h,138
+View,void setCurrentGradient(Resource *resource),libs/libkis/View.h,145
+View,QString currentBlendingMode() const,libs/libkis/View.h,152
+View,void setCurrentBlendingMode(const QString &blendingMode),libs/libkis/View.h,159
+View,float HDRExposure() const,libs/libkis/View.h,164
+View,void setHDRExposure(float exposure),libs/libkis/View.h,171
+View,float HDRGamma() const,libs/libkis/View.h,176
+View,void setHDRGamma(float gamma),libs/libkis/View.h,183
+View,qreal paintingOpacity() const,libs/libkis/View.h,190
+View,void setPaintingOpacity(qreal opacity),libs/libkis/View.h,197
+View,qreal brushSize() const,libs/libkis/View.h,204
+View,void setBrushSize(qreal brushSize),libs/libkis/View.h,211
+View,qreal brushFade() const,libs/libkis/View.h,218
+View,void setBrushFade(qreal brushFade),libs/libkis/View.h,225
+View,qreal brushRotation() const,libs/libkis/View.h,232
+View,void setBrushRotation(qreal brushRotation),libs/libkis/View.h,239
+View,QPointF brushPosition() const,libs/libkis/View.h,248
+View,qreal paintingFlow() const,libs/libkis/View.h,255
+View,void setPaintingFlow(qreal flow),libs/libkis/View.h,262
+View,qreal patternSize() const,libs/libkis/View.h,269
+View,void setPatternSize(qreal size),libs/libkis/View.h,276
+View,bool eraserMode() const,libs/libkis/View.h,283
+View,void setEraserMode(bool value),libs/libkis/View.h,290
+View,bool globalAlphaLock() const,libs/libkis/View.h,297
+View,void setGlobalAlphaLock(bool value),libs/libkis/View.h,304
+View,bool disablePressure() const,libs/libkis/View.h,311
+View,void setDisablePressure(bool value),libs/libkis/View.h,318
+View,"void showFloatingMessage(const QString &message, const QIcon& icon, int timeout, int priority)",libs/libkis/View.h,328
+View,QList<Node *> selectedNodes() const,libs/libkis/View.h,345
+View,QTransform flakeToDocumentTransform() const,libs/libkis/View.h,352
+View,QTransform flakeToCanvasTransform() const,libs/libkis/View.h,359
+View,QTransform flakeToImageTransform() const,libs/libkis/View.h,366
+Window,QMainWindow *qwindow() const,libs/libkis/Window.h,39
+Window,QList<QDockWidget *> dockers() const,libs/libkis/Window.h,45
+Window,QList<View*> views() const,libs/libkis/Window.h,50
+Window,View *addView(Document *document),libs/libkis/Window.h,55
+Window,void showView(View *v),libs/libkis/Window.h,61
+Window,View *activeView() const,libs/libkis/Window.h,67
+Window,void activate(),libs/libkis/Window.h,72
+Window,void close(),libs/libkis/Window.h,79
+Window,"QAction *createAction(const QString &id, const QString &text = QString(), const QString &menuLocation = QString(""tools/scripts""))",libs/libkis/Window.h,92

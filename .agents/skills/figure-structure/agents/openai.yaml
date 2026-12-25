@@ -1,0 +1,4 @@
+interface:
+  display_name: "人体结构与空间构建"
+  short_description: "推敲人物姿态、画外关节和遮挡，复查头像切面与全身明暗的衔接"
+  default_prompt: "请用 $figure-structure 对照原画和阶段稿，检查被遮挡的人体怎样连接，找出最早丢失体积感的位置和验证方法。"

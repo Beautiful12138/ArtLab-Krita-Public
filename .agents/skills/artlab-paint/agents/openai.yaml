@@ -1,0 +1,4 @@
+interface:
+  display_name: "ArtLab · Krita 原生绘画"
+  short_description: "用 Krita 原生画笔临摹参考图，复查局部，交接画布并回看历史"
+  default_prompt: "使用 $artlab-paint 对照我提供的原图，在 Krita 主窗口从空白画布逐步临摹，保留分层工程、时序和预览。"

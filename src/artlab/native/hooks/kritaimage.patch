@@ -1,0 +1,113 @@
+diff --git a/libs/image/brushengine/KisPerStrokeRandomSource.cpp b/libs/image/brushengine/KisPerStrokeRandomSource.cpp
+--- a/libs/image/brushengine/KisPerStrokeRandomSource.cpp
++++ b/libs/image/brushengine/KisPerStrokeRandomSource.cpp
+@@ -9,7 +9,7 @@
+ #include <QHash>
+ #include <QMutex>
+ #include <QMutexLocker>
+-#include <QRandomGenerator>
++#include "engine/KisAgentStrokeSeeds.h"
+ 
+ #include <boost/random/normal_distribution.hpp>
+ #include <boost/random/taus88.hpp>
+@@ -40,7 +40,7 @@
+ };
+ 
+ KisPerStrokeRandomSource::KisPerStrokeRandomSource()
+-    : m_d(new Private(QRandomGenerator::global()->generate()))
++    : m_d(new Private(KisAgentStrokeSeeds::nextPerStrokeSeed()))
+ {
+ 
+ }
+diff --git a/libs/image/brushengine/kis_stroke_random_source.cpp b/libs/image/brushengine/kis_stroke_random_source.cpp
+--- a/libs/image/brushengine/kis_stroke_random_source.cpp
++++ b/libs/image/brushengine/kis_stroke_random_source.cpp
+@@ -5,12 +5,13 @@
+  */
+ 
+ #include "kis_stroke_random_source.h"
++#include "engine/KisAgentStrokeSeeds.h"
+ 
+ struct KisStrokeRandomSource::Private
+ {
+     Private()
+         : levelOfDetail(0),
+-          lod0RandomSource(new KisRandomSource()),
++          lod0RandomSource(new KisRandomSource(int(KisAgentStrokeSeeds::nextDabSeed()))),
+           lodNRandomSource(new KisRandomSource(*lod0RandomSource)),
+           lod0PerStrokeRandomSource(new KisPerStrokeRandomSource()),
+           lodNPerStrokeRandomSource(new KisPerStrokeRandomSource(*lod0PerStrokeRandomSource))
+diff --git a/libs/image/kis_transaction_data.cpp b/libs/image/kis_transaction_data.cpp
+--- a/libs/image/kis_transaction_data.cpp
++++ b/libs/image/kis_transaction_data.cpp
+@@ -5,6 +5,7 @@
+  */
+ 
+ #include "kis_transaction_data.h"
++#include "engine/KisAgentTileChanges.h"
+ 
+ #include "kis_pixel_selection.h"
+ #include "kis_paint_device.h"
+@@ -138,7 +139,10 @@
+ 
+         DEBUG_ACTION("Transaction ended");
+         m_d->transactionFinished = true;
+-        m_d->savedDataManager->commit();
++        {
++            KisAgentTileTransaction tiles(m_d->device.data(), m_d->memento.data());
++            m_d->savedDataManager->commit();
++        }
+         m_d->newOffset = QPoint(m_d->device->x(), m_d->device->y());
+         m_d->defaultPixelChanged = m_d->oldDefaultPixel != m_d->device->defaultPixel();
+ 
+@@ -270,7 +274,10 @@
+     }
+ 
+     Q_ASSERT(m_d->memento);
+-    m_d->savedDataManager->rollforward(m_d->memento);
++    {
++        KisAgentTileTransaction tiles(m_d->device.data(), m_d->memento.data());
++        m_d->savedDataManager->rollforward(m_d->memento);
++    }
+ 
+     if (m_d->newOffset != m_d->oldOffset) {
+         m_d->moveDevice(m_d->newOffset);
+@@ -294,7 +301,10 @@
+     }
+ 
+     Q_ASSERT(m_d->memento);
+-    m_d->savedDataManager->rollback(m_d->memento);
++    {
++        KisAgentTileTransaction tiles(m_d->device.data(), m_d->memento.data());
++        m_d->savedDataManager->rollback(m_d->memento);
++    }
+ 
+     if (m_d->newOffset != m_d->oldOffset) {
+         m_d->moveDevice(m_d->oldOffset);
+diff --git a/libs/image/tiles3/kis_memento_manager.cc b/libs/image/tiles3/kis_memento_manager.cc
+--- a/libs/image/tiles3/kis_memento_manager.cc
++++ b/libs/image/tiles3/kis_memento_manager.cc
+@@ -7,6 +7,7 @@
+ #include <QtGlobal>
+ #include "kis_memento_manager.h"
+ #include "kis_memento.h"
++#include "engine/KisAgentTileChanges.h"
+ 
+ 
+ //#define DEBUG_MM
+@@ -202,6 +203,7 @@
+     hItem.itemList = revisionList;
+     hItem.memento = m_currentMemento.data();
+     m_revisions.append(hItem);
++    KisAgentTileTransaction::record(hItem);
+ 
+     m_currentMemento = 0;
+     KIS_ASSERT(m_index.isEmpty());
+@@ -313,6 +315,7 @@
+     KIS_ASSERT(!namedTransactionInProgress());
+ 
+     m_cancelledRevisions.prepend(changeList);
++    KisAgentTileTransaction::record(changeList);
+     DEBUG_DUMP_MESSAGE("UNDONE");
+ 
+     // Waking up pooler to prepare copies for us

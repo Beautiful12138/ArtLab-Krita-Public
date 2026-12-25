@@ -1,0 +1,4 @@
+interface:
+  display_name: "原画精读"
+  short_description: "逐区辨认原画的暗部、遮挡与叙事细节，带着证据检查绘画遗漏"
+  default_prompt: "请用 $reference-study 精读这张原画，结合原色和局部说明哪些形容易漏看，哪些判断仍需验证，先不画。"

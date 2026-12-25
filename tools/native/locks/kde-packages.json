@@ -1,0 +1,2141 @@
+{
+  "registry": "https://invent.kde.org/api/v4/projects/16406/packages",
+  "branch": "transition.now/qt6",
+  "spec_url": "https://invent.kde.org/packaging/krita-deps-management/-/raw/bc636dd4d907786cb1a09dcfa22df1599e08df0c/latest/krita-deps.yml",
+  "spec_sha256": "85c696dfc24d9ec26bfc7e6f487818b863e6a418e763d0be2d04d2431c55791a",
+  "roots": [
+    "ext_boost",
+    "ext_brotli",
+    "ext_dlfcn_win32",
+    "ext_drmingw",
+    "ext_eigen3",
+    "ext_exiv2",
+    "ext_expat",
+    "ext_extra_cmake_modules",
+    "ext_ffmpeg",
+    "ext_fftw3",
+    "ext_flac",
+    "ext_fontconfig",
+    "ext_freetype",
+    "ext_fribidi",
+    "ext_gettext",
+    "ext_giflib",
+    "ext_googleangle",
+    "ext_gperf",
+    "ext_gsl",
+    "ext_highway",
+    "ext_iconv",
+    "ext_icoutils",
+    "ext_icu",
+    "ext_imath",
+    "ext_immer",
+    "ext_jpeg",
+    "ext_jpegxl",
+    "ext_json_c",
+    "ext_karchive",
+    "ext_kcodecs",
+    "ext_kcolorscheme",
+    "ext_kcompletion",
+    "ext_kconfig",
+    "ext_kcoreaddons",
+    "ext_kdcraw",
+    "ext_kguiaddons",
+    "ext_ki18n",
+    "ext_kimageformats",
+    "ext_kitemmodels",
+    "ext_kitemviews",
+    "ext_kwidgetsaddons",
+    "ext_kwindowsystem",
+    "ext_lager",
+    "ext_lame",
+    "ext_lcms2",
+    "ext_libaom",
+    "ext_libde265",
+    "ext_libheif",
+    "ext_libogg",
+    "ext_libraw",
+    "ext_libtheora",
+    "ext_libvorbis",
+    "ext_libx265",
+    "ext_libx265_10bit",
+    "ext_libx265_12bit",
+    "ext_lzma",
+    "ext_mlt",
+    "ext_mypaint",
+    "ext_ocio",
+    "ext_openexr",
+    "ext_openh264",
+    "ext_openjpeg",
+    "ext_openssl",
+    "ext_opus",
+    "ext_pkgconfig",
+    "ext_png",
+    "ext_poppler",
+    "ext_pyqt-builder",
+    "ext_pyqt6",
+    "ext_pyqt6-sip",
+    "ext_python",
+    "ext_qt",
+    "ext_quazip",
+    "ext_sdl2",
+    "ext_seexpr",
+    "ext_sip",
+    "ext_tiff",
+    "ext_unibreak",
+    "ext_vpl",
+    "ext_vpx",
+    "ext_webp",
+    "ext_xsimd",
+    "ext_zlib",
+    "ext_zug"
+  ],
+  "package_count": 84,
+  "archive_bytes": 2207539200,
+  "metadata_bytes": 30070,
+  "packages": [
+    {
+      "name": "ext_boost",
+      "version": "transition.now-qt6-1791547283",
+      "id": 979251,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979251/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 181657600,
+          "sha256": "9f903764deb9d42735b6fbcc44a916584ad9daef8bae1d69625380503cb1b3b4",
+          "id": 1995429,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_boost/transition.now-qt6-1791547283/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 273,
+          "sha256": "980bde324af34e665905e5042a0cfd93af754f5556230e35210521ccadfbb138",
+          "id": 1995430,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_boost/transition.now-qt6-1791547283/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_brotli",
+      "version": "transition.now-qt6-1793005520",
+      "id": 993267,
+      "git_revision": "5038b07330ef5c5f195a4b809875a2671082b08e",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/993267/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 1976320,
+          "sha256": "8c6c955318160fd2e2941ccda9268c26d5510fe67dc8332406985713e16acf8b",
+          "id": 2036033,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_brotli/transition.now-qt6-1793005520/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 274,
+          "sha256": "f17aa0219f51109e9da18b6f838283ce73fa5e86387e5ab4e346fcc8d885bcbc",
+          "id": 2036034,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_brotli/transition.now-qt6-1793005520/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_dlfcn_win32",
+      "version": "transition.now-qt6-1791549072",
+      "id": 979377,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979377/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 133120,
+          "sha256": "256c80aaaa721e6213aab752f73b7e7d28066c1308317c7a9aa66e1afb0e4531",
+          "id": 1995694,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_dlfcn_win32/transition.now-qt6-1791549072/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 279,
+          "sha256": "e5205558edb29999a7ca7e745d4ce3fcab59936d86644601b6ad93238cd2f9ac",
+          "id": 1995695,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_dlfcn_win32/transition.now-qt6-1791549072/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_drmingw",
+      "version": "transition.now-qt6-1791549154",
+      "id": 979381,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979381/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 8069120,
+          "sha256": "fa5548937bee4d72681b76221561bb792f3fb6aac8d7a9cd918659e940e6a40d",
+          "id": 1995702,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_drmingw/transition.now-qt6-1791549154/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 275,
+          "sha256": "a77c4cae47378c9c05f5b574de9863460e591559eaa4f4e26947bae71ef09e30",
+          "id": 1995703,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_drmingw/transition.now-qt6-1791549154/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_eigen3",
+      "version": "transition.now-qt6-1791547325",
+      "id": 979258,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979258/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 11182080,
+          "sha256": "6b13e2e2049cc745ea0f7268b39f7289d52208d7dee21f5e5ec780e26e709de3",
+          "id": 1995443,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_eigen3/transition.now-qt6-1791547325/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 274,
+          "sha256": "d9edd117286a55e4b4141976d79ac1b89846cf7509c369c91fed8c8ea23d86a9",
+          "id": 1995444,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_eigen3/transition.now-qt6-1791547325/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_expat",
+      "version": "transition.now-qt6-1791547350",
+      "id": 979260,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979260/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 819200,
+          "sha256": "73bcccb67e7b5d90b9baf8d708a29f2c446aa9c4de5af1b5681181cc45e6c2ba",
+          "id": 1995448,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_expat/transition.now-qt6-1791547350/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 273,
+          "sha256": "92e8d0b2535cbaecb08787eeb1c7d15e5c2fd03a637f8fddd674ffd0d2f0f72d",
+          "id": 1995450,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_expat/transition.now-qt6-1791547350/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_iconv",
+      "version": "transition.now-qt6-1791548542",
+      "id": 979350,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979350/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 337920,
+          "sha256": "031caead8dcf1c2b6e87e0b0c918be73695a915f100e52e3923aececa4240f18",
+          "id": 1995636,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_iconv/transition.now-qt6-1791548542/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 273,
+          "sha256": "23c24b0f532e32fe80108467e73d729e6e37e624ff14e02f44947fa5c350881b",
+          "id": 1995637,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_iconv/transition.now-qt6-1791548542/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_zlib",
+      "version": "transition.now-qt6-1791549204",
+      "id": 979383,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979383/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 1546240,
+          "sha256": "0db25a1d0ec5ff1a034e12d4fa79a30b8e7b44d66a11a6a59d6916f91d496391",
+          "id": 1995706,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_zlib/transition.now-qt6-1791549204/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 272,
+          "sha256": "06fd07aa152ccf9bbf45d1f1062e016cb2ab72f3ddff42412dd1d4f64ac181a6",
+          "id": 1995707,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_zlib/transition.now-qt6-1791549204/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_extra_cmake_modules",
+      "version": "transition.now-qt6-1791547361",
+      "id": 979262,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979262/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 1003520,
+          "sha256": "f7efaf45f067d747140f7c2d5360be7ca631bacc5552b2b83b10c6bb1d5035f1",
+          "id": 1995452,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_extra_cmake_modules/transition.now-qt6-1791547361/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 287,
+          "sha256": "7b1f33ae911a797512ed5f92feff6762a05bca1ed7f1afc9051f62fe70aa172e",
+          "id": 1995453,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_extra_cmake_modules/transition.now-qt6-1791547361/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_jpeg",
+      "version": "transition.now-qt6-1791547801",
+      "id": 979314,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979314/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 7485440,
+          "sha256": "ec2977d1aef2f4f50cb37fc37147825ddb8fde797d12fa200787e753bb599236",
+          "id": 1995560,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_jpeg/transition.now-qt6-1791547801/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 272,
+          "sha256": "81364d1f29ec060450a69636214c0283fd44bb59ce7c2e5db6acc7ad96e336fc",
+          "id": 1995561,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_jpeg/transition.now-qt6-1791547801/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libaom",
+      "version": "transition.now-qt6-1791548516",
+      "id": 979349,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979349/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 15759360,
+          "sha256": "b1de9f9969ec03a75403dfa767e8f3d0d09f0d2411da62cc87af7b301a6552fe",
+          "id": 1995634,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libaom/transition.now-qt6-1791548516/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 274,
+          "sha256": "a96354e1cb8405f40ad5c1585d8de4623aa69aaf0504e02e83a9e184d5d5496e",
+          "id": 1995635,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libaom/transition.now-qt6-1791548516/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_lzma",
+      "version": "transition.now-qt6-1791548621",
+      "id": 979351,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979351/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 3031040,
+          "sha256": "a7d013cadab243a84a24aad3acff1d7bf91a2619ef903f0da6682520b6246ff1",
+          "id": 1995638,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_lzma/transition.now-qt6-1791548621/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 272,
+          "sha256": "511beb9abebdab28b8aa8254f331902ee6c7e03b4b50690e88bb831db14be392",
+          "id": 1995639,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_lzma/transition.now-qt6-1791548621/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_opus",
+      "version": "transition.now-qt6-1791548254",
+      "id": 979347,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979347/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 1280000,
+          "sha256": "99ed91810fddca192ae40dba15d33277dcd8e3b619e5165ca3c3335ac31cec82",
+          "id": 1995630,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_opus/transition.now-qt6-1791548254/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 272,
+          "sha256": "5f6e756db83442e4af6d6a980d980bcef0e7eb7034280eb9a4c2e520aeaae4c0",
+          "id": 1995631,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_opus/transition.now-qt6-1791548254/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_pkgconfig",
+      "version": "transition.now-qt6-1791549320",
+      "id": 979386,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979386/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 686080,
+          "sha256": "dc26271ab1645d8fcf94932a11771c0262b19e5af397608fe205820cfd837e3b",
+          "id": 1995712,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_pkgconfig/transition.now-qt6-1791549320/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 277,
+          "sha256": "eef6aeedb5e1321d92f32f7f8d670960139c84aaa9394d9a5f6b345168f95dba",
+          "id": 1995713,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_pkgconfig/transition.now-qt6-1791549320/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_sdl2",
+      "version": "transition.now-qt6-1791548410",
+      "id": 979348,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979348/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 7096320,
+          "sha256": "0c9d71f697208b5307caaed82553d4d6c0548819c410f7789854c4cc6c76ed6e",
+          "id": 1995632,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_sdl2/transition.now-qt6-1791548410/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 272,
+          "sha256": "33e16addb1a3b09b59721e7a8bcc613cb761debdafd09c7f90d5899832822cfc",
+          "id": 1995633,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_sdl2/transition.now-qt6-1791548410/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_vpl",
+      "version": "transition.now-qt6-1791548995",
+      "id": 979372,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979372/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 22046720,
+          "sha256": "e6dde2d6af832a86f8e5e044e2bddcf654e1ed8d3d6e1d289beb4ce073efa3f1",
+          "id": 1995684,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_vpl/transition.now-qt6-1791548995/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 271,
+          "sha256": "b3db7c20410c1396a7256ee35f1b92b2c6ba285c120639e4e0873901ba8d7a8a",
+          "id": 1995685,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_vpl/transition.now-qt6-1791548995/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_fftw3",
+      "version": "transition.now-qt6-1791547431",
+      "id": 979272,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979272/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 3706880,
+          "sha256": "8e2ba4e936722dfac7ba2f97f10618fd61b683d86d1e8983aa37a4d6c4b28318",
+          "id": 1995472,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_fftw3/transition.now-qt6-1791547431/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 273,
+          "sha256": "a1f7309b59f4128877913a53d21f97a7d8e75741e93dc2319645bbcdb7ce9b92",
+          "id": 1995473,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_fftw3/transition.now-qt6-1791547431/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libogg",
+      "version": "transition.now-qt6-1791548168",
+      "id": 979345,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979345/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 768000,
+          "sha256": "37d550d7e75e10b19ee3fe0e9aa2d3be08714eae6ed61e46198c30e2be6f0f81",
+          "id": 1995626,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libogg/transition.now-qt6-1791548168/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 274,
+          "sha256": "8dbd7a9d4dd940dfe461810a4c3d94b40e9fa1282b3459a1997b7be4355054a7",
+          "id": 1995627,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libogg/transition.now-qt6-1791548168/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_gperf",
+      "version": "transition.now-qt6-1791549177",
+      "id": 979382,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979382/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 440320,
+          "sha256": "8a621599eb61ff67d1d05b55c8942f2f4bc5a13d328012ce6696c6ec1f1596cc",
+          "id": 1995704,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_gperf/transition.now-qt6-1791549177/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 273,
+          "sha256": "47766b2af76b86b954a95f6ac15783c2862b339ee1dbed0a391731c7305106fe",
+          "id": 1995705,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_gperf/transition.now-qt6-1791549177/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_icu",
+      "version": "transition.now-qt6-1791547707",
+      "id": 979307,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979307/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 82810880,
+          "sha256": "3989ec0f0786115f855754de3fe4e71e832fc44cce2e5b4d4bccec89f337d857",
+          "id": 1995546,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_icu/transition.now-qt6-1791547707/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 271,
+          "sha256": "8f4448b993224a58200f623e5037bed825b95333228256978394440171474d00",
+          "id": 1995547,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_icu/transition.now-qt6-1791547707/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_fribidi",
+      "version": "transition.now-qt6-1791547457",
+      "id": 979276,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979276/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 757760,
+          "sha256": "22d638bce58db989b456e3f4f1596910780c4bc38b9fe826bf4e59d34306bfa2",
+          "id": 1995480,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_fribidi/transition.now-qt6-1791547457/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 275,
+          "sha256": "f7d434b7aa38557d824d04fda4592814161f752427242457a0156e30697314fd",
+          "id": 1995481,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_fribidi/transition.now-qt6-1791547457/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_giflib",
+      "version": "transition.now-qt6-1791547482",
+      "id": 979278,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979278/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 204800,
+          "sha256": "565112cd92c38fbed45db9074a74f6afbb65b1880c02b6a52f115aa5ca646fc6",
+          "id": 1995484,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_giflib/transition.now-qt6-1791547482/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 274,
+          "sha256": "b3954b6eaa6086f9921a02bba87ac6f1570627a10d4fd26e1a09ab32515d409a",
+          "id": 1995485,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_giflib/transition.now-qt6-1791547482/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_gsl",
+      "version": "transition.now-qt6-1791547527",
+      "id": 979283,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979283/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 10997760,
+          "sha256": "64a5a14c19465fd7807e4bfe8b63fa29f4e8757ffe4df2e8ec7d6f3889bc764f",
+          "id": 1995495,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_gsl/transition.now-qt6-1791547527/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 271,
+          "sha256": "7cd614e7d1275ca4a083bc1f9cba6853401becbf16484ddd2adb6861439a8489",
+          "id": 1995497,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_gsl/transition.now-qt6-1791547527/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_highway",
+      "version": "transition.now-qt6-1791547612",
+      "id": 979295,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979295/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 73553920,
+          "sha256": "e049aeefb817cf7b2558eea05ff5987277bb4d55b56174f71abe50124542d9d0",
+          "id": 1995521,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_highway/transition.now-qt6-1791547612/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 275,
+          "sha256": "f25d82d9ef749fdf622f829bcb67632fbea5b2fb900734048f6a282be794e1ce",
+          "id": 1995522,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_highway/transition.now-qt6-1791547612/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_imath",
+      "version": "transition.now-qt6-1791547730",
+      "id": 979309,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979309/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 1167360,
+          "sha256": "2c6fc07fa02663113c21ff585c19e4d128695899fcbb5403317cf1bdd2d8b0d2",
+          "id": 1995550,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_imath/transition.now-qt6-1791547730/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 273,
+          "sha256": "c7bb1dbc1c60b7aae1d17aaa9521075955d294095a4601a5b62f1446ad2e5a2e",
+          "id": 1995551,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_imath/transition.now-qt6-1791547730/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_immer",
+      "version": "transition.now-qt6-1791547744",
+      "id": 979310,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979310/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 1013760,
+          "sha256": "30e0f448074872a570dcbe25cc0412729f2bf269137170f778fdeb03d10ed319",
+          "id": 1995552,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_immer/transition.now-qt6-1791547744/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 273,
+          "sha256": "35b66f81270bc00086e03e72f2ef78fec753013d8817cb0f1ed4b7fd5c617420",
+          "id": 1995553,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_immer/transition.now-qt6-1791547744/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_lcms2",
+      "version": "transition.now-qt6-1794819508",
+      "id": 1016687,
+      "git_revision": "a4d2786849b7b6cf8271ad8283304e50bb5798d6",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/1016687/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 2641920,
+          "sha256": "4cf8e22d7adb9d471560561dab261cbe89c36d2eef7de046fb78f4a55b4f9fd1",
+          "id": 2104454,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_lcms2/transition.now-qt6-1794819508/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 273,
+          "sha256": "5deef4eec277d76ee2fc068ed09ccf7a42cc84a33de8a022c98f4b54388d1939",
+          "id": 2104455,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_lcms2/transition.now-qt6-1794819508/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_json_c",
+      "version": "transition.now-qt6-1791547879",
+      "id": 979317,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979317/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 849920,
+          "sha256": "23eb2d2d093ac108b2834aa5c5dfc9eda9c3f0d2ba2c6f0ea0f36e4d8618234e",
+          "id": 1995566,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_json_c/transition.now-qt6-1791547879/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 274,
+          "sha256": "83e8fb2902147574a9fe29eb6f40a14164766f45d5d0d652cfa31d2f7343c61c",
+          "id": 1995567,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_json_c/transition.now-qt6-1791547879/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_zug",
+      "version": "transition.now-qt6-1791548145",
+      "id": 979344,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979344/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 368640,
+          "sha256": "8a39b25449cd90060494c712bc5c74a562fb6a4801caea6bf8abb4e3cc956efe",
+          "id": 1995624,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_zug/transition.now-qt6-1791548145/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 271,
+          "sha256": "9a228f4079294b9c8e70da9e7a03dc4b9eb30404cd552f0fee627ce542995e70",
+          "id": 1995625,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_zug/transition.now-qt6-1791548145/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libde265",
+      "version": "transition.now-qt6-1791548759",
+      "id": 979357,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979357/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 2949120,
+          "sha256": "42dd9ffe37747eeb218cb6746f07f7d3fc9f8cd84b0d57cdda3707dc750ee3d2",
+          "id": 1995652,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libde265/transition.now-qt6-1791548759/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 276,
+          "sha256": "09c89c41cd47a37f9f533f8fd20bf454720d25a88c60fdb6aa86528453ff5245",
+          "id": 1995653,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libde265/transition.now-qt6-1791548759/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libx265_10bit",
+      "version": "transition.now-qt6-1791548866",
+      "id": 979362,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979362/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 10106880,
+          "sha256": "e6d49a0feefc99963539c56e0962ec65442e6c4514a2b62948ded6dd82362d17",
+          "id": 1995663,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libx265_10bit/transition.now-qt6-1791548866/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 281,
+          "sha256": "10ef5637f68e598bccae1189fa4f27cf49cb027efd9b8be22f7cbeda97bb9242",
+          "id": 1995664,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libx265_10bit/transition.now-qt6-1791548866/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_openssl",
+      "version": "transition.now-qt6-1791549284",
+      "id": 979385,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979385/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 8140800,
+          "sha256": "3022b39bebe0ffe31e6eefa7068dfa8e8ee386ccf8673428acd50b68afbbb8a4",
+          "id": 1995710,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_openssl/transition.now-qt6-1791549284/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 275,
+          "sha256": "269339860ca3e4fde45101a44abb37c5923aed914ecb2641c7ae24378c385379",
+          "id": 1995711,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_openssl/transition.now-qt6-1791549284/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_python",
+      "version": "transition.now-qt6-1791549012",
+      "id": 979374,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979374/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 27586560,
+          "sha256": "202d288baf8c39621b8074d427b7c5b7777aa70afe0e5eaa4cc4459ecf28cb6b",
+          "id": 1995688,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_python/transition.now-qt6-1791549012/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 274,
+          "sha256": "d1804f25ac2981b1394f3a3e0d421ddfba994a9096ad88bf675e049870f5aca9",
+          "id": 1995689,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_python/transition.now-qt6-1791549012/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_unibreak",
+      "version": "transition.now-qt6-1791548124",
+      "id": 979342,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979342/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 266240,
+          "sha256": "39693c09c18a79bb630d1280ef38b54694216d0ec93329d80e6b20e6a735e925",
+          "id": 1995620,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_unibreak/transition.now-qt6-1791548124/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 276,
+          "sha256": "692c71f2507da688f4b69a00e5c58c4bdf4d9fd2c74494c031dee6c4a865ebcf",
+          "id": 1995621,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_unibreak/transition.now-qt6-1791548124/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_xsimd",
+      "version": "transition.now-qt6-1791548132",
+      "id": 979343,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979343/package_files",
+      "dependencies": [],
+      "files": {
+        "archive.tar": {
+          "bytes": 1966080,
+          "sha256": "cb341f8c09684ef4342aa4990b5a3651d88b2703d3d627eec37a26235b3d686c",
+          "id": 1995622,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_xsimd/transition.now-qt6-1791548132/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 273,
+          "sha256": "7331e8134897007200853b0d1240fa3b9a6a9e7e8787ee8e229ce4c482bf2d27",
+          "id": 1995623,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_xsimd/transition.now-qt6-1791548132/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_gettext",
+      "version": "transition.now-qt6-1791549263",
+      "id": 979384,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979384/package_files",
+      "dependencies": [
+        "ext_iconv"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 43110400,
+          "sha256": "32b307af68435e5941f6d5893be1ff9dfb519ec07527a2daf7b5933472be65ec",
+          "id": 1995708,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_gettext/transition.now-qt6-1791549263/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 324,
+          "sha256": "217876e9604804ea9962a5762cde2ea720cafa03ea7047bfc88c60a867a03835",
+          "id": 1995709,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_gettext/transition.now-qt6-1791549263/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_exiv2",
+      "version": "transition.now-qt6-1793005560",
+      "id": 993272,
+      "git_revision": "5038b07330ef5c5f195a4b809875a2671082b08e",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/993272/package_files",
+      "dependencies": [
+        "ext_brotli",
+        "ext_expat",
+        "ext_iconv",
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 12851200,
+          "sha256": "1561f36fd31cce3dc496457cfaea59ee0eac9bd727ed432f8c308c95e5e9a3b8",
+          "id": 2036044,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_exiv2/transition.now-qt6-1793005560/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 454,
+          "sha256": "544c830c6282153f0d384b160d6496083b5e9129edac973c6631e9ef3a86d948",
+          "id": 2036045,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_exiv2/transition.now-qt6-1793005560/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_googleangle",
+      "version": "transition.now-qt6-1791550029",
+      "id": 979441,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979441/package_files",
+      "dependencies": [
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 81070080,
+          "sha256": "e5ee8ec9a3d6475c1cf16d71e721d64809ddf4d4d5ddcd1b332a9b81dee774c8",
+          "id": 1995834,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_googleangle/transition.now-qt6-1791550029/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 327,
+          "sha256": "0fb2725f6f8df069fca040fd1b5a3c6dad884d16ce9f81b31a5cad1ae720e3af",
+          "id": 1995835,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_googleangle/transition.now-qt6-1791550029/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_png",
+      "version": "transition.now-qt6-1791549438",
+      "id": 979396,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979396/package_files",
+      "dependencies": [
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 2836480,
+          "sha256": "d7c3d33b38fde85786e9f802b3035afbd2620c9f136da9ce845ee79b709cc132",
+          "id": 1995735,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_png/transition.now-qt6-1791549438/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 319,
+          "sha256": "d7e8f6e4fa84016b31b55e7897170556dba804bfee794649d93e0ff5c7e6c4ce",
+          "id": 1995736,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_png/transition.now-qt6-1791549438/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_tiff",
+      "version": "transition.now-qt6-1791549530",
+      "id": 979404,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979404/package_files",
+      "dependencies": [
+        "ext_jpeg",
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 9492480,
+          "sha256": "645c03a850358797d3d757b03f04fac1f06a44f39cdbb4fec4fd90db06b50fdb",
+          "id": 1995751,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_tiff/transition.now-qt6-1791549530/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 363,
+          "sha256": "cedcc3b400147e560470d4f6ddbd6bb496f38efb08d7463de29ea8a9e78f70b1",
+          "id": 1995752,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_tiff/transition.now-qt6-1791549530/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_lame",
+      "version": "transition.now-qt6-1791549681",
+      "id": 979416,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979416/package_files",
+      "dependencies": [
+        "ext_pkgconfig"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 1669120,
+          "sha256": "2189b7bc2562a8f81fd00cea701974dacd6555365207cfcf42bd0d0cfa441517",
+          "id": 1995777,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_lame/transition.now-qt6-1791549681/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 325,
+          "sha256": "ab7481c3e92c2078178b0df1786bdb05168fdb55345b9b4729303c9490680f54",
+          "id": 1995778,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_lame/transition.now-qt6-1791549681/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_openh264",
+      "version": "transition.now-qt6-1791549748",
+      "id": 979423,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979423/package_files",
+      "dependencies": [
+        "ext_pkgconfig"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 4925440,
+          "sha256": "46ee9e9f9467520c8a5be549ceabbd1ce3ab53cb7a5440e4e5474e1fa2da128e",
+          "id": 1995791,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_openh264/transition.now-qt6-1791549748/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 329,
+          "sha256": "0272e2c82781ec45652b5d82f17b47b8c77b8a3fee6285eaa8f2f1f2f67ffae0",
+          "id": 1995792,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_openh264/transition.now-qt6-1791549748/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_vpx",
+      "version": "transition.now-qt6-1791549790",
+      "id": 979425,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979425/package_files",
+      "dependencies": [
+        "ext_pkgconfig"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 14950400,
+          "sha256": "60e6bdc4b9277f87e36afe3b061b8075b4da37f8cb65d2480e22be4c5d8178f7",
+          "id": 1995795,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_vpx/transition.now-qt6-1791549790/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 324,
+          "sha256": "2484c5cf626955158a10aff7c3f7fe1fbc6108614b63aff00062eb54eaaaac5c",
+          "id": 1995796,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_vpx/transition.now-qt6-1791549790/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_flac",
+      "version": "transition.now-qt6-1791549642",
+      "id": 979413,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979413/package_files",
+      "dependencies": [
+        "ext_libogg",
+        "ext_pkgconfig"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 1996800,
+          "sha256": "113bdd688c3c7118bd789eb0bfc5a22b5cc2c5920c391db1fed348b01e26fa06",
+          "id": 1995770,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_flac/transition.now-qt6-1791549642/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 370,
+          "sha256": "64084e1abe9826401c7d7f091368a71c7ba41cc5655940c3c5aa41be4d9e16d0",
+          "id": 1995771,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_flac/transition.now-qt6-1791549642/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libvorbis",
+      "version": "transition.now-qt6-1791548199",
+      "id": 979346,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979346/package_files",
+      "dependencies": [
+        "ext_libogg"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 2273280,
+          "sha256": "9db8b9bd7b112f7334d20072fbc5375220f7e538bf835bafdf539acec8581dde",
+          "id": 1995628,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libvorbis/transition.now-qt6-1791548199/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 327,
+          "sha256": "8bf713f6c3a81231de8f5be1535543da4c4da4665b7f5802cc14958f1acc1297",
+          "id": 1995629,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libvorbis/transition.now-qt6-1791548199/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_openexr",
+      "version": "transition.now-qt6-1791548063",
+      "id": 979336,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979336/package_files",
+      "dependencies": [
+        "ext_imath"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 16947200,
+          "sha256": "11396573e268f9dade9a3e0cc189f4a2ed57b8dec88a3a1a8f8f4c440f1c2dcb",
+          "id": 1995608,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_openexr/transition.now-qt6-1791548063/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 324,
+          "sha256": "42261eb23a3fad90211f4824a17a2b99754c680b01f4880a17e9361c95b89b8f",
+          "id": 1995609,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_openexr/transition.now-qt6-1791548063/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libraw",
+      "version": "transition.now-qt6-1794819595",
+      "id": 1016690,
+      "git_revision": "a4d2786849b7b6cf8271ad8283304e50bb5798d6",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/1016690/package_files",
+      "dependencies": [
+        "ext_jpeg",
+        "ext_lcms2",
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 6277120,
+          "sha256": "00ccaec5170744eaa451e4006a170ce701760b4b95ab73b03bc3518daa4a59ed",
+          "id": 2104460,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libraw/transition.now-qt6-1794819595/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 409,
+          "sha256": "9e6aa59888dc6f155cbe202ac9f0981529cef38a56c2ce51f59106fa97ac0054",
+          "id": 2104461,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libraw/transition.now-qt6-1794819595/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_openjpeg",
+      "version": "transition.now-qt6-1794819637",
+      "id": 1016694,
+      "git_revision": "a4d2786849b7b6cf8271ad8283304e50bb5798d6",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/1016694/package_files",
+      "dependencies": [
+        "ext_lcms2"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 2734080,
+          "sha256": "eeb36a4ea3ba28ca36380ac4df24730e75593a234f8d215efd27ef334e80a879",
+          "id": 2104468,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_openjpeg/transition.now-qt6-1794819637/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 325,
+          "sha256": "962bc0bf2bff1b5a5a93da61892b1af63ef4e51e38ca7f8a649290bdd31f35e2",
+          "id": 2104469,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_openjpeg/transition.now-qt6-1794819637/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_mypaint",
+      "version": "transition.now-qt6-1791547950",
+      "id": 979328,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979328/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_json_c"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 491520,
+          "sha256": "a7c2276cbf7d5963a245ad3fb6cab95b6e69d9cfee5bc18ecbc7a35c27d041d4",
+          "id": 1995589,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_mypaint/transition.now-qt6-1791547950/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 383,
+          "sha256": "eca323aef11beade727315c952bf06804efe0abaed9f130efa550fc2429ec923",
+          "id": 1995590,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_mypaint/transition.now-qt6-1791547950/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_lager",
+      "version": "transition.now-qt6-1791549408",
+      "id": 979394,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979394/package_files",
+      "dependencies": [
+        "ext_immer",
+        "ext_zug"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 419840,
+          "sha256": "1bbc503ccba81a318b584c2b4b3ded038c245cc45861a8c1ca16c48dd79d22d5",
+          "id": 1995730,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_lager/transition.now-qt6-1791549408/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 364,
+          "sha256": "f177856eaecad5e334819ccebccb398d8d28af37290484c4e0b79f3458b65ea5",
+          "id": 1995731,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_lager/transition.now-qt6-1791549408/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libx265_12bit",
+      "version": "transition.now-qt6-1791548954",
+      "id": 979369,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979369/package_files",
+      "dependencies": [
+        "ext_libx265_10bit"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 10004480,
+          "sha256": "16be0c12d4db24fe731507650402cd0601d0aff3a3d07628c0b6e6dce7750211",
+          "id": 1995678,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libx265_12bit/transition.now-qt6-1791548954/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 338,
+          "sha256": "e2cfeeffe1129e3d32ed06af66ede6ebb6482a4da3c13745d736cc8184af4dee",
+          "id": 1995679,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libx265_12bit/transition.now-qt6-1791548954/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_sip",
+      "version": "transition.now-qt6-1791549046",
+      "id": 979376,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979376/package_files",
+      "dependencies": [
+        "ext_python"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 15636480,
+          "sha256": "c5670330efe510970993b22a66e275c4ea0d923dd1123f4f79749aa944a64911",
+          "id": 1995692,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_sip/transition.now-qt6-1791549046/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 321,
+          "sha256": "6cbf1c97e0a038f5e4d857c600b53bf172750e83fb933720da6588415bebd828",
+          "id": 1995693,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_sip/transition.now-qt6-1791549046/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_freetype",
+      "version": "transition.now-qt6-1791550126",
+      "id": 979448,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979448/package_files",
+      "dependencies": [
+        "ext_icu",
+        "ext_pkgconfig",
+        "ext_png"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 91965440,
+          "sha256": "a492b58d89d861a27a964e03981b1f6c05c9ce2e32808ee483021de6ba8dbb2b",
+          "id": 1995852,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_freetype/transition.now-qt6-1791550126/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 413,
+          "sha256": "9b52dafe28668006dd0a5d42ba1415f68fe7cc339a5f0890504164abb7890eeb",
+          "id": 1995853,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_freetype/transition.now-qt6-1791550126/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_icoutils",
+      "version": "transition.now-qt6-1791550053",
+      "id": 979445,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979445/package_files",
+      "dependencies": [
+        "ext_png"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 399360,
+          "sha256": "4529b26a020d1f1e74819a6b3e8580e4cd20db0d5b4533abdbe01e1e745a1fab",
+          "id": 1995844,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_icoutils/transition.now-qt6-1791550053/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 323,
+          "sha256": "14b4f45461d5b7fded296c4db6d4572fe50558520072f46c64f76c266c8eb4ca",
+          "id": 1995845,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_icoutils/transition.now-qt6-1791550053/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_jpegxl",
+      "version": "transition.now-qt6-1794820161",
+      "id": 1016707,
+      "git_revision": "a4d2786849b7b6cf8271ad8283304e50bb5798d6",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/1016707/package_files",
+      "dependencies": [
+        "ext_brotli",
+        "ext_highway",
+        "ext_jpeg",
+        "ext_lcms2",
+        "ext_png",
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 25016320,
+          "sha256": "1d82ed1656a35895e2152e83c911177e8e3e8d433347f824625d45c93568653d",
+          "id": 2104499,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_jpegxl/transition.now-qt6-1794820161/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 542,
+          "sha256": "bca9c6af87ecc34ee23ba7cca01f43a10f6831b16748a5f04b9c8c59e32a8792",
+          "id": 2104500,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_jpegxl/transition.now-qt6-1794820161/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_webp",
+      "version": "transition.now-qt6-1791549592",
+      "id": 979410,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979410/package_files",
+      "dependencies": [
+        "ext_giflib",
+        "ext_jpeg",
+        "ext_png",
+        "ext_tiff",
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 3901440,
+          "sha256": "7f086bb4910b146214bed9bac2deb3301051b3e0896cd63ceb4a1ec2a3ec5709",
+          "id": 1995764,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_webp/transition.now-qt6-1791549592/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 493,
+          "sha256": "e5ebd2fbb625665f26083a47701619edf7b98301115435ecafa7d2a2a5246f90",
+          "id": 1995765,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_webp/transition.now-qt6-1791549592/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libtheora",
+      "version": "transition.now-qt6-1791549716",
+      "id": 979421,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979421/package_files",
+      "dependencies": [
+        "ext_libogg",
+        "ext_libvorbis",
+        "ext_pkgconfig",
+        "ext_png"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 2611200,
+          "sha256": "1ff7fa99750978e969477c39c2fadd94a0b379b9c4eee723b2ae228853512e16",
+          "id": 1995787,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libtheora/transition.now-qt6-1791549716/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 465,
+          "sha256": "c2f0c79d87b1a8290876b92e262f34fa1c7b71a653cc6427a881c4f872b276c8",
+          "id": 1995788,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libtheora/transition.now-qt6-1791549716/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_ocio",
+      "version": "transition.now-qt6-1791548727",
+      "id": 979354,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979354/package_files",
+      "dependencies": [
+        "ext_openexr"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 40458240,
+          "sha256": "6bce025df57150dd54c4c9067fe3cc47cbf48565e4f69fb6b41eb38991e02286",
+          "id": 1995644,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_ocio/transition.now-qt6-1791548727/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 323,
+          "sha256": "462a851f6ef7853c90460e4456a35052073388e59b9b834b92baa4f0bf90842d",
+          "id": 1995645,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_ocio/transition.now-qt6-1791548727/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libx265",
+      "version": "transition.now-qt6-1791549872",
+      "id": 979431,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979431/package_files",
+      "dependencies": [
+        "ext_libx265_12bit"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 64276480,
+          "sha256": "817f46b643abbbc2b7b0eda9b026ff2031b82cfd835c7e9e93f4adbbf11ebf48",
+          "id": 1995809,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libx265/transition.now-qt6-1791549872/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 332,
+          "sha256": "540f617f4cad8bf0e11548e4927b9286d93e841d45c5684ff77f5335d00a6e17",
+          "id": 1995810,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libx265/transition.now-qt6-1791549872/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_fontconfig",
+      "version": "transition.now-qt6-1791552514",
+      "id": 979513,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979513/package_files",
+      "dependencies": [
+        "ext_expat",
+        "ext_freetype",
+        "ext_gettext",
+        "ext_gperf",
+        "ext_pkgconfig"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 3379200,
+          "sha256": "948387aececa4d4297d57da437b9eac05455c9a4819d4c947c116001ed6e3a00",
+          "id": 1996025,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_fontconfig/transition.now-qt6-1791552514/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 512,
+          "sha256": "a43cdf3ced65eb40da6772ec3554b5e24deba3a2aafb0f825290f3f53fc0549d",
+          "id": 1996026,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_fontconfig/transition.now-qt6-1791552514/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_qt",
+      "version": "transition.now-qt6-1793124836",
+      "id": 994734,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994734/package_files",
+      "dependencies": [
+        "ext_freetype",
+        "ext_googleangle",
+        "ext_icu",
+        "ext_jpeg",
+        "ext_openssl",
+        "ext_png",
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 863815680,
+          "sha256": "f87c52ea70d4ff975fa7103a7497b376fc45236f5eb5593c0cb1ae461d9d1f96",
+          "id": 2040278,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_qt/transition.now-qt6-1793124836/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 588,
+          "sha256": "922f2c6a38b2b3f19cd1e136347b966ab16a7f2b6e875fd135d85ae76ac4fd8e",
+          "id": 2040279,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_qt/transition.now-qt6-1793124836/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_ffmpeg",
+      "version": "transition.now-qt6-1791551791",
+      "id": 979470,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979470/package_files",
+      "dependencies": [
+        "ext_flac",
+        "ext_iconv",
+        "ext_jpeg",
+        "ext_lame",
+        "ext_libaom",
+        "ext_libtheora",
+        "ext_libvorbis",
+        "ext_lzma",
+        "ext_openh264",
+        "ext_opus",
+        "ext_pkgconfig",
+        "ext_png",
+        "ext_sdl2",
+        "ext_vpl",
+        "ext_vpx",
+        "ext_webp",
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 161423360,
+          "sha256": "8b91765622eb458bc0624b30ffda99503eee51d5055ec73ea3d39dcfa2414588",
+          "id": 1995905,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_ffmpeg/transition.now-qt6-1791551791/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 1029,
+          "sha256": "7ed88d77f950ae202e3405939f2f8ed1e4b95146602a849319ce600eb4bb2c9d",
+          "id": 1995906,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_ffmpeg/transition.now-qt6-1791551791/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_libheif",
+      "version": "transition.now-qt6-1791551838",
+      "id": 979471,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979471/package_files",
+      "dependencies": [
+        "ext_libaom",
+        "ext_libde265",
+        "ext_libx265"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 25415680,
+          "sha256": "0f43b5fb90c59d3886fd9165f30fe57a2ea7e731d462ead8fd167622513ceec6",
+          "id": 1995907,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libheif/transition.now-qt6-1791551838/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 418,
+          "sha256": "2bdd760c553d97bb7aa626c96196dc5e1a7eea9f73652962376d47ef6b197dd3",
+          "id": 1995908,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_libheif/transition.now-qt6-1791551838/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_karchive",
+      "version": "transition.now-qt6-1793124991",
+      "id": 994740,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994740/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 1751040,
+          "sha256": "5d25129c9d6d466395cbcfc92d9e87e1be6fce664cdf80eaf65febe6b6aacd82",
+          "id": 2040290,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_karchive/transition.now-qt6-1793124991/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 380,
+          "sha256": "7d420c4aca7741dbd90c5aca90a59d3a678ece2ad970c14b66a09d51acea1075",
+          "id": 2040291,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_karchive/transition.now-qt6-1793124991/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kcodecs",
+      "version": "transition.now-qt6-1793125040",
+      "id": 994741,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994741/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_gperf",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 1812480,
+          "sha256": "952e2b748da113f57e3d28391dac9f5339fb7afcba6297633d18b26f1b416a68",
+          "id": 2040292,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kcodecs/transition.now-qt6-1793125040/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 423,
+          "sha256": "0e13c6eb0184010d08815f190e2918df4d95d716279ae6aa228132e052a78738",
+          "id": 2040293,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kcodecs/transition.now-qt6-1793125040/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kconfig",
+      "version": "transition.now-qt6-1793125107",
+      "id": 994743,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994743/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 8724480,
+          "sha256": "45936dc0f187a349a3997112adb8714b425fdb1ce4cdf49cff48273ec9c2674d",
+          "id": 2040297,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kconfig/transition.now-qt6-1793125107/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 379,
+          "sha256": "d899c282d0d2151c136eb93a3d0a042d6784a79537e1341cc0a77f299cd3e6a5",
+          "id": 2040298,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kconfig/transition.now-qt6-1793125107/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kcoreaddons",
+      "version": "transition.now-qt6-1793125174",
+      "id": 994744,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994744/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 6891520,
+          "sha256": "2beb8be589c777ddf81f9d36a9b89229f15d39d53d9e911487593d5a90ed1e7e",
+          "id": 2040299,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kcoreaddons/transition.now-qt6-1793125174/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 383,
+          "sha256": "be45caee6204dde7cce8b5475f1fb8a03b13a674d2b19d39ec6c6d4720e15289",
+          "id": 2040300,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kcoreaddons/transition.now-qt6-1793125174/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kdcraw",
+      "version": "transition.now-qt6-1794820235",
+      "id": 1016710,
+      "git_revision": "a4d2786849b7b6cf8271ad8283304e50bb5798d6",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/1016710/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_libraw",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 440320,
+          "sha256": "4fddcf15acb0af2e4ae1ed1d84ca875ef8898c311dae0069380e7596bb4ad967",
+          "id": 2104507,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kdcraw/transition.now-qt6-1794820235/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 423,
+          "sha256": "cceb05cdc7ac89aa8b7970092631a4e0ea5963f4a1f8b1ea739e6696cd3174ae",
+          "id": 2104508,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kdcraw/transition.now-qt6-1794820235/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kguiaddons",
+      "version": "transition.now-qt6-1793125280",
+      "id": 994746,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994746/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 1710080,
+          "sha256": "5151c6fef9fb9fe617620e071cc8cb3c1b1a7d76b8a9bc3676e512d0f49959fc",
+          "id": 2040303,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kguiaddons/transition.now-qt6-1793125280/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 382,
+          "sha256": "0716b1c7fa824bcca3fa812f2b5da9fa7d58c7a0789cefd5084b1efc5b655839",
+          "id": 2040304,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kguiaddons/transition.now-qt6-1793125280/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_ki18n",
+      "version": "transition.now-qt6-1793125370",
+      "id": 994749,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994749/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_gettext",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 22968320,
+          "sha256": "c9163980870a54716cb53958ae11b89767db07b7f6b9fc324b42a660e218a12d",
+          "id": 2040309,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_ki18n/transition.now-qt6-1793125370/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 423,
+          "sha256": "7bfa5153c1f19024310548df0aee2c5f94a20eff7b90445e0e407b568e1e270c",
+          "id": 2040310,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_ki18n/transition.now-qt6-1793125370/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kitemmodels",
+      "version": "transition.now-qt6-1793125726",
+      "id": 994755,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994755/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 2795520,
+          "sha256": "a2ed8fae820d29c64f1a982651534f10988a339b14d1455e358a844de2e68536",
+          "id": 2040321,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kitemmodels/transition.now-qt6-1793125726/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 383,
+          "sha256": "0c4602ca4d9e6f3f787640668b963fcf3a844df4c7b24154ac4064d81fe2ce68",
+          "id": 2040322,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kitemmodels/transition.now-qt6-1793125726/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kitemviews",
+      "version": "transition.now-qt6-1793125871",
+      "id": 994757,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994757/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 2355200,
+          "sha256": "5fefff861bdd6cc4e24a707c8b5bcc29961b80368a419c13f8f0e68f330313ef",
+          "id": 2040326,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kitemviews/transition.now-qt6-1793125871/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 382,
+          "sha256": "392d45177866dce9bb57c4dacfa54f615c959ad742bfdfbda97401eb2f833aac",
+          "id": 2040327,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kitemviews/transition.now-qt6-1793125871/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kwidgetsaddons",
+      "version": "transition.now-qt6-1793126032",
+      "id": 994759,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994759/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 16629760,
+          "sha256": "bbb9d7aa0ce89444ab86b1987fcce08b55004171129ababe887c7ce6127c5b9f",
+          "id": 2040331,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kwidgetsaddons/transition.now-qt6-1793126032/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 386,
+          "sha256": "2997fd4d291fd3fbcf9707c8abb92876ae1d9af35e6a3118d701ee9e5bb080bf",
+          "id": 2040332,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kwidgetsaddons/transition.now-qt6-1793126032/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kwindowsystem",
+      "version": "transition.now-qt6-1793126080",
+      "id": 994762,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994762/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 1198080,
+          "sha256": "ccba37e184628056e099a40adebb1a06fb83fbf80cb38d5bf80297d3300d10a8",
+          "id": 2040339,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kwindowsystem/transition.now-qt6-1793126080/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 385,
+          "sha256": "896c541f8f70e18941d30d91686f99c638bdbbddfd05a60316baf9b370001b8d",
+          "id": 2040340,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kwindowsystem/transition.now-qt6-1793126080/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_poppler",
+      "version": "transition.now-qt6-1794820044",
+      "id": 1016705,
+      "git_revision": "a4d2786849b7b6cf8271ad8283304e50bb5798d6",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/1016705/package_files",
+      "dependencies": [
+        "ext_boost",
+        "ext_fontconfig",
+        "ext_freetype",
+        "ext_iconv",
+        "ext_jpeg",
+        "ext_lcms2",
+        "ext_png",
+        "ext_qt",
+        "ext_tiff"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 74772480,
+          "sha256": "2cc3915cc0808f9ba52aeaab58a96ea202b4c2eb53cee87d469408e012ef2d5f",
+          "id": 2104494,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_poppler/transition.now-qt6-1794820044/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 677,
+          "sha256": "f09585bf88101112b9dffda04016ad5292c0476fe6a083112fdc844d18d07367",
+          "id": 2104495,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_poppler/transition.now-qt6-1794820044/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_pyqt-builder",
+      "version": "transition.now-qt6-1793126244",
+      "id": 994764,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994764/package_files",
+      "dependencies": [
+        "ext_python",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 15134720,
+          "sha256": "12e5cbcc9bfb92a5554caed0b33f021399522d2bf4c1c33550fe0e9c2a72f808",
+          "id": 2040343,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_pyqt-builder/transition.now-qt6-1793126244/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 371,
+          "sha256": "9e3c25b9a0e555f24ece46aa56686e38c9f329dfe088e499983491594e4de78e",
+          "id": 2040344,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_pyqt-builder/transition.now-qt6-1793126244/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_quazip",
+      "version": "transition.now-qt6-1793124938",
+      "id": 994737,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994737/package_files",
+      "dependencies": [
+        "ext_qt",
+        "ext_zlib"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 1331200,
+          "sha256": "26e741817ba4d5eb7c952c4e3079c47359e850e9e6b4f3cac35bb5dce13f13e6",
+          "id": 2040284,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_quazip/transition.now-qt6-1793124938/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 363,
+          "sha256": "06b0a7f71e11f80faf9a57638a0afce001868927f6c6fd0744d01bd4be07b0df",
+          "id": 2040285,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_quazip/transition.now-qt6-1793124938/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_mlt",
+      "version": "transition.now-qt6-1791553332",
+      "id": 979605,
+      "git_revision": "4aff6eb927a44c2dd155d45c75cc57fa305a970b",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/979605/package_files",
+      "dependencies": [
+        "ext_dlfcn_win32",
+        "ext_ffmpeg",
+        "ext_fftw3",
+        "ext_fontconfig",
+        "ext_libvorbis",
+        "ext_sdl2"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 4679680,
+          "sha256": "bd8f1cfb6408115cc371942d2d29c0063e54bae22fc72155f54149e3db9839b6",
+          "id": 1996267,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_mlt/transition.now-qt6-1791553332/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 555,
+          "sha256": "cf583ae9167efeaf077e9d35d93e9dfd56095779a6e702a164725ad85dae05b5",
+          "id": 1996268,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_mlt/transition.now-qt6-1791553332/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kimageformats",
+      "version": "transition.now-qt6-1793125574",
+      "id": 994754,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994754/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_karchive",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 9082880,
+          "sha256": "c7d786c0821ba2bc3597899dea0201c0a3ae9f2c7c096f114bb39d528e41a281",
+          "id": 2040319,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kimageformats/transition.now-qt6-1793125574/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 432,
+          "sha256": "543a1e69fa976bd6acf7db6f2d41678c115b4c0c6c4b12d4475438b71bb55145",
+          "id": 2040320,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kimageformats/transition.now-qt6-1793125574/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kcolorscheme",
+      "version": "transition.now-qt6-1793126713",
+      "id": 994770,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994770/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_kconfig",
+        "ext_kguiaddons",
+        "ext_ki18n",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 819200,
+          "sha256": "cac3a6403f9744628e7c0e6d17ca63abd167619a0a549ba6ac897da29649e8f3",
+          "id": 2040357,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kcolorscheme/transition.now-qt6-1793126713/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 523,
+          "sha256": "81959b03ad818a7482f876bb7e218de6ff21b7ea24c4a902fa0d23716444fb5f",
+          "id": 2040358,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kcolorscheme/transition.now-qt6-1793126713/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_seexpr",
+      "version": "transition.now-qt6-1795677565",
+      "id": 1027339,
+      "git_revision": "bc636dd4d907786cb1a09dcfa22df1599e08df0c",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/1027339/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_ki18n",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 7147520,
+          "sha256": "2eeb6c1509d9a5fc307031e85eaa0e5d6fe7f93814a0a08f9bb82ee7d539d9a1",
+          "id": 2135378,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_seexpr/transition.now-qt6-1795677565/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 422,
+          "sha256": "d9e6fd28fc79b920833ea7f47b053de8c18505a558895d8c12783cf85e3695dc",
+          "id": 2135379,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_seexpr/transition.now-qt6-1795677565/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_kcompletion",
+      "version": "transition.now-qt6-1793126759",
+      "id": 994772,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994772/package_files",
+      "dependencies": [
+        "ext_extra_cmake_modules",
+        "ext_kcodecs",
+        "ext_kconfig",
+        "ext_kwidgetsaddons",
+        "ext_qt"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 2344960,
+          "sha256": "826b05b0656e6dc961051598f019a1c8dd5680006388c7c2549adbc39b7f6557",
+          "id": 2040361,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kcompletion/transition.now-qt6-1793126759/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 528,
+          "sha256": "61accb2da1c26e0cae57b6fb9b5e65f06286d7004439909baff4f960f8bff65f",
+          "id": 2040362,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_kcompletion/transition.now-qt6-1793126759/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_pyqt6",
+      "version": "transition.now-qt6-1793126597",
+      "id": 994767,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994767/package_files",
+      "dependencies": [
+        "ext_pyqt-builder",
+        "ext_python",
+        "ext_qt",
+        "ext_sip"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 20039680,
+          "sha256": "899362388e6973403f652dbdcc98ebcb93ad59059704e81a888ac7e86433a888",
+          "id": 2040351,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_pyqt6/transition.now-qt6-1793126597/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 457,
+          "sha256": "d9a257739b63dd07e34f860c0d4f9534be06c19ddd913b5790a2d78156f9531f",
+          "id": 2040352,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_pyqt6/transition.now-qt6-1793126597/metadata.json"
+        }
+      }
+    },
+    {
+      "name": "ext_pyqt6-sip",
+      "version": "transition.now-qt6-1793126635",
+      "id": 994768,
+      "git_revision": "2ba042f647a87b8147f1d6431cb50db5a39b875a",
+      "files_api": "https://invent.kde.org/api/v4/projects/16406/packages/994768/package_files",
+      "dependencies": [
+        "ext_pyqt6",
+        "ext_python",
+        "ext_qt",
+        "ext_sip"
+      ],
+      "files": {
+        "archive.tar": {
+          "bytes": 153600,
+          "sha256": "0d379f9eec2cd1a88ad5f6f71dc937287b1ea40db1307fbfd3ef9f33848d1867",
+          "id": 2040353,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_pyqt6-sip/transition.now-qt6-1793126635/archive.tar"
+        },
+        "metadata.json": {
+          "bytes": 454,
+          "sha256": "9bd9e425bfdc70547cfbad036e12b087b37b37de65d4cd9d163270d1ffbb6508",
+          "id": 2040354,
+          "url": "https://invent.kde.org/api/v4/projects/16406/packages/generic/ext_pyqt6-sip/transition.now-qt6-1793126635/metadata.json"
+        }
+      }
+    }
+  ]
+}

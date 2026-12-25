@@ -1,0 +1,458 @@
+diff --git a/libs/ui/KisApplication.cpp b/libs/ui/KisApplication.cpp
+--- a/libs/ui/KisApplication.cpp
++++ b/libs/ui/KisApplication.cpp
+@@ -57,6 +57,7 @@
+ #include "KisDocument.h"
+ #include "KisMainWindow.h"
+ #include "KisAutoSaveRecoveryDialog.h"
++#include "service/KisAgentMode.h"
+ #include "KisPart.h"
+ #include <kis_icon.h>
+ #include "kis_splash_screen.h"
+@@ -264,7 +265,8 @@
+      * Load platform plugin for modifiers fetching
+      */
+     {
+-        d->extendedModifiersPluginInterface.reset(KisPlatformPluginInterfaceFactory::instance()->createExtendedModifiersMapper());
++        d->extendedModifiersPluginInterface.reset(KisAgentMode::enabled() ? new KisAgentModifiersPlugin :
++            KisPlatformPluginInterfaceFactory::instance()->createExtendedModifiersMapper());
+     }
+ 
+     // store the style name
+@@ -454,12 +456,14 @@
+ #endif
+ 
+     if (!KisResourceCacheDb::initialize(databaseLocation)) {
++        if (KisAgentMode::enabled()) { qCritical() << KisResourceCacheDb::lastError(); return false; }
+         QMessageBox::critical(qApp->activeWindow(), i18nc("@title:window", "Krita: Fatal error"), i18n("%1\n\nKrita will quit now.", KisResourceCacheDb::lastError()));
+     }
+ 
+     KisResourceLocator::LocatorError r = KisResourceLocator::instance()->initialize(KoResourcePaths::getApplicationRoot() + "/share/krita");
+     connect(KisResourceLocator::instance(), SIGNAL(progressMessage(const QString&)), this, SLOT(setSplashScreenLoadingText(const QString&)));
+     if (r != KisResourceLocator::LocatorError::Ok && qApp->inherits("KisApplication")) {
++        if (KisAgentMode::enabled()) { qCritical() << KisResourceLocator::instance()->errorMessages(); return false; }
+         QMessageBox::critical(qApp->activeWindow(), i18nc("@title:window", "Krita: Fatal error"), KisResourceLocator::instance()->errorMessages().join('\n') + i18n("\n\nKrita will quit now."));
+         return false;
+     }
+@@ -585,7 +589,9 @@
+         bool sessionNeeded = true;
+         auto sessionMode = cfg.sessionOnStartup();
+ 
+-        if (!args.session().isEmpty()) {
++        if (KisAgentMode::enabled()) {
++            sessionNeeded = true;
++        } else if (!args.session().isEmpty()) {
+             sessionNeeded = !kisPart->restoreSession(args.session());
+         } else if (sessionMode == KisConfig::SOS_ShowSessionManager) {
+             showmainWindow = false;
+@@ -636,7 +642,7 @@
+     }
+ 
+     // Check for autosave files that can be restored, if we're not running a batch run (test)
+-    if (!d->batchRun) {
++    if (!d->batchRun && !KisAgentMode::enabled()) {
+         checkAutosaveFiles();
+     }
+ 
+diff --git a/libs/ui/KisApplicationArguments.cpp b/libs/ui/KisApplicationArguments.cpp
+--- a/libs/ui/KisApplicationArguments.cpp
++++ b/libs/ui/KisApplicationArguments.cpp
+@@ -4,6 +4,7 @@
+  * SPDX-License-Identifier: LGPL-2.1-or-later
+  */
+ #include "KisApplicationArguments.h"
++#include "service/KisAgentUi.h"
+ 
+ #include <QCommandLineParser>
+ #include <QCommandLineOption>
+@@ -85,6 +86,7 @@
+     parser.addOption(QCommandLineOption(QStringList() << QLatin1String("windowlayout"), i18n("The name of the window layout to open Krita with"), QLatin1String("windowlayout")));
+     parser.addOption(QCommandLineOption(QStringList() << QLatin1String("load-session"), i18n("The name of the session to open Krita with"), QLatin1String("load-session"))); // NB: the argument "session" is already used by QGuiApplication
+     parser.addOption(QCommandLineOption(QStringList() << QLatin1String("canvasonly"), i18n("Start Krita in canvas-only mode")));
++    KisAgentUi::addOptions(parser);
+     parser.addOption(QCommandLineOption(QStringList() << QLatin1String("nosplash"), i18n("Do not show the splash screen")));
+     parser.addOption(QCommandLineOption(QStringList() << QLatin1String("fullscreen"), i18n("Start Krita in full-screen mode")));
+     {
+diff --git a/libs/ui/KisMainWindow.cpp b/libs/ui/KisMainWindow.cpp
+--- a/libs/ui/KisMainWindow.cpp
++++ b/libs/ui/KisMainWindow.cpp
+@@ -135,6 +135,8 @@
+ #include "kis_paintop_box.h"
+ #include "KisPart.h"
+ #include "KisResourceServerProvider.h"
++#include "service/KisAgentMode.h"
++#include "service/KisAgentUi.h"
+ #include "kis_signal_compressor_with_param.h"
+ #include "kis_statusbar.h"
+ #include "KisView.h"
+@@ -681,7 +683,7 @@
+     }
+ 
+ 
+-    if (cfg.readEntry("CanvasOnlyActive", false)) {
++    if (KisAgentMode::enabled() || cfg.readEntry("CanvasOnlyActive", false)) {
+         QString currentWorkspace = cfg.readEntry<QString>("CurrentWorkspace", "Default");
+         KoResourceServer<KisWorkspaceResource> * rserver = KisResourceServerProvider::instance()->workspaceServer();
+         KisWorkspaceResourceSP workspace = rserver->resource("", "", currentWorkspace);
+@@ -1260,6 +1262,7 @@
+     KisView *view = KisPart::instance()->createView(document, d->viewManager, this);
+     addView(view, subWindow);
+ 
++    if (KisAgentMode::enabled()) KisAgentUi::prepareWorkspace(this);
+     Q_EMIT guiLoadingFinished();
+ 
+ #ifdef Q_OS_ANDROID
+@@ -1774,7 +1777,7 @@
+                 saveMainWindowSettings(d->windowStateConfig);
+             }
+         }
+-        adjustLayoutForWelcomePage();
++        if (!KisAgentMode::enabled()) adjustLayoutForWelcomePage();
+     }
+     else {
+         setAutoSaveSettings(d->windowStateConfig, false);
+diff --git a/libs/ui/KisPart.cpp b/libs/ui/KisPart.cpp
+--- a/libs/ui/KisPart.cpp
++++ b/libs/ui/KisPart.cpp
+@@ -31,6 +31,7 @@
+ #include "KisImportExportManager.h"
+ #include "KoDocumentInfo.h"
+ #include "KisUsageLogger.h"
++#include "service/KisAgentMode.h"
+ 
+ #include <kis_debug.h>
+ #include <KoResourcePaths.h>
+@@ -636,7 +637,8 @@
+ void KisPart::startBlankSession()
+ {
+     KisMainWindow *window = createMainWindow();
+-    window->initializeGeometry();
++    if (KisAgentMode::enabled()) window->setGeometry(0, 0, 1600, 1000);
++    else window->initializeGeometry();
+     window->show();
+ 
+ }
+diff --git a/libs/ui/input/KisPopupWidgetAction.cpp b/libs/ui/input/KisPopupWidgetAction.cpp
+--- a/libs/ui/input/KisPopupWidgetAction.cpp
++++ b/libs/ui/input/KisPopupWidgetAction.cpp
+@@ -7,6 +7,7 @@
+  */
+ 
+ #include "KisPopupWidgetAction.h"
++#include "service/KisAgentMode.h"
+ 
+ #include <QCursor>
+ #include <QMenu>
+@@ -71,7 +72,7 @@
+                 } else if (basePopupPos) {
+                     popupPos = basePopupPos->toPoint();
+                 } else {
+-                    popupPos = QCursor::pos();
++                    popupPos = KisAgentMode::cursorPos();
+                 }
+ 
+                 popupMenu->exec(popupPos);
+@@ -82,7 +83,7 @@
+         if (!popupWidget->onScreen()) {
+             QPoint pos = eventPos(event);
+             if (pos.isNull()) {
+-                pos = inputManager()->canvas()->canvasWidget()->mapFromGlobal(QCursor::pos());
++                pos = inputManager()->canvas()->canvasWidget()->mapFromGlobal(KisAgentMode::cursorPos());
+             }
+             inputManager()->registerPopupWidget(popupWidget);
+ 
+diff --git a/libs/ui/input/kis_extended_modifiers_mapper.cpp b/libs/ui/input/kis_extended_modifiers_mapper.cpp
+--- a/libs/ui/input/kis_extended_modifiers_mapper.cpp
++++ b/libs/ui/input/kis_extended_modifiers_mapper.cpp
+@@ -8,6 +8,7 @@
+ #include "KisExtendedModifiersMapperPluginInterface.h"
+ 
+ #include <KisApplication.h>
++#include "service/KisAgentMode.h"
+ #include <QKeyEvent>
+ 
+ #include <krita_container_utils.h>
+@@ -116,6 +117,7 @@
+ 
+ Qt::KeyboardModifiers KisExtendedModifiersMapper::queryStandardModifiers()
+ {
++    if (KisAgentMode::enabled()) return KisAgentMode::input()->modifiers;
+     return QApplication::queryKeyboardModifiers();
+ }
+ 
+diff --git a/libs/ui/input/kis_input_manager.cpp b/libs/ui/input/kis_input_manager.cpp
+--- a/libs/ui/input/kis_input_manager.cpp
++++ b/libs/ui/input/kis_input_manager.cpp
+@@ -43,6 +43,7 @@
+ 
+ #include <input/kis_tablet_debugger.h>
+ #include <kis_signal_compressor.h>
++#include "service/KisAgentMode.h"
+ 
+ #include "kis_extended_modifiers_mapper.h"
+ #include "kis_input_manager_p.h"
+@@ -248,6 +249,7 @@
+      */
+     if ((event->type() == QEvent::MouseMove ||
+          event->type() == QEvent::TabletMove) &&
++            !KisAgentMode::enabled() &&
+             (!d->matcher.supportsHiResInputEvents() ||
+              d->testingCompressBrushEvents)) {
+ #if (QT_VERSION < QT_VERSION_CHECK(6, 0, 0))
+@@ -590,7 +592,7 @@
+         KisAbstractInputAction::setInputManager(this);
+ 
+         QPointF currentLocalPos =
+-                canvas()->canvasWidget()->mapFromGlobal(QCursor::pos());
++                canvas()->canvasWidget()->mapFromGlobal(KisAgentMode::cursorPos());
+ 
+         d->matcher.lostFocusEvent(currentLocalPos);
+ 
+@@ -615,13 +617,13 @@
+         // remove this hack when this patch is integrated:
+         // https://codereview.qt-project.org/#/c/255384/
+         event->setAccepted(false);
+-        d->eventEater.eatOneMousePress();
++        if (!KisAgentMode::enabled()) d->eventEater.eatOneMousePress();
+ #elif defined Q_OS_WIN32
+         /**
+          * Windows is the only platform that synthesizes mouse events for
+          * the tablet on OS-level, that is, even when we accept the event
+          */
+-        d->eventEater.eatOneMousePress();
++        if (!KisAgentMode::enabled()) d->eventEater.eatOneMousePress();
+ #endif
+ 
+         break;
+@@ -821,7 +823,7 @@
+ {
+     QPointF currentLocalPos;
+     if (canvas() && canvas()->canvasWidget()) {
+-        currentLocalPos = canvas()->canvasWidget()->mapFromGlobal(QCursor::pos());
++        currentLocalPos = canvas()->canvasWidget()->mapFromGlobal(KisAgentMode::cursorPos());
+     }
+     // once more, don't forget the global state whenever matcher may trigger a KisAbstractInputAction
+     KisAbstractInputAction::setInputManager(this);
+diff --git a/libs/ui/input/kis_input_manager_p.cpp b/libs/ui/input/kis_input_manager_p.cpp
+--- a/libs/ui/input/kis_input_manager_p.cpp
++++ b/libs/ui/input/kis_input_manager_p.cpp
+@@ -5,6 +5,7 @@
+  */
+ 
+ #include "kis_input_manager_p.h"
++#include "service/KisAgentMode.h"
+ 
+ #include <QMap>
+ #include <QApplication>
+@@ -201,7 +202,7 @@
+             setupFocusThreshold(object);
+             focusSwitchThreshold.setEnabled(false);
+ 
+-            const QPoint globalPos = QCursor::pos();
++            const QPoint globalPos = KisAgentMode::cursorPos();
+             const QPoint localPos = d->canvas->canvasWidget()->mapFromGlobal(globalPos);
+             QWidget *canvasWindow = d->canvas->canvasWidget()->window();
+             const QPoint windowsPos = canvasWindow ? canvasWindow->mapFromGlobal(globalPos) : localPos;
+diff --git a/libs/ui/KisLayerThumbnailCache.cpp b/libs/ui/KisLayerThumbnailCache.cpp
+--- a/libs/ui/KisLayerThumbnailCache.cpp
++++ b/libs/ui/KisLayerThumbnailCache.cpp
+@@ -8,3 +8,5 @@
+ #include "kis_config.h"
++#include "service/KisAgentMode.h"
++#include <QGuiApplication>
+ #include "kis_image.h"
+ #include "KisIdleTasksManager.h"
+@@ -123,4 +125,7 @@
+ void KisLayerThumbnailCache::setIdleTaskManagerImpl(KisIdleTasksManager *manager)
+ {
+-    if (manager) {
++    // Offscreen comparisons repeatedly replace the active document. The
++    // hidden layer docker needs no background thumbnail strokes on old tiles.
++    const bool hidden = KisAgentMode::enabled() && QGuiApplication::platformName() == QStringLiteral("offscreen");
++    if (manager && !hidden) {
+         m_d->taskGuard = manager->addIdleTaskWithGuard([this] (KisImageSP image) {
+diff --git a/libs/ui/kis_node_model.cpp b/libs/ui/kis_node_model.cpp
+--- a/libs/ui/kis_node_model.cpp
++++ b/libs/ui/kis_node_model.cpp
+@@ -300,6 +300,12 @@
+         m_d->showRootLayer = false;
+     }
+ 
++    if (!dummiesFacade || dummiesFacade != oldDummiesFacade) {
++        // Pending indexes refer to nodes owned by the previous facade.
++        m_d->updateCompressor.stop();
++        m_d->updateQueue.clear();
++    }
++
+     if (oldDummiesFacade && m_d->image) {
+         m_d->image->disconnect(this);
+         oldDummiesFacade->disconnect(this);
+diff --git a/libs/ui/opengl/kis_opengl.cpp b/libs/ui/opengl/kis_opengl.cpp
+--- a/libs/ui/opengl/kis_opengl.cpp
++++ b/libs/ui/opengl/kis_opengl.cpp
+@@ -5,6 +5,7 @@
+  *  SPDX-License-Identifier: GPL-2.0-or-later
+  */
+ 
++#include "service/KisAgentMode.h"
+ #include <tuple>
+ 
+ #include <boost/optional.hpp>
+@@ -138,7 +139,7 @@
+ 
+ void KisOpenGL::initialize()
+ {
+-    if (openGLCheckResult) return;
++    if (KisAgentMode::enabled() || openGLCheckResult) return;
+ 
+     KIS_SAFE_ASSERT_RECOVER_NOOP(g_sanityDefaultFormatIsSet);
+ 
+@@ -1211,5 +1212,5 @@
+ 
+ bool KisOpenGL::hasOpenGL()
+ {
+-    return openGLCheckResult->isSupportedVersion();
+-}
++    return openGLCheckResult && openGLCheckResult->isSupportedVersion();
++}
+diff --git a/libs/ui/qtsingleapplication/qtlocalpeer.cpp b/libs/ui/qtsingleapplication/qtlocalpeer.cpp
+--- a/libs/ui/qtsingleapplication/qtlocalpeer.cpp
++++ b/libs/ui/qtsingleapplication/qtlocalpeer.cpp
+@@ -49,6 +49,8 @@
+     quint16 idNum = qChecksum(idc.constData(), idc.size());
+     socketName = QLatin1String("qtsingleapp-") + prefix
+                  + QLatin1Char('-') + QString::number(idNum, 16);
++
++    if (id.startsWith(QLatin1String("krita-agent-peer-"))) socketName = id;
+ 
+ #if defined(Q_OS_WIN)
+     if (!pProcessIdToSessionId) {
+diff --git a/libs/ui/tool/kis_tool_utils.cpp b/libs/ui/tool/kis_tool_utils.cpp
+--- a/libs/ui/tool/kis_tool_utils.cpp
++++ b/libs/ui/tool/kis_tool_utils.cpp
+@@ -6,6 +6,7 @@
+  */
+ 
+ #include <kis_tool_utils.h>
++#include "service/KisAgentMode.h"
+ 
+ #include <KoMixColorsOp.h>
+ #include <kis_group_layer.h>
+@@ -311,6 +312,10 @@
+ 
+     void KRITAUI_EXPORT setCursorPos(const QPoint &point)
+     {
++        if (KisAgentMode::enabled()) {
++            KisAgentMode::input()->globalCursor = point;
++            return;
++        }
+         // https://bugreports.qt.io/browse/QTBUG-99009
+         QScreen *screen = qApp->screenAt(point);
+         if (!screen) {
+diff --git a/libs/ui/tool/strokes/freehand_stroke.cpp b/libs/ui/tool/strokes/freehand_stroke.cpp
+--- a/libs/ui/tool/strokes/freehand_stroke.cpp
++++ b/libs/ui/tool/strokes/freehand_stroke.cpp
+@@ -5,6 +5,7 @@
+  */
+ 
+ #include "freehand_stroke.h"
++#include "engine/KisAgentStrokeSeeds.h"
+ 
+ #include <QElapsedTimer>
+ #include <QThread>
+@@ -227,6 +228,7 @@
+ 
+ void FreehandStrokeStrategy::tryDoUpdate(bool forceEnd)
+ {
++    if (!forceEnd && KisAgentStrokeSeeds::ordered()) return;
+     // we should enter this function only once!
+     std::unique_lock<std::mutex> entryLock(m_d->updateEntryMutex, std::try_to_lock);
+     if (!entryLock.owns_lock()) return;
+diff --git a/libs/ui/widgets/KisScreenColorSampler.cpp b/libs/ui/widgets/KisScreenColorSampler.cpp
+--- a/libs/ui/widgets/KisScreenColorSampler.cpp
++++ b/libs/ui/widgets/KisScreenColorSampler.cpp
+@@ -25,6 +25,8 @@
+ #include "KisPart.h"
+ #include "KisReferenceImagesLayer.h"
+ #include "KisScreenColorSampler.h"
++#include "service/KisAgentMode.h"
++#include "service/KisAgentUi.h"
+ #include "KisDlgInternalColorSelector.h"
+ #include <KisStaticInitializer.h>
+ #include <KisPortingUtils.h>
+@@ -111,7 +113,7 @@
+ void KisScreenColorSampler::sampleScreenColor()
+ {
+ #if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+-    if (tryToUsePlatformIntegration()) {
++    if (!KisAgentMode::enabled() && tryToUsePlatformIntegration()) {
+         return;
+     }
+ #endif
+@@ -137,7 +139,7 @@
+     // HACK: Because mouse grabbing doesn't work across processes, we have to have a dummy,
+     // invisible window to catch the mouse click, otherwise we will click whatever we clicked
+     // and loose focus.
+-    m_d->dummyTransparentWindow.show();
++    if (!KisAgentMode::enabled()) m_d->dummyTransparentWindow.show();
+ #endif
+     m_d->inputGrabberWidget->grabKeyboard();
+      /* With setMouseTracking(true) the desired color can be more precisely sampled,
+@@ -147,7 +149,7 @@
+ 
+     m_d->screenColorSamplerButton->setDisabled(true);
+ 
+-    const QPoint globalPos = QCursor::pos();
++    const QPoint globalPos = KisAgentMode::cursorPos();
+     setCurrentColor(grabScreenColor(globalPos));
+     updateColorLabelText(globalPos);
+ }
+@@ -167,7 +169,7 @@
+ KoColor KisScreenColorSampler::grabScreenColor(const QPoint &p)
+ {
+      // First check whether we're clicking on a Krita window for some real color sampling
+-    if (m_d->performRealColorSamplingOfCanvas) {
++    if (m_d->performRealColorSamplingOfCanvas || KisAgentMode::enabled()) {
+         Q_FOREACH(KisView *view, KisPart::instance()->views()) {
+             const KisCanvas2 *canvas = view->canvasBase();
+             const QWidget *canvasWidget = canvas->canvasWidget();
+@@ -201,6 +203,7 @@
+      }
+ 
+     KoColor col = KoColor();
++    if (KisAgentMode::enabled()) return KisAgentUi::sampleWidget(p);
+     QScreen *targetScreen = QGuiApplication::screenAt(p);
+ 
+     if (targetScreen) {
+@@ -246,7 +249,7 @@
+     if (e->matches(QKeySequence::Cancel)) {
+         cancel();
+     } else if (e->key() == Qt::Key_Return || e->key() == Qt::Key_Enter) {
+-        setCurrentColor(grabScreenColor(QCursor::pos()));
++        setCurrentColor(grabScreenColor(KisAgentMode::cursorPos()));
+         Q_EMIT sigNewColorSampled(currentColor());
+         releaseColorSampling();
+     }
+@@ -283,7 +286,7 @@
+ void KisScreenColorSampler::updateColorSampling()
+ {
+     static QPoint lastGlobalPos;
+-    QPoint newGlobalPos = QCursor::pos();
++    QPoint newGlobalPos = KisAgentMode::cursorPos();
+     if (lastGlobalPos == newGlobalPos)
+         return;
+     lastGlobalPos = newGlobalPos;
+diff --git a/libs/ui/KisWelcomePageWidget.cpp b/libs/ui/KisWelcomePageWidget.cpp
+--- a/libs/ui/KisWelcomePageWidget.cpp
++++ b/libs/ui/KisWelcomePageWidget.cpp
+@@ -1018,7 +1018,8 @@
+ 
+     int currentSize = recentDocumentsListView->size().width()-scrollSize-2;
+-    int iconAmount = floor(currentSize/iconLength);
+-    int length = floor(currentSize / iconAmount)-spacing;
++    // A restored window can resize the list before even one thumbnail fits.
++    const int iconAmount = qMax(1, currentSize / iconLength);
++    const int length = qMax(1, currentSize / iconAmount - spacing);
+ 
+     recentDocumentsListView->setIconSize(QSize(length,length));
+ }

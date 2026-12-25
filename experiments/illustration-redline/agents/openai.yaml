@@ -1,0 +1,4 @@
+interface:
+  display_name: "插画视觉批改"
+  short_description: "用同一动作的结构、造型和线稿三联图指导批改，复查自绘稿"
+  default_prompt: "请用 $illustration-redline 审阅我的原创草稿，保留原有动势和风格，帮我写一段三联图提示词，让结构、造型和线稿出现在同一张图里，并说明怎么检查修稿。"

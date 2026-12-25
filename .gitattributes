@@ -1,0 +1,18 @@
+# Preserve committed source bytes on Windows, including existing binary test data.
+/src/krita/** -text
+/src/krita/**/*.bat text eol=crlf
+/src/krita/**/*.cmd text eol=crlf
+/src/krita/**/*.lnk binary
+/src/krita/**/*.patch text=auto
+/src/krita/**/*.diff text=auto
+/src/artlab/**/*.py text eol=lf
+/src/artlab/LICENSE -text
+/tools/native/locks/*.json text eol=crlf
+/tools/native/scripts/*.py text eol=lf
+/tools/native/scripts/*.cpp text eol=lf
+/tests/**/*.py text eol=lf
+/src/artlab/native/** text eol=lf
+/src/artlab/native/hooks/*.patch text eol=lf whitespace=-blank-at-eol
+/docs/reference/** -text
+/docs/index/*.csv -text whitespace=cr-at-eol
+/tests/fixtures/** -text
